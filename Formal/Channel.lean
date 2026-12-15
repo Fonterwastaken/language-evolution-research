@@ -337,4 +337,33 @@ theorem composed_minorization {H Y : Type*} [Fintype Y]
     exact mul_nonneg (hL i z) (hT z j)
   · exact Finset.mem_univ y
 
+-- The labelled likelihood is an actual stochastic channel, not an arbitrary score.
+theorem labelled_nonnegative {X I Y B : Type*} [Fintype X] [DecidableEq B]
+    (μ : X → ℝ) (Q : X → Y → ℝ) (label : I → X → B)
+    (hμ : ∀ x, 0 ≤ μ x) (hQ : ∀ x y, 0 ≤ Q x y) (i : I) (yb : Y × B) :
+    0 ≤ labelled μ Q label i yb := by
+  unfold labelled
+  apply Finset.sum_nonneg
+  intro x _
+  split_ifs
+  · exact mul_nonneg (hμ x) (hQ x yb.1)
+  · exact le_rfl
+
+theorem labelled_normalized {X I Y B : Type*} [Fintype X] [Fintype Y] [Fintype B] [DecidableEq B]
+    (μ : X → ℝ) (Q : X → Y → ℝ) (label : I → X → B)
+    (hμ : ∑ x, μ x = 1) (hQ : ∀ x, ∑ y, Q x y = 1) (i : I) :
+    ∑ y, ∑ b, labelled μ Q label i (y,b) = 1 := by
+  classical
+  calc
+    (∑ y, ∑ b, labelled μ Q label i (y,b)) = ∑ y, ∑ x, μ x * Q x y := by
+      apply Finset.sum_congr rfl
+      intro y _
+      unfold labelled
+      rw [Finset.sum_comm]
+      apply Finset.sum_congr rfl
+      intro x _
+      simp
+    _ = ∑ x, ∑ y, μ x * Q x y := Finset.sum_comm
+    _ = 1 := by simp only [← Finset.mul_sum, hQ, mul_one, hμ]
+
 end RC102

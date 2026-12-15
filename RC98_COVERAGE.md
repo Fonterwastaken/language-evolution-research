@@ -51,3 +51,5 @@ Legend: **Candidate** = Lean statement and proof script written, compilation not
 - COMBO: finite Bayesian posterior normalization, stochastic kernel, detailed balance, bilinear identity, garbling and labelled lift formalization candidates.
 - RC101: derived exact likelihood counts and matched known-label posterior distributions in Lean; the full adaptive tree optimality remains a manuscript proof and exact Python enumeration.
 - All other rows retain their open model-level gaps.
+
+RC102 additionally supplies a full finite four-scene bounded-tree candidate (Formal/FourScene.lean), with explicit legal-tree enumeration, optimum and all-optima architecture phase for arbitrary real fees and semantic witness linkage. General n/continuous-price tree theorem remains open in Lean.
