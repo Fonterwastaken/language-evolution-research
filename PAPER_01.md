@@ -1,7 +1,7 @@
 ---
 title: "Matched predictive experiments and the identification of meanings"
 author: "Konrad Spyrka"
-date: "15 December 2026 | RC102 | Draft for critical review"
+date: "16 December 2026 | RC103 | Draft for critical review"
 ---
 
 # Abstract
@@ -154,3 +154,7 @@ A labelled meaning-hypothesis channel is induced by a task-optimal transcript: $
 
 ### RC102 empirical sensitivity
 Fresh grouped refits after deleting the largest NLI component give mean nested-minus-NB0 macro-F1 +.05907 (30/30 positive); fixed-component training bootstrap gives +.08357 (89/100 positive). Removing expert semantic annotations strongly degrades classification. This is diagnostic, not semantic acquisition. See `rc102/EMPIRICAL_RETRAIN.md`.
+
+## RC103 review addendum — entailment and predictive equivalence
+
+For nested truth-label probabilities b≤d, with common scene distribution and observation channel and explicit binary truth labels, the one-trial TV distance is exactly E[d−b], independent of the observation channel. Equal truth rates then imply equality on positive-mass scenes. This prevents extending matched fair-label constructions directly to strict entailment pairs. Positive-only examples are a distinct protocol. The posterior-category inverse is formalized, with exact A/B channel reconstructions. See rc103/RESEARCH_RC103.md B–C and rc103/SEMANTIC_REVIEW_PL.md. The new statements do not establish matched human difficulty.

@@ -47,3 +47,7 @@ The state/meaning distinction is now explicit, and the general scene-information
 
 ## Observed RC102 verification
 All four workflows green at the exact commit in VERIFICATION_RC102.md. 104 declarations audited. The full normalized four-scene bounded-tree phase is mechanically verified; general n and continuous-price proofs remain unencoded. Fresh grouped model refits were performed on pinned source bytes; RC102/EMPIRICAL_RETRAIN.md records positive and negative findings (path `rc102/EMPIRICAL_RETRAIN.md`). This closes the specified training-sensitivity gate, not independent population inference or a human causal test. Theory claims must remain conditional; external priority and review are outstanding.
+
+## RC103 current gate (supersedes historical operational blockers above)
+
+Repository, formal CI, original raw replay and specified external morphology diagnostic completed. All four triggered RC103 workflows green; 123 declarations audited. Broad formalization, independent priority and author/reviewer proof verification are incomplete. Review can begin now with a restricted theorem/experimental question (REVIEW_START_HERE.md). Do not advertise a verified general theory, human learning effect, or acceptances from researchers. NLI independent semantic replication, actual learning of dependencies, human causal tests and venue/rights/ethics work remain open.

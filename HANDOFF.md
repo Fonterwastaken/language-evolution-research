@@ -10,3 +10,7 @@ Start with README.md, EMPIRICAL_RC100.md, rc101/RESEARCH_RC101.md, RC98_COVERAGE
 
 ## RC102 completion record
 All four workflows green at the commit in VERIFICATION_RC102.md, advanced to main. 104 declarations audited including full normalized four-scene phase and semantic tree witnesses. Fresh NLI and morphology refits complete; results and raw aggregate artifact in rc102/EMPIRICAL_RETRAIN.md and verification/RC102. Remaining work: general model-level Lean (coverage ledger), external priority and independent review, independent validation and prospective human studies. No general language-origin breakthrough certified.
+
+## RC103 handoff (current)
+
+Use REVIEW_START_HERE.md, VERIFICATION_RC103.md, rc103/RESEARCH_RC103.md, rc103/EMPIRICAL_EXTERNAL.md and RC98_COVERAGE.md. All four triggered code workflows passed; 123 declarations audited. New categorical and nested-entailment proofs, explicit Blackwell inverse and 2,270 exact checks. External UD diagnostics motivate dependence estimates but are not causal or human evidence. Freeze a narrow Paper 02 review package first; seek external mathematical and linguistic criticism. Remaining general proofs and experiments remain open. No private correspondence is included.

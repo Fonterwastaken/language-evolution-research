@@ -1,0 +1,16 @@
+# RC103 — reviewer entry point
+
+16 December 2026 | Konrad Spyrka | AI-assisted independent research draft, not peer-reviewed.
+
+Start with [English review brief](rc103/REVIEW_BRIEF_EN.md), or [Polish semantic note](rc103/SEMANTIC_REVIEW_PL.md). These are bounded requests for criticism, not requests to endorse a general theory. No participant experiments have been conducted.
+
+| Review question | Primary material | Status and limitations |
+|---|---|---|
+| Does matched exposure imply matched transmission? | PAPER_02.md §§1–3; rc103/RESEARCH_RC103.md A | Sharp claims in independent binary model; categorical lag-one identity compiled; full general spectral bounds/finite-field proof not yet fully mechanized. Classical Gibbs/conditional-expectation precedents acknowledged. |
+| Can matched predictive channels differ in hypothesis identification? | PAPER_01.md; rc102/RESEARCH_RC102.md; rc103/RESEARCH_RC103.md B–C | Explicit finite optimal-policy witness, count proofs and inverse category construction. General matched-BSC feasibility, covariance/LP and coding results remain partially formalized. Nested entailment is a genuine limitation. |
+| Can a paid lookup change the optimal lexical inventory? | PAPER_03.md; rc102/RESEARCH_RC102.md §7 | Exact normalized four-scene finite phase certified. Arbitrary n and continuous-price all-optima theorem written but not fully mechanized; linguistic interpretation unvalidated. |
+| Does actual morphology motivate dependent cells? | rc103/EMPIRICAL_EXTERNAL.md | Two external running-text sources and all six positive/negative diagnostics. Not actual learner co-exposure or human η². |
+
+Reproduce: `python rc103/verify.py`; `python rc103/ud_validation.py` (network to pinned public repositories); `lake build`; `lake env lean Formal/Audit.lean`; consult [verification record](VERIFICATION_RC103.md) and [coverage ledger](RC98_COVERAGE.md). Use repository-pinned toolchain and manifests. Ask an independent reviewer to check the exact theorem, assumptions, nearest antecedents, proof steps and counterexamples. A green build does not certify claims absent from Lean.
+
+Before submission: resolve priority with specialists; author independently checks the proofs and makes appropriate AI disclosure; choose venue and review licensing; external semantic annotation study and any prospective human study require appropriate institutional ethics review, recruitment/consent, pilot and preregistration. Theoretical papers may be reviewed without participant data provided they make no empirical validation claim. No new claim of global novelty is made. Do not equate classical results with contributions of this project.

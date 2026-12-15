@@ -2,7 +2,7 @@
 title: "A sharp monotonicity transition in adaptive lexical inventories"
 subtitle: "An ecological decision model of the price of composition"
 author: "Konrad Spyrka"
-date: "15 December 2026 | RC102 | Draft for critical review"
+date: "16 December 2026 | RC103 | Draft for critical review"
 ---
 
 # Abstract
@@ -171,3 +171,7 @@ Reproduced NLI and morphological diagnostics and conditional clustered uncertain
 # RC102 — general scene-information bound and its semantic limitation
 
 For $n\le2^m$, finite independent prices strictly inside the score span and off the scores, positive probability in every adjacent gap, and $2\le m\le n-2$, define $\delta=\min_{i,t}p_i\nu(t)|e_i-t|>0$ and $w_{\min}=\min_t\nu(t)$. At $0<\gamma(m-1)<\delta$ all optimal policies have zero gross regret, at least two terminal cells per price and at least three at one price. At $\gamma_{hi}>(e_{max}-e_{min})/4$ every optimum has at most two terminal cells per price. For scene-state identification and posterior return, the low-minus-high gap is at least $(2+w_{\min})p_{\min}-2p_{\max}$, positive at uniform prior and sufficiently near it. The proof and a total-variation bound are in [RC102](rc102/RESEARCH_RC102.md). This does not imply the same order for learning unknown truth functions: the same four-state model supplies an explicit reversal. No empirical lexical emergence claim follows.
+
+## RC103 review addendum — boundary between utility and semantics
+
+The RC102 four-scene phase certificate remains valid for its specified finite normalized model; general all-optima formalization remains incomplete. The RC103 semantic entailment obstruction and explicit examples distinguish truth assessment, pragmatic naturalness and task decisions under a change in cost or physical scope (rc103/SEMANTIC_REVIEW_PL.md). We cannot identify lexical meaning with an optimal action. Independent human tests remain open.

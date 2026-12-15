@@ -2,7 +2,7 @@
 title: "Matched exposure and transient transmission of meaning"
 subtitle: "Sharp spectral bounds and a controlled compositional transfer experiment"
 author: "Konrad Spyrka"
-date: "15 December 2026 | RC102 | Draft for critical review"
+date: "16 December 2026 | RC103 | Draft for critical review"
 ---
 
 # Abstract
@@ -193,3 +193,7 @@ The full-support finite MAP channel in RC97A has a unique stationary law without
 
 ### RC102 empirical sensitivity
 Fresh morphology refits under 36 alternative group splits show German B−A .04092–.11383 for the transform learner, .05136–.14449 for an ordinary grammatical rule, and Polish −.00509–.00152. The Polish sign depends on grouping and the German effect is not unique to the learning mechanism. See `rc102/EMPIRICAL_RETRAIN.md`.
+
+## RC103 review addendum — dependent categorical cells
+
+For two paradigm cells with known finite joint prior, noiseless observation, independent schedule and posterior sampling, normalized lag-one retention of a centered nonconstant feature of the first cell is p+(q−c)η², where p,q are marginal exposure, c their joint exposure, and η² is the explained fraction of variance conditional on the second cell. At fixed marginals the sharp range length is [min(p,q)−max(0,p+q−1)]η². This is a classical conditional-expectation operator application, not novelty for heat-bath sampling. Learning a dependency is distinct from exploiting a known one. See rc103/RESEARCH_RC103.md A for proof, competing modes, antecedents and limits, and rc103/EMPIRICAL_EXTERNAL.md for independent running-text diagnostics (not transmission tests).

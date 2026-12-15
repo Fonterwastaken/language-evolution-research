@@ -56,3 +56,7 @@ RC102 additionally supplies a full finite four-scene bounded-tree candidate (For
 
 ## Observed RC102 certificate
 104 declarations compiled and audited at the exact commit in VERIFICATION_RC102.md. The new finite channel and labelled-lift identities, exact semantic tree witnesses, and normalized four-scene bounded-depth optimum/all-optima phase are now verified, replacing their candidate status above. This does not close general n/continuous-price tree formalization, full earlier spectral/coding/feasibility results, or the stationary series construction.
+
+## RC103 observed coverage
+
+123 declarations compiled and audited (115 project + 8 RC101); see VERIFICATION_RC103.md. New: categorical conditional mean, explained variance, normalized one-step retention and overlap/threshold identities; binary shared/difference coefficients; nested truthful-label TV and equal-base-rate obstruction; generic posterior-category inverse. The full binary multi-step spectral decomposition has written proof and independent exact tests, not one fully mechanized theorem. Explicit A/B witness Blackwell equivalence is reconstructed by exact rational Python; the generic inverse is in Lean. Original full P1 sharp feasibility/covariance/LP and asymptotic coding, P2 general Walsh/TV/finite-field and stationary series, P3 arbitrary-n/continuous-price tree and perturbation remain incomplete. Review scope and boundaries: REVIEW_START_HERE.md.
