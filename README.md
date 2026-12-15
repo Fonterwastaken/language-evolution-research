@@ -31,3 +31,5 @@ Start with [reviewer entry point](REVIEW_START_HERE.md), [English technical brie
 ## RC104 — targeted review closure
 
 [New proof supplement](rc104/RESEARCH_RC104.md), [review decision and priority boundaries](rc104/REVIEW_DECISION.md), [exact checks](rc104/verify.py), [results](rc104/results.json), and `Formal/ReviewClosure.lean`. Scope: multi-trial truth-label testing, hidden class vs known dependence, and bounded-loss perturbations. This is a review checkpoint, not a peer-reviewed discovery announcement. Current compiler status is separate from prose proof and prior certificates.
+
+**Observed RC104 CI:** [137/137 declarations, all five workflows passed](VERIFICATION_RC104.md). Start with the [self-contained joint theorem](rc104/JOINT_THEOREM_REVIEW.md) or [review entry point](REVIEW_START_HERE.md). [External CommitmentBank diagnostic](rc104/EMPIRICAL_COMMITMENTBANK.md) is exploratory and complete-case only.

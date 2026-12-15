@@ -55,3 +55,5 @@ Repository, formal CI, original raw replay and specified external morphology dia
 ## RC104 review closure
 
 The three scoped papers are ready to circulate for targeted critical review, not for announcements of verified worldwide breakthroughs. RC104 supplies exact multi-trial learning bounds, an opposite-overlap hierarchical model, and a finite robustness proof, alongside an explicit claim-level review checklist. No human experiments or new priority clearance. Existing mathematical and empirical evidence must be interpreted under stated assumptions; all authorship, rights, independent review and institutional-ethics gates remain. See [RC104](rc104/RESEARCH_RC104.md) and [review decision](rc104/REVIEW_DECISION.md).
+
+Observed RC104 code certificate: 137 audited declarations, five successful CI workflows (VERIFICATION_RC104.md). The external CommitmentBank diagnostic adds English speaker-commitment evidence, not a direct replication of Polish NLI. Independent mathematical and linguistic review remains necessary; no ethics approval or prospective human results.

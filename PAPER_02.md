@@ -2,7 +2,7 @@
 title: "Matched exposure and transient transmission of meaning"
 subtitle: "Sharp spectral bounds and a controlled compositional transfer experiment"
 author: "Konrad Spyrka"
-date: "16 December 2026 | RC103 | Draft for critical review"
+date: "16 December 2026 | RC104 | Draft for critical review"
 ---
 
 # Abstract

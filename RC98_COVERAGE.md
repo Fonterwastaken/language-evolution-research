@@ -64,3 +64,6 @@ RC102 additionally supplies a full finite four-scene bounded-tree candidate (For
 ## RC104 model-level additions (compiler gate separate)
 
 P1: exact finite product likelihood overlap for full deterministic truth-labelled scenes and common garbling risk inequality; repeated garbling extremes and continuous interpolation have prose proof. General partition feasibility/covariance and finite-field proof gaps remain. P2: explicit hidden-class likelihood/posterior and transition for dependent forms, known vs unknown dependency contrast; not a full arbitrary Walsh basis/coding formalization. P3: finite TV uniform-loss continuity and strict-gap transfer encoded; general policy-class and continuous price-law proof remain analytical. New declarations are candidates until observed Lean CI.
+
+## RC104 observed compiler record
+137 declarations audited, 129 project + 8 RC101; see VERIFICATION_RC104.md. The RC104 encoded finite results above passed. The unmechanized general results and priority, independent review and empirical gates remain open.

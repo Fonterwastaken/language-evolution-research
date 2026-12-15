@@ -2,7 +2,7 @@
 title: "A sharp monotonicity transition in adaptive lexical inventories"
 subtitle: "An ecological decision model of the price of composition"
 author: "Konrad Spyrka"
-date: "16 December 2026 | RC103 | Draft for critical review"
+date: "16 December 2026 | RC104 | Draft for critical review"
 ---
 
 # Abstract

@@ -55,3 +55,6 @@ The bound is sharp for ℓ=B on the positive part of P−Q and zero elsewhere. I
 - Joint: A/B policy witness of 1/12 gap in MAP and posterior return remains strongest finite integration; model-level novelty is a candidate, not independent priority. No participant data or ethics approval. No claim of peer review or endorsement.
 
 The exact verification script tests 5,359 rational assertions: 1,259 product testing, 3,100 latent class, 1,000 robustness. All are synthetic. Current CI and review status are tracked separately.
+
+## Observed verification
+The 14 RC104 declarations compiled and passed axiom audit within 137 total declarations. All five code workflows passed; [verification record](../VERIFICATION_RC104.md). The prose-only extensions and scientific priority boundaries remain as stated.

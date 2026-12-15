@@ -18,3 +18,5 @@ Use REVIEW_START_HERE.md, VERIFICATION_RC103.md, rc103/RESEARCH_RC103.md, rc103/
 ## RC104
 
 See `rc104/RESEARCH_RC104.md`, `rc104/REVIEW_DECISION.md`, `Formal/ReviewClosure.lean`, and the exact results. The model-level distinctions are essential: label nesting constrains single-trial error but not entire learning curves; a known dependence and unknown class are different transmitted states; robust architecture exclusion requires a common policy class. No independent review/priority/human results. Private correspondence must remain outside the public repository.
+
+Observed RC104: VERIFICATION_RC104.md, 137 declarations, five green workflows at the certified code commit. The current reviewer entry point and self-contained joint theorem are the recommended starting materials. Keep the remaining coverage and publication gates open until independently resolved.

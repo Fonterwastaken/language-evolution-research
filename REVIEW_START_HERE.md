@@ -18,3 +18,7 @@ Before submission: resolve priority with specialists; author independently check
 ## RC104 precise extensions
 
 Read [RC104 proof supplement](rc104/RESEARCH_RC104.md) and [review decision matrix](rc104/REVIEW_DECISION.md): exact repeated-trial testing bounds, class-discovery versus known-dependence contrast, and a finite perturbation estimate. Do not conflate distinct estimands or announce verified novelty. Current CI is linked in the repository Actions page; older records are historical.
+
+The smallest self-contained joint result for review is [Matched task utility does not identify a meaning-learning experiment](rc104/JOINT_THEOREM_REVIEW.md). The [English speaker-commitment diagnostic](rc104/EMPIRICAL_COMMITMENTBANK.md) is exploratory and complete-case only.
+
+**Observed RC104 verification:** [137 audited declarations and five successful workflows](VERIFICATION_RC104.md). Run `python rc104/verify.py` for the new rational checks. The archived evidence supports the named finite results; it does not certify every general prose theorem.

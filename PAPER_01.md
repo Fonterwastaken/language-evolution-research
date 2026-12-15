@@ -1,7 +1,7 @@
 ---
 title: "Matched predictive experiments and the identification of meanings"
 author: "Konrad Spyrka"
-date: "16 December 2026 | RC103 | Draft for critical review"
+date: "16 December 2026 | RC104 | Draft for critical review"
 ---
 
 # Abstract
@@ -162,3 +162,7 @@ For nested truth-label probabilities b≤d, with common scene distribution and o
 # RC104 — exact learning-curve limits for deterministic truth labels
 
 The one-trial nested-label invariance in RC103 does not extend to repeated trials. For any two deterministic truth functions with disagreement probability D and marginal truth rates α,β, equal-prior optimal n-trial error with any common scene channel is bounded below by (1−D)^n/2 (full scene) and above by the Bayes error for Bin(n,α) versus Bin(n,β) (labels alone). Both bounds and all intermediate values are attainable by a common reveal/erasure channel. A nested example with α=1/4,β=3/4 gives identical one-trial errors 1/4 but two-trial errors 1/8 versus 1/4. This is a distinction between learning protocols, not a new general testing inequality. Proof and independent exact checks: [RC104](rc104/RESEARCH_RC104.md) §A.
+
+## Independent semantic diagnostic
+
+RC104 evaluates English CommitmentBank projection ratings on 733 complete items, holding out verb identities. Given factivity and embedding strongly predict ratings, and a context rating adds modest accuracy, with a negative leave-genre-out contrast on WSJ. This is not a Polish NLI replication or acquisition experiment. See [methods and results](rc104/EMPIRICAL_COMMITMENTBANK.md).

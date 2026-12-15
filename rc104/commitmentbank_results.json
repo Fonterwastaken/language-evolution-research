@@ -1,0 +1,187 @@
+{
+  "comparisons": {
+    "factive_minus_context_rating": {
+      "conditional_group_bootstrap95": [
+        -0.33854561435730957,
+        -0.014621696435864528
+      ],
+      "fixed_delta_mae": -0.17562596330772662,
+      "repeated_split_mean": -0.17474096753340013,
+      "repeated_split_range": [
+        -0.22803473815270348,
+        -0.12644142736840935
+      ]
+    },
+    "full_minus_context_embedding": {
+      "conditional_group_bootstrap95": [
+        -0.3791901330846221,
+        -0.06607105707970296
+      ],
+      "fixed_delta_mae": -0.22520306409666424,
+      "repeated_split_mean": -0.2390625825711342,
+      "repeated_split_range": [
+        -0.2898031312821361,
+        -0.19713413701652005
+      ]
+    },
+    "full_minus_factive_embedding": {
+      "conditional_group_bootstrap95": [
+        -0.04257883797205886,
+        -0.005822652188094302
+      ],
+      "fixed_delta_mae": -0.026273540166008136,
+      "repeated_split_mean": -0.02201544987557828,
+      "repeated_split_range": [
+        -0.026473344791138498,
+        -0.01671456348904954
+      ]
+    },
+    "full_minus_mean": {
+      "conditional_group_bootstrap95": [
+        -0.4731610861625488,
+        -0.16735441568299758
+      ],
+      "fixed_delta_mae": -0.32546154770903657,
+      "repeated_split_mean": -0.3260184324253648,
+      "repeated_split_range": [
+        -0.38430860035988923,
+        -0.2854617231368495
+      ]
+    }
+  },
+  "complete_cases": 733,
+  "embedding_counts": {
+    "conditional": 102,
+    "modal": 290,
+    "negation": 256,
+    "question": 85
+  },
+  "excluded": 467,
+  "factive_counts": {
+    "False": 538,
+    "True": 195
+  },
+  "genre_counts": {
+    "BNC": 632,
+    "WSJ": 101
+  },
+  "leave_genre_out_not_verb_disjoint": {
+    "BNC": {
+      "metrics": {
+        "context_embedding": {
+          "mae": 1.251513632501586,
+          "rmse": 1.527397546239878
+        },
+        "context_rating": {
+          "mae": 1.4282331190451767,
+          "rmse": 1.6900421271787551
+        },
+        "embedding": {
+          "mae": 1.2976845960007983,
+          "rmse": 1.5732191092422187
+        },
+        "factive": {
+          "mae": 1.172924070890341,
+          "rmse": 1.4330765067552507
+        },
+        "factive_context": {
+          "mae": 1.1389232972964878,
+          "rmse": 1.398700817871773
+        },
+        "factive_embedding": {
+          "mae": 1.018796240565733,
+          "rmse": 1.2699872016909706
+        },
+        "full": {
+          "mae": 0.9891700356501436,
+          "rmse": 1.238407676508788
+        },
+        "mean": {
+          "mae": 1.479587321580195,
+          "rmse": 1.7375133196545411
+        }
+      },
+      "n": 632
+    },
+    "WSJ": {
+      "metrics": {
+        "context_embedding": {
+          "mae": 1.0280169807588189,
+          "rmse": 1.2471855085946182
+        },
+        "context_rating": {
+          "mae": 1.2068130230516276,
+          "rmse": 1.446856011441558
+        },
+        "embedding": {
+          "mae": 1.050221724550326,
+          "rmse": 1.264848603813392
+        },
+        "factive": {
+          "mae": 0.9305840863195601,
+          "rmse": 1.1709354265762506
+        },
+        "factive_context": {
+          "mae": 0.9471215569485989,
+          "rmse": 1.1590191386663307
+        },
+        "factive_embedding": {
+          "mae": 0.7038344372738238,
+          "rmse": 0.9207721881622754
+        },
+        "full": {
+          "mae": 0.7167249943233128,
+          "rmse": 0.9066568663182221
+        },
+        "mean": {
+          "mae": 1.2181726260189405,
+          "rmse": 1.4681117191824975
+        }
+      },
+      "n": 101
+    }
+  },
+  "mean_metrics_over_20_repeated_verb_splits": {
+    "context_embedding": {
+      "mae": 1.2200412359655282,
+      "rmse": 1.469649065689016
+    },
+    "context_rating": {
+      "mae": 1.2514716898949214,
+      "rmse": 1.4978983665378038
+    },
+    "embedding": {
+      "mae": 1.2666322201131606,
+      "rmse": 1.5192701959761015
+    },
+    "factive": {
+      "mae": 1.0767307223615212,
+      "rmse": 1.3435567911004256
+    },
+    "factive_context": {
+      "mae": 1.0492717572650374,
+      "rmse": 1.3100983927467156
+    },
+    "factive_embedding": {
+      "mae": 1.002994103269972,
+      "rmse": 1.2590340861030276
+    },
+    "full": {
+      "mae": 0.9809786533943938,
+      "rmse": 1.2301663786218158
+    },
+    "mean": {
+      "mae": 1.3069970858197588,
+      "rmse": 1.5525678560995062
+    }
+  },
+  "scope": "English projection ratings; exploratory diagnostic, not replication of Polish NLI or testing semantic acquisition. Context ratings and factivity are supplied annotations. Cluster bootstrap conditional on fixed predictions, not full training uncertainty. 20 refits measure split sensitivity, not population CI.",
+  "source": {
+    "citation": "de Marneffe, Simons & Tonhauser 2019, The CommitmentBank: Investigating projection in naturally occurring discourse",
+    "commit": "14ea91f56e3575b011d28fca5c37a1f5e92769b7",
+    "git_blob": "2888245bbbd955279d55be614e05b348bce1949c",
+    "sha256": "e06d30b2e197fe88b9917c049c534df74d35d37eddb2a55f6e7112c56e016401"
+  },
+  "total_rows": 1200,
+  "verb_groups": 36
+}
