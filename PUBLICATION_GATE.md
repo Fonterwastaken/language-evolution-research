@@ -1,0 +1,39 @@
+# RC97 critical review and publication gate
+
+## Scope and status
+
+Reopened RC96, verified 34/34 declared SHA256 entries, reran four RC96 scripts (42,065 exact assertions), preserved earlier recorded 7,576 exact assertions, and ran new 19,630 exact checks (P1 705 / P2 18,413 / P3 512). New total rerun/new RC96–97 61,695; including the recorded historical RC94–95 rerun, 69,271. No independent review or formal certification. The prior mathematical results remain under their original assumptions. RC97 supplies four extensions/corrections, not a resolution of all outstanding theoretical problems.
+
+| Paper | New mathematical work | Limits | Gate |
+|---|---|---|---|
+| 01 | P1-97 exact pair Bayes error for arbitrary cue disagreement; strict monotonicity and multiway sufficient design bound | Classical testing/Hellinger; no general multiway exact result from pairwise geometry | External proof/priority review; new acquisition data |
+| 02 | P2-97A general finite MAP threshold; P2-97B mismatch drift identity and exact counterexample without symmetry | Linear quotient/monotonicity not extended to arbitrary classes; prior/temperature assumptions matter | External proof review, theorem comparison, formal encoding, calibrated experimental evidence |
+| 03 | P3-97 sharp price design threshold for four equal-mass scenes; geometry trade-off | Restricted decision model, no human lexical derivation; unequal scene probabilities not solved | Compare costly tests / quantization, independent review, experimental cost calibration |
+
+## Priority and prior work
+
+Griffiths & Kalish (2007), https://doi.org/10.1080/15326900701326576, already studied Bayesian iterated learning including noisy two-language MAP, Gibbs and EM connections. Kirby, Dowman & Griffiths (2007), https://doi.org/10.1073/pnas.0608222104, already used exponentiated posterior and derived powered-prior stationarity under special likelihood conditions. See https://linglib.io/docs/Studies/KirbyDowmanGriffiths2007.html for a formal exposition of those conditions. We do not claim these mechanisms as novel. P2-97's strongest candidate is the restricted exact sign/distortion criterion together with a matched exposure construction, not the algebraic identity in isolation. P1 uses classical Blackwell and testing machinery; the matched experiment partition constraints are the relevant candidate. P3 uses familiar finite decision-tree and Bayes-risk methods; the all-optima architecture phase under a specific reusable-predicate constraint and the sharp threshold design are the candidate. See AUDIT_RC96.md for earlier sources. Search is nonexhaustive; absence of an identical theorem in checked sources is not evidence of global priority.
+
+## Explicit remaining blockers
+
+1. Independent mathematician and linguist review of actual proof statements and assumptions, full bibliographic cross-check, and author verification/disclosure of AI assistance according to target venue policy.
+2. Full formalization (not merely algebraic lemmas) and a successful Lean CI run; no repository creation operation in connected GitHub interface and no local git network access.
+3. Run pinned empirical replay, export clustered individual predictions, validate on independent corpus and quantify uncertainty. Existing results do not favor a unique mechanism.
+4. Prospective experiments require institutional oversight, ethical approval as applicable, participant consent, calibration, pilot, locked preregistration and actual observations. No results invented.
+5. A unified endogenous mechanism linking optimized lexicon to observation channel and learning prior remains open. Do not frame the three papers as a proven general language-origin theory.
+6. Public repository pack contains updated Markdown sources and runnable candidates, not a final journal submission; choose venue and license, review metadata and rights. Keep historical archives offline unless cleared for disclosure.
+
+Recommendation: circulate Paper 02 as a narrowly scoped mathematical review draft first; do not label it a verified breakthrough. Paper 01 and Paper 03 can likewise be circulated as drafts, with negative results and limitations. A preprint can be theoretical without human data if the scope, correctness, priority and disclosure are appropriate; empirical claims require actual data.
+
+## RC98 formalization update
+
+46 candidate Lean theorem declarations; exact source coverage and 11,578 new rational checks passed. No compiler execution or CI result. The full claim ledger is in `RC98_COVERAGE.md`. Full mathematical formalization and green CI remain open P0 gates. No publication or empirical claims were upgraded.
+
+## RC99
+Internal adversarial proof and literature audit completed at the scope described in RC99_PROOF_AUDIT.md and PRIORITY_RC99.md. New exact checks: 4,781. Added explicit P1 higher-order geometry counterexample and narrowed claims/citations. External review (EXTERNAL_REVIEW_RC99.md), complete Lean and global priority remain open. No empirical status change.
+
+## RC100
+All three original Git blob identities and 30 full-corpus mask counts plus six NLI confusion matrices reproduced in the connector execution. New paired cluster bootstrap, NLI factivity ablation and largest-component deletion sensitivity completed. See EMPIRICAL_RC100.md. The conditional uncertainty gate is met for the original exploratory diagnostics, not the population/generalization gate. True external validation, full retraining uncertainty and human experiments remain outstanding; local real-data replay/CI is still unobserved. Paper 03 empirical status unchanged. RC98 and external review still open.
+
+## RC101 repository integration
+The repository now exists. At commit f09cbb1e83be0bccc1f566da40e7e414ca333b0ff36f2bf0e07c728ef0688af9, RC100 raw replay and RC99/RC101 exact checks passed in GitHub Actions. This resolves the original network-execution blocker for those exploratory results, not independent validation or human data. Lean install was successful but initial build failed for missing Lake manifest; the workflow now resolves dependencies before compilation. See live CI. RC101 derives a finite endogenous fee-to-transcript example only; no general language-origin theorem is asserted.

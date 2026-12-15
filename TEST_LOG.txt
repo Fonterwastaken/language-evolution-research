@@ -1,0 +1,10 @@
+RC95 original integrity: 28/28 declared SHA256 entries OK (see RC95_rerun.log).
+RC94/95 checks: 6619 + 957 = 7576, actually rerun.
+RC96 verify_rc96.py: 36796 exact assertions.
+RC96 verify_soft.py: 3564 (four-bit) + 900 (general binary channel) exact assertions.
+RC96 verify_lexical.py: 421 exact assertions.
+RC96 verify_bridge.py: 384 exact assertions.
+Total RC96: 42065, cumulative rerun+new: 49641.
+Corpus source Git blob hashes: 3/3 matched; analyses executed in connector environment.
+Node --check: NLI_nested.mjs and morphology_full.mjs passed.
+Local raw data replay blocked (DNS); no Lean installation or proof compilation, no external review.

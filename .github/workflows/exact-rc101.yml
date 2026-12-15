@@ -1,4 +1,4 @@
-name: Exact RC101 enumeration
+name: Exact RC96–RC101 enumeration
 on: [push, pull_request, workflow_dispatch]
 permissions:
   contents: read
@@ -6,21 +6,33 @@ jobs:
   exact:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout pinned Git SHA-256 commit
+      - name: Checkout exact commit (SHA-1 or SHA-256)
         shell: bash
         run: |
           set -euo pipefail
-          git init --object-format=sha256 .
+          case "${#GITHUB_SHA}" in
+            40) format=sha1 ;;
+            64) format=sha256 ;;
+            *) echo "Unsupported commit hash format" >&2; exit 1 ;;
+          esac
+          git init --object-format="$format" .
           git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
           if ! git fetch --no-tags --depth=1 origin "$GITHUB_SHA"; then
             git fetch --no-tags --depth=1 origin "$GITHUB_REF"
           fi
           git checkout --detach FETCH_HEAD
           test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
-          git rev-parse HEAD
-      - name: Record actual checked-out commit
-        run: |
           git rev-parse HEAD | tee checkout-commit.log
           echo "Checked-out commit: $(git rev-parse HEAD)" >> "$GITHUB_STEP_SUMMARY"
-      - run: python3 rc101/verify.py > rc101_actual.json && diff -u rc101/results.json rc101_actual.json
-      - run: python3 verify_rc99.py
+      - name: Run exact regression suites
+        run: |
+          python3 verify_rc96.py
+          python3 verify_soft.py
+          python3 verify_lexical.py
+          python3 verify_bridge.py
+          python3 verify_rc97.py
+          python3 verify_rc98.py
+          python3 verify_rc99.py
+          python3 scripts/check_lean_source.py
+          python3 rc101/verify.py > rc101_actual.json
+          diff -u rc101/results.json rc101_actual.json

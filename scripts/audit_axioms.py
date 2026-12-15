@@ -1,3 +1,4 @@
+"""Check every declared theorem, with exact compiler axiom report names."""
 from pathlib import Path
 import re
 allowed = {'propext','Classical.choice','Quot.sound'}

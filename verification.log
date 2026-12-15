@@ -1,0 +1,4 @@
+{'MAP projected class and tie probabilities': 10380, 'conditional stochasticity': 10948, 'quotient row normalization and reset': 8040, 'exact stationary formula': 2408, 'covering-radius threshold': 2408, 'prior-ratio monotonicity': 2408, 'matched-reset monotonicity': 11, 'matched-reset resolvent': 11, 'rectangle matched mask marginals': 20, 'RC95 generalized formula recovered': 12, 'rectangle reset closed form': 60, 'multiway Bayes success': 72, 'RC95 pairwise formula recovered': 18}
+TOTAL 36796
+soft posterior exact assertions: 3564
+lexical exact assertions: 421

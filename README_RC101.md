@@ -1,0 +1,3 @@
+# RC101 merged working repository
+
+This package now includes both RC100 public-ready source and RC101 overlay. `rc101/RESEARCH_RC101.md` contains new working proofs, `rc101/verify.py` exact finite enumeration, `rc101/results.json` the recorded output, `rc101/lean/RC101Bridge.lean` eight candidate Lean declarations. Active workflows use exact commit checkout, separately test mathematical code, raw empirical data replay and Lean. The latest status is in README.md and actual GitHub Actions logs. Full manuscript formalization, independent peer review, priority clearance and prospective human evidence remain open. No original historical checkpoint archives or third-party raw corpus are published in this package.

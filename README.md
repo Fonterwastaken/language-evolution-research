@@ -1,3 +1,19 @@
-# Language evolution research — RC100/RC101
+# Language evolution research — RC100 / RC101
 
-Public research drafts, not peer-reviewed. Staged import of formal sources and manuscripts. Full checkpoint and empirical support files still need import. Lean CI checks candidate declarations only; see RC98_COVERAGE.md for outstanding proofs. No certification is claimed until actual CI succeeds.
+Konrad Spyrka. AI-assisted research drafts, not peer-reviewed. The three manuscripts are conditional mathematical models, not a proven general theory of language evolution. No prospective human experimental results are claimed.
+
+## Manuscripts
+
+- [Paper 01](PAPER_01.md) — matched predictive experiments and semantic identification.
+- [Paper 02](PAPER_02.md) — matched exposure and transient transmission of meaning.
+- [Paper 03](PAPER_03.md) — adaptive lexical inventories and a cost transition.
+- [RC101 finite bridge](rc101/RESEARCH_RC101.md) — task-optimal observation channels, their identification and posterior-sampling recovery rates, and a counterexample to general scalar ordering.
+
+## Reproduction and verification
+
+- [RC100 empirical report](EMPIRICAL_RC100.md), [results](RC100_results.json), [source hashes](SOURCE_HASHES.tsv). [Raw data CI](https://github.com/Fonterwastaken/language-evolution-research/actions/runs/49664246095) successfully replayed the three pinned source blobs at commit `f09cbb1e83be0bccc1f566da40e7e414ca333b0ff36f2bf0e07c728ef0688af9`.
+- [RC99/RC101 exact checks](https://github.com/Fonterwastaken/language-evolution-research/actions/runs/49664246202) passed at the same commit. These are finite synthetic checks, not human evidence or general proof certificates.
+- [Lean Actions](https://github.com/Fonterwastaken/language-evolution-research/actions): pinned Lean/mathlib v4.19.0, 46 RC98 + 8 RC101 candidate theorem declarations. Check actual run and axiom logs before making any claim of compilation. [Coverage ledger](RC98_COVERAGE.md) lists the manuscript-level gaps. A green build of candidate lemmas would not constitute full manuscript formalization.
+- [Proof supplements](MATHEMATICS_RC96.md), [RC97](MATHEMATICS_RC97.md), [RC99 audit](RC99_PROOF_AUDIT.md), [priority ledger](PRIORITY_RC99.md), [publication gate](PUBLICATION_GATE.md), [handoff](HANDOFF.md).
+
+The original RC100 source and RC101 overlay are preserved in this merged working package, with old workflow/README/handoff/hash files stored under `historical/rc100/`. Active workflows use an exact SHA-1/SHA-256 checkout, run raw replay, exact regression checks and Lean separately. Historical nested checkpoint ZIPs are **not** redistributed publicly; see [archive provenance](HISTORICAL_ARCHIVES.tsv). No third-party raw corpus is included. No license for original materials is assigned without author approval.

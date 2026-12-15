@@ -1,0 +1,50 @@
+name: RC99 mathematical verification
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  exact-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run exact tests
+        run: |
+          python verify_rc96.py
+          python verify_soft.py
+          python verify_lexical.py
+          python verify_bridge.py
+          python verify_rc97.py
+          python verify_rc98.py
+          python verify_rc99.py
+          python scripts/check_lean_source.py
+  lean:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/check_lean_source.py
+      - uses: leanprover/lean-action@v1
+        with:
+          build: true
+          test: false
+          lint: false
+          use-mathlib-cache: true
+      - name: Audit every theorem with the compiler
+        shell: bash
+        run: |
+          set -euo pipefail
+          lake build Formal
+          lake env lean Formal/Audit.lean 2>&1 | tee lean-axioms.log
+          python scripts/check_lean_source.py lean-axioms.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: lean-axioms
+          path: lean-axioms.log
+          if-no-files-found: warn

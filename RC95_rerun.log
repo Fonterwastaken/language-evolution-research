@@ -1,0 +1,34 @@
+./COMBO_SYNTHESIS.md: OK
+./COMBO_SYNTHESIS.pdf: OK
+./EMPIRICAL_REPORT.md: OK
+./HANDOFF.md: OK
+./MATHEMATICS.md: OK
+./PAPER_01.md: OK
+./PAPER_01.pdf: OK
+./PAPER_02.md: OK
+./PAPER_02.pdf: OK
+./PAPER_03.md: OK
+./PAPER_03.pdf: OK
+./RC94_RERUN.txt: OK
+./RC94_original.zip: OK
+./README.md: OK
+./REVIEW_PACKET.md: OK
+./SEMANTIC_DIAGNOSTICS_PL.md: OK
+./TEST_LOG.txt: OK
+./TRANSMISSION_AND_MAP.md: OK
+./figures/phase.png: OK
+./figures/transfer.png: OK
+./map_generalization.csv: OK
+./morphology.mjs: OK
+./rc94_rerun/map_predictions.csv: OK
+./rc94_rerun/paradigm_predictions.csv: OK
+./rc94_rerun/verify_rc94.py: OK
+./record_results.py: OK
+./results_morphology.csv: OK
+./results_semantics.csv: OK
+./schedule_morphology.csv: OK
+./semantics.mjs: OK
+./verify_map.py: OK
+{'regular class size': 2, 'MAP maximum and tie counts': 640, 'conditional odd count': 160, 'stationary balance': 12, 'closed form': 116, 'tempered-prior detailed balance': 27} TOTAL 957
+{'matched marginals': 6, 'graph MAP prediction': 8, 'graph posterior retention': 8, 'code size': 1, 'MAP matched marginals': 8, 'MAP posterior support': 320, 'MAP transition mass': 2560, 'MAP exact lumped transitions': 2560, 'stationary range': 10, 'stationary balance': 4, 'binary Gibbs thinning': 36, 'binary retention range': 9, 'nested meaning TV': 1089}
+TOTAL 6619

@@ -7,22 +7,26 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - name: Checkout pinned Git SHA-256 commit
+      - name: Checkout exact commit (SHA-1 or SHA-256)
         shell: bash
         run: |
           set -euo pipefail
-          git init --object-format=sha256 .
+          case "${#GITHUB_SHA}" in
+            40) format=sha1 ;;
+            64) format=sha256 ;;
+            *) echo "Unsupported commit hash format" >&2; exit 1 ;;
+          esac
+          git init --object-format="$format" .
           git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
           if ! git fetch --no-tags --depth=1 origin "$GITHUB_SHA"; then
             git fetch --no-tags --depth=1 origin "$GITHUB_REF"
           fi
           git checkout --detach FETCH_HEAD
           test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
-          git rev-parse HEAD
-      - name: Record actual checked-out commit
-        run: |
           git rev-parse HEAD | tee checkout-commit.log
           echo "Checked-out commit: $(git rev-parse HEAD)" >> "$GITHUB_STEP_SUMMARY"
+      - name: Check declarations and source coverage
+        run: python3 scripts/check_lean_source.py
       - name: Install pinned Lean toolchain and resolve Lake dependencies
         shell: bash
         run: |
@@ -32,7 +36,7 @@ jobs:
           echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
           elan toolchain install "$(cat lean-toolchain)"
           lean --version
-          lake update
+          if [ ! -f lake-manifest.json ]; then lake update; fi
           lake exe cache get
       - name: Build formal project
         shell: bash
@@ -40,10 +44,12 @@ jobs:
           set -euo pipefail
           lake build 2>&1 | tee lean-build.log
       - name: Audit axiom dependencies
+        shell: bash
         run: |
           set -euo pipefail
           lake env lean Formal/Audit.lean 2>&1 | tee lean-axioms.log
           lake env lean rc101/lean/RC101Bridge.lean 2>&1 | tee rc101-axioms.log
+          python3 scripts/check_lean_source.py lean-axioms.log
           python3 scripts/audit_axioms.py
       - uses: actions/upload-artifact@v4
         if: always()

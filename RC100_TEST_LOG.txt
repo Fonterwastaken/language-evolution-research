@@ -1,0 +1,4 @@
+deu synthetic legacy/new predictions match; bootstrap ran
+pol synthetic legacy/new predictions match; bootstrap ran
+NLI synthetic legacy/new predictions match; bootstrap/ablation ran
+Actual connector execution: 3/3 source Git SHA-1 and byte lengths matched. 30/30 full-corpus overall mask counts, 6/6 NLI historical confusion matrices matched. 4,000 bootstrap draws per source, 12,000 total. Local node syntax checks passed for both RC100 scripts. Local raw replay blocked by DNS (curl exit 6). No GitHub Actions run. Recorded aggregate parity checked locally against previous CSV/JSON; local fixtures not empirical evidence.

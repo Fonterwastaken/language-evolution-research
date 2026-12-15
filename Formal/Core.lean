@@ -27,7 +27,7 @@ theorem asymmetric_example :
   norm_num
 
 -- P2-97A: abstract pointwise MAP criterion (not the Markov-chain proof).
-theorem map_threshold {Y : Type} (R Λ : ℝ) (ratio : Y → ℝ)
+theorem map_threshold {Y : Type*} (R Λ : ℝ) (ratio : Y → ℝ)
     (hmax : ∀ y, ratio y ≤ Λ) (hatt : ∃ y, ratio y = Λ) :
     (∀ y, ratio y < R) ↔ Λ < R := by
   constructor

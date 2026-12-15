@@ -1,0 +1,45 @@
+name: RC101 verification
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  exact-model:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 rc101/verify.py > rc101_actual.json && diff -u rc101/results.json rc101_actual.json
+  lean:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install elan
+        run: |
+          curl --proto '=https' --tlsv1.2 -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Verify checkpoint and RC101 candidate
+        shell: bash
+        run: |
+          set -euo pipefail
+          mapfile -t roots < <(find . -name lean-toolchain -not -path '*/.lake/*' -not -path '*/.git/*')
+          if [ "${#roots[@]}" -ne 1 ]; then echo 'Expected exactly one checkpoint lean-toolchain'; exit 1; fi
+          root="$PWD"
+          cd "$(dirname "${roots[0]}")"
+          lean --version
+          lake exe cache get
+          lake build 2>&1 | tee "$RUNNER_TEMP/lean-build.log"
+          mapfile -t audits < <(find . -name Audit.lean -not -path '*/.lake/*')
+          if [ "${#audits[@]}" -ne 1 ]; then echo 'Expected one existing RC98 Audit.lean'; exit 1; fi
+          lake env lean "${audits[0]}" 2>&1 | tee "$RUNNER_TEMP/lean-audit.log"
+          lake env lean "$root/rc101/lean/RC101Bridge.lean" 2>&1 | tee "$RUNNER_TEMP/rc101-lean.log"
+          python3 "$root/rc101/check_axioms.py" "$RUNNER_TEMP/lean-audit.log" "$RUNNER_TEMP/rc101-lean.log"
+  raw-replay:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python3 scripts/test_rc100_fixtures.py
+      - run: python3 scripts/replay_rc100.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

@@ -1,27 +1,33 @@
 name: RC100 pinned raw-data replay
-on: [push, workflow_dispatch]
+on: [push, pull_request, workflow_dispatch]
 permissions:
   contents: read
 jobs:
   replay:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout pinned Git SHA-256 commit
+      - name: Checkout exact commit (SHA-1 or SHA-256)
         shell: bash
         run: |
           set -euo pipefail
-          git init --object-format=sha256 .
+          case "${#GITHUB_SHA}" in
+            40) format=sha1 ;;
+            64) format=sha256 ;;
+            *) echo "Unsupported commit hash format" >&2; exit 1 ;;
+          esac
+          git init --object-format="$format" .
           git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
           if ! git fetch --no-tags --depth=1 origin "$GITHUB_SHA"; then
             git fetch --no-tags --depth=1 origin "$GITHUB_REF"
           fi
           git checkout --detach FETCH_HEAD
           test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
-          git rev-parse HEAD
-      - run: git rev-parse HEAD
+          git rev-parse HEAD | tee checkout-commit.log
+          echo "Checked-out commit: $(git rev-parse HEAD)" >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - run: python3 scripts/test_rc100_fixtures.py
       - run: python3 scripts/replay_rc100.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
