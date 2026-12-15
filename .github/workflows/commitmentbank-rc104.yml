@@ -1,0 +1,28 @@
+name: RC104 independent speaker-commitment diagnostic
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  commitmentbank:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout exact commit
+        shell: bash
+        run: |
+          set -euo pipefail
+          case "${#GITHUB_SHA}" in
+            40) format=sha1 ;;
+            64) format=sha256 ;;
+            *) exit 1 ;;
+          esac
+          git init --object-format="$format" .
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          if ! git fetch --no-tags --depth=1 origin "$GITHUB_SHA"; then git fetch --no-tags --depth=1 origin "$GITHUB_REF"; fi
+          git checkout --detach FETCH_HEAD
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+      - name: Pinned corpus diagnostic with grouped refits
+        run: python3 rc104/commitmentbank.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rc104-commitmentbank-aggregates
+          path: rc104/commitmentbank_results.json
