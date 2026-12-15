@@ -37,6 +37,7 @@ jobs:
           elan toolchain install "$(cat lean-toolchain)"
           lean --version
           if [ ! -f lake-manifest.json ]; then lake update; fi
+          cat lake-manifest.json
           lake exe cache get
       - name: Build formal project
         shell: bash

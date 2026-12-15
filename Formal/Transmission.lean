@@ -252,7 +252,9 @@ theorem stationary_MAP_threshold {H Y : Type*} [Fintype H] [Fintype Y]
     rw [div_lt_iff₀ (hMC y)]
     simpa only [hselect] using all_maximizers_regular C
       (fun i => if C i then R*L i y else L i y) (R*MC y) (MI y) hcc hii hac hai
-  rw [← LinguisticsRC97.map_threshold R Λ (fun y => MI y/MC y) hmax hatt]
+  have hthreshold : (∀ y : Y, MI y / MC y < R) ↔ Λ < R :=
+    LinguisticsRC97.map_threshold (Y := Y) R Λ (fun y : Y => MI y / MC y) hmax hatt
+  rw [← hthreshold]
   constructor
   · intro h y
     apply (hmap y).1

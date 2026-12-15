@@ -24,6 +24,8 @@ jobs:
           test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
           git rev-parse HEAD | tee checkout-commit.log
           echo "Checked-out commit: $(git rev-parse HEAD)" >> "$GITHUB_STEP_SUMMARY"
+      - name: Verify source package SHA-256 manifest
+        run: sha256sum -c SHA256SUMS.txt
       - name: Run exact regression suites
         run: |
           python3 verify_rc96.py
