@@ -77,7 +77,7 @@ structure PhaseStats where
   regret : ℕ
   paid : ℕ
   leaves : ℕ
-  deriving DecidableEq, BEq, Repr
+  deriving DecidableEq, Repr
 
 def addStats (a b : PhaseStats) : PhaseStats :=
   ⟨a.regret+b.regret, a.paid+b.paid, a.leaves+b.leaves⟩
@@ -155,17 +155,34 @@ theorem finite_phase_property (inv : List ℕ) (s : PhaseStats)
   unfold phaseCheck at he
   exact of_decide_eq_true he
 
-def phaseCost (g : ℝ) (s : PhaseStats) : ℝ := (s.regret : ℝ)/72 + g*(s.paid : ℝ)/12
+noncomputable def phaseCost (g : ℝ) (s : PhaseStats) : ℝ := (s.regret : ℝ)/72 + g*(s.paid : ℝ)/12
 
 def finiteOptimal (g : ℝ) (inv : List ℕ) (s : PhaseStats) : Prop :=
   validStats inv s ∧ ∀ j t, validStats j t → phaseCost g s ≤ phaseCost g t
 
 -- Witnesses from actual legal trees, not a separately stipulated loss frontier.
 theorem low_witness : validStats [6,12] ⟨0,4,8⟩ := by
-  constructor <;> decide
+  let a : QueryTree := .split 12 (.split 6 .leaf .leaf) .leaf
+  let b : QueryTree := .split 12 .leaf .leaf
+  let c : QueryTree := .split 6 (.split 12 .leaf .leaf) .leaf
+  have h := legal_policy_stats [6,12] a b c (by decide)
+    (mem_legal_tree 2 scenes [6,12] a (by decide))
+    (mem_legal_tree 2 scenes [6,12] b (by decide))
+    (mem_legal_tree 2 scenes [6,12] c (by decide))
+  have he : policyStats a b c = ⟨0,4,8⟩ := by decide
+  rw [he] at h
+  exact h
 
 theorem high_witness : validStats [8,14] ⟨1,0,6⟩ := by
-  constructor <;> decide
+  let a : QueryTree := .split 14 .leaf .leaf
+  let b : QueryTree := .split 8 .leaf .leaf
+  have h := legal_policy_stats [8,14] a b b (by decide)
+    (mem_legal_tree 2 scenes [8,14] a (by decide))
+    (mem_legal_tree 2 scenes [8,14] b (by decide))
+    (mem_legal_tree 2 scenes [8,14] b (by decide))
+  have he : policyStats a b b = ⟨1,0,6⟩ := by decide
+  rw [he] at h
+  exact h
 
 theorem phase_lower (inv : List ℕ) (s : PhaseStats) (h : validStats inv s)
     (g : ℝ) (hg : 0 ≤ g) : min (g/3) (1/72) ≤ phaseCost g s := by
