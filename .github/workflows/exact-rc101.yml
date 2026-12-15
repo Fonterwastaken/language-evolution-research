@@ -1,0 +1,11 @@
+name: Exact RC101 enumeration
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  exact:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 rc101/verify.py > rc101_actual.json && diff -u rc101/results.json rc101_actual.json
+      - run: python3 verify_rc99.py

@@ -1,0 +1,85 @@
+{
+  "inventories": 29,
+  "affine_lines": 54,
+  "positive_fee_checks": 81,
+  "examples": [
+    {
+      "fee": "1/48",
+      "loss": "1/144",
+      "optimal_inventories": 2,
+      "return_range": [
+        "2/3",
+        "2/3"
+      ]
+    },
+    {
+      "fee": "1/24",
+      "loss": "1/72",
+      "optimal_inventories": 5,
+      "return_range": [
+        "5/12",
+        "2/3"
+      ]
+    },
+    {
+      "fee": "1/12",
+      "loss": "1/72",
+      "optimal_inventories": 3,
+      "return_range": [
+        "5/12",
+        "1/2"
+      ]
+    },
+    {
+      "fee": "1/4",
+      "loss": "1/72",
+      "optimal_inventories": 3,
+      "return_range": [
+        "5/12",
+        "1/2"
+      ]
+    }
+  ],
+  "low_kernel": [
+    [
+      "2/3",
+      "1/3",
+      "0",
+      "0"
+    ],
+    [
+      "1/3",
+      "2/3",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "2/3",
+      "1/3"
+    ],
+    [
+      "0",
+      "0",
+      "1/3",
+      "2/3"
+    ]
+  ],
+  "low_spectrum": [
+    "1",
+    "1",
+    "1/3",
+    "1/3"
+  ],
+  "rank_reversal": {
+    "A": [
+      "7/10",
+      "7/10"
+    ],
+    "B": [
+      "3/4",
+      "5/8"
+    ]
+  }
+}

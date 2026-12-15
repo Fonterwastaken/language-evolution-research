@@ -1,0 +1,3 @@
+# RC99 handoff
+
+Read RC99_PROOF_AUDIT.md, PRIORITY_RC99.md, EXTERNAL_REVIEW_RC99.md and PUBLICATION_GATE.md first. RC98 remains the formalization baseline (46 candidate declarations, zero verified by kernel). Run python verify_rc99.py for 4,781 new exact checks. All three manuscripts now carry RC99 proof/priority notes. Preserve negative results and RC98 historical claims; no new human data or external independent review. The highest priority remains actual Lean CI and external proof/priority evaluation, then RC100 empirical replay. The full previous handoff is HANDOFF_RC98.md; prior checkpoints and earlier source archives are preserved.

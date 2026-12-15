@@ -1,0 +1,21 @@
+RC98 exact rational checks (not Lean):
+MAP stationarity: 720
+MAP threshold including ties: 720
+agreement lower bound: 175
+boundary fee inequality: 500
+cue normalization: 175
+distance monotonicity: 150
+harmonic fee upper: 500
+harmonic geometry: 500
+integrated clipping: 500
+midpoint crossing: 500
+orbit stationary sign: 180
+posterior collision bridge: 300
+posterior prior stationary: 180
+recovery recurrence: 3600
+recursive risk matches joint likelihood: 175
+single-trial risk: 35
+stationary column support: 2548
+strict distance monotonicity: 120
+TOTAL 11578
+Source gate: 46 theorem declarations, 5 modules, exact audit coverage. Not compilation.

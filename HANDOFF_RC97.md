@@ -1,0 +1,5 @@
+# RC97 handoff
+
+Read README.md, PUBLICATION_GATE.md, MATHEMATICS_RC97.md, FORMALIZATION.md, EMPIRICAL_RC97.md, EXPERIMENTS_RC97.md. Earlier handoff is HANDOFF_RC96.md; original RC96 archive retained in full local checkpoint. Prior proofs and empirical reports remain present. New tests: `python verify_rc97.py` (19,630 exact checks). All RC96 four scripts rerun before extension. Do not confuse finite tests with full proof or Lean status.
+
+First next action: create a dedicated public GitHub repository (suggested name `linguistics-matched-experiments`), push curated repository package, inspect actual Actions build results and fix failures. Full mathematical formalization and proof review are separate from CI setup. No repository was created in RC97. Next science: independent proof/priority review of P2 matched-exposure sign criterion, individual prediction export and grouped uncertainty, then externally supervised calibrated experiment. Preserve asymmetric counterexample and empirical competitor results. No claim of complete unified theory.

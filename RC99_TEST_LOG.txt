@@ -1,0 +1,16 @@
+P1 BSC posterior 384
+P1 common source marginal 144
+P1 cue uniform 96
+P1 distinct multiway with same pair geometry 3
+P1 exact multiway success 9
+P1 joint nonnegative 9
+P1 pair distance 54
+P2 flattened sign 150
+P2 stationary balance 600
+P2 symmetric powered sign 600
+P3 high fee plateau below B 12
+P3 high optimum cuts 14
+P3 low optimum nonmonotone 584
+P3 one-read uniform gap 2110
+P3 strict free composition improvement 12
+TOTAL 4781
