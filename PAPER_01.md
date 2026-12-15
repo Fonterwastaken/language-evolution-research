@@ -1,7 +1,7 @@
 ---
 title: "Matched predictive experiments and the identification of meanings"
 author: "Konrad Spyrka"
-date: "15 December 2026 | RC99 | Draft for critical review"
+date: "15 December 2026 | RC102 | Draft for critical review"
 ---
 
 # Abstract
@@ -147,3 +147,7 @@ Even with the same independent four-sign source, common uniform cue alphabet, ev
 # RC100 empirical uncertainty and ablation
 
 All six prior confusion matrices were reproduced on the pinned original source. On fixed group-held-out predictions, 4,000 paired connected-component bootstrap draws give a nominal 95% interval [.0653,.1384] for the nested class-prior decision adjustment's macro-F1 difference versus independent evidence (point +.1134). The largest component contains 43.5% of all observations. Excluding its predictions, the difference remains +.1047; no retraining is implied. Dropping expert factivity and independently tuning the class-prior correction reduces macro-F1 from .7158 to .4901 (delta −.2257, interval [−.2718,−.1277]). The strong dependence on annotated factivity and potentially related features reinforces that this diagnostic is not evidence of acquisition or semantic identifiability. See [RC100 empirical report](EMPIRICAL_RC100.md) for all limitations.
+
+# RC102 — task-optimal transcripts and known-meaning controls
+
+A labelled meaning-hypothesis channel is induced by a task-optimal transcript: $A(y,b|i)=\sum_x \mu(x)Q(y|x)\mathbf1[b_i(x)=b]$. Two optimal four-scene policies with the same inventory and cost preserve each candidate's known-label erasure experiment across arms, yet unknown-meaning MAP success changes from $7/12$ to $2/3$. The corresponding posterior-sampling return changes from $41/72$ to $47/72$. This is a different controlled experiment from the common-BSC assumptions of Theorems 1–2. A higher-fee optimum can have lower scene-identification accuracy but higher meaning-identification accuracy. See [RC102](rc102/RESEARCH_RC102.md) for constructions, exact checks and limits. It is not evidence of human acquisition or empirical priority.

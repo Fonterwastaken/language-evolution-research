@@ -40,3 +40,7 @@ The repository now exists. At commit f09cbb1e83be0bccc1f566da40e7e414ca333b0ff36
 
 ## Observed green Lean CI
 54/54 encoded declarations compiled and passed axiom audit at the exact commit in VERIFICATION_RC101.md. The corresponding exact regression/manifest and raw-data workflows also passed. This closes compilation of the encoded candidate declarations, **not** full manuscript-level formalization, independent review, priority or empirical generalization.
+
+## RC102 scope corrections and remaining gates
+
+The state/meaning distinction is now explicit, and the general scene-information bound, matched-known-label witness, semantic reversal and finite MAP stationary-law construction have mathematical proofs and exact synthetic tests (`rc102/RESEARCH_RC102.md`). New Lean candidates are in `Formal/Channel.lean` and `Formal/Semantic.lean`; see the actual CI at their commit for compilation status. They do not certify every manuscript theorem, tree-level global optimality, the stationary series, or empirical inference. An independent priority review and prospective human experiments are still required for claims beyond the mathematical models. A preregistration draft and power sensitivity are in `rc102/EXPERIMENT_RC102.md`.

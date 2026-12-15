@@ -17,3 +17,7 @@ Konrad Spyrka. AI-assisted research drafts, not peer-reviewed. The three manuscr
 - [Proof supplements](MATHEMATICS_RC96.md), [RC97](MATHEMATICS_RC97.md), [RC99 audit](RC99_PROOF_AUDIT.md), [priority ledger](PRIORITY_RC99.md), [publication gate](PUBLICATION_GATE.md), [handoff](HANDOFF.md).
 
 The original RC100 source and RC101 overlay are preserved in this merged working package, with old workflow/README/handoff/hash files stored under `historical/rc100/`. Active workflows use an exact SHA-1/SHA-256 checkout, run raw replay, exact regression checks and Lean separately. Historical nested checkpoint ZIPs are **not** redistributed publicly; see [archive provenance](HISTORICAL_ARCHIVES.tsv). No third-party raw corpus is included. No license for original materials is assigned without author approval.
+
+## RC102
+
+New work: [model-level derivations and counterexample](rc102/RESEARCH_RC102.md), [exact regression](rc102/verify.py), [experimental design](rc102/EXPERIMENT_RC102.md), `Formal/Channel.lean`, and `Formal/Semantic.lean`. RC101's 54-declaration certificate remains valid at its recorded commit; inspect current CI for new candidate declarations. The project is still a theoretical research draft, not peer-reviewed or a validated theory of language origins.

@@ -2,7 +2,7 @@
 title: "Matched exposure and transient transmission of meaning"
 subtitle: "Sharp spectral bounds and a controlled compositional transfer experiment"
 author: "Konrad Spyrka"
-date: "15 December 2026 | RC99 | Draft for critical review"
+date: "15 December 2026 | RC102 | Draft for critical review"
 ---
 
 # Abstract
@@ -186,3 +186,7 @@ Kirby, Dowman and Griffiths (2007), Methods equations 6–10, already used expon
 # RC100 empirical uncertainty
 
 All full-corpus all-stratum mask counts from RC96 were reproduced on pinned sources. Conditional paired suffix-5 cluster bootstrap (4,000 draws) yields German cue-transform B−A +4.738 pp, nominal interval [4.248,5.273]; Polish +0.084 pp, [−0.045,0.212]. The German grammar rule outperforms cue-transform under B by +0.428 pp [0.050,0.818] and itself shows a larger schedule contrast. The clusters are proxy families, not validated independent lexical families, and the intervals omit retraining/model-development uncertainty. These results remain compatible with ordinary cue availability and syncretism; they do not distinguish posterior sampling from MAP or establish cultural transmission. See [RC100 empirical report](EMPIRICAL_RC100.md).
+
+# RC102 — explicit finite stationary construction and semantic lift
+
+The full-support finite MAP channel in RC97A has a unique stationary law without assuming it exists: choose $\epsilon=\min_i L(y_0|i)>0$ and $r(j)=T(j|y_0)$, so $K(i,j)\ge\epsilon r(j)$. For $\epsilon<1$ the residual row kernel $J=(K-\epsilon r)/(1-\epsilon)$ is stochastic; the convergent mixture $p=\epsilon\sum_{k\ge0}(1-\epsilon)^k rJ^k$ is stationary, and zero-mass signed differences contract in L1 by at most $1-\epsilon$. For $\epsilon=1$ all rows equal $r$. This supplies existence and uniqueness in the mathematical proof, using the classical Doeblin minorization argument. It does not assert formalization of the infinite series. The semantic-lift example in [RC102](rc102/RESEARCH_RC102.md) changes the binary meaning-transition eigenvalue from $5/36$ to $11/36$ under equal task utility and matched known-label experiments. This is not a claim about unrestricted cultural dynamics; posterior sampling and prior are assumptions.

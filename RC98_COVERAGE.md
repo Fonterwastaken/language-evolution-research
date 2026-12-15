@@ -44,3 +44,10 @@ Legend: **Candidate** = Lean statement and proof script written, compilation not
 3. Close P1 finite product likelihood, exact binomial law and Blackwell matching construction, then feasibility theorem and finite-field arguments.
 4. Close P3 exact finite decision-tree model, matching reduction, then continuous-price policy selection and existence.
 5. Close remaining original spectral, TV, coding and perturbation results. Independent expert review and empirical testing are distinct publication gates.
+
+## RC102 additions (candidate until compiler evidence)
+
+- RC97A: explicit stationary law and uniqueness/contraction proof in RC102 §4; finite contraction/minorization and conditional uniqueness in Lean, stationary series still not formalized.
+- COMBO: finite Bayesian posterior normalization, stochastic kernel, detailed balance, bilinear identity, garbling and labelled lift formalization candidates.
+- RC101: derived exact likelihood counts and matched known-label posterior distributions in Lean; the full adaptive tree optimality remains a manuscript proof and exact Python enumeration.
+- All other rows retain their open model-level gaps.

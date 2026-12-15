@@ -1,0 +1,32 @@
+[
+  {
+    "per_arm": 400,
+    "ideal_power": 0.6862,
+    "half_effect_power": 0.2242,
+    "null_rejection": 0.0489
+  },
+  {
+    "per_arm": 500,
+    "ideal_power": 0.7781,
+    "half_effect_power": 0.2682,
+    "null_rejection": 0.0504
+  },
+  {
+    "per_arm": 550,
+    "ideal_power": 0.8155,
+    "half_effect_power": 0.2957,
+    "null_rejection": 0.0494
+  },
+  {
+    "per_arm": 600,
+    "ideal_power": 0.8489,
+    "half_effect_power": 0.3121,
+    "null_rejection": 0.0498
+  },
+  {
+    "per_arm": 700,
+    "ideal_power": 0.8973,
+    "half_effect_power": 0.3599,
+    "null_rejection": 0.049
+  }
+]

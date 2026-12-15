@@ -1,4 +1,4 @@
-name: Exact RC96–RC101 enumeration
+name: Exact RC96–RC102 enumeration
 on: [push, pull_request, workflow_dispatch]
 permissions:
   contents: read
@@ -38,3 +38,7 @@ jobs:
           python3 scripts/check_lean_source.py
           python3 rc101/verify.py > rc101_actual.json
           diff -u rc101/results.json rc101_actual.json
+          python3 rc102/verify.py > rc102_actual.json
+          diff -u rc102/results.json rc102_actual.json
+          python3 rc102/power.py > rc102_power_actual.json
+          diff -u rc102/power.json rc102_power_actual.json

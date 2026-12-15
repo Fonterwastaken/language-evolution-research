@@ -2,7 +2,7 @@
 title: "A sharp monotonicity transition in adaptive lexical inventories"
 subtitle: "An ecological decision model of the price of composition"
 author: "Konrad Spyrka"
-date: "15 December 2026 | RC99 | Draft for critical review"
+date: "15 December 2026 | RC102 | Draft for critical review"
 ---
 
 # Abstract
@@ -167,3 +167,7 @@ The general adaptive feature-acquisition and stopping framework is established (
 # RC100 empirical boundary
 
 Reproduced NLI and morphological diagnostics and conditional clustered uncertainty are reported in [RC100 empirical report](EMPIRICAL_RC100.md). Neither corpus measures the experimental cost manipulation, inventory choices and transfer truth judgments that this paper requires. No empirical status upgrade is warranted.
+
+# RC102 — general scene-information bound and its semantic limitation
+
+For $n\le2^m$, finite independent prices strictly inside the score span and off the scores, positive probability in every adjacent gap, and $2\le m\le n-2$, define $\delta=\min_{i,t}p_i\nu(t)|e_i-t|>0$ and $w_{\min}=\min_t\nu(t)$. At $0<\gamma(m-1)<\delta$ all optimal policies have zero gross regret, at least two terminal cells per price and at least three at one price. At $\gamma_{hi}>(e_{max}-e_{min})/4$ every optimum has at most two terminal cells per price. For scene-state identification and posterior return, the low-minus-high gap is at least $(2+w_{\min})p_{\min}-2p_{\max}$, positive at uniform prior and sufficiently near it. The proof and a total-variation bound are in [RC102](rc102/RESEARCH_RC102.md). This does not imply the same order for learning unknown truth functions: the same four-state model supplies an explicit reversal. No empirical lexical emergence claim follows.

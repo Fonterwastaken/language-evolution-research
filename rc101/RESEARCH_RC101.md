@@ -1,6 +1,6 @@
 # RC101 — endogenous observation channels: a finite bridge and its limitations
 
-Status: new AI-assisted working proof, exact synthetic enumeration executed; no Lean compilation, independent review, priority clearance, or human data. Addendum to RC100, not a replacement of any existing manuscript.
+Historical RC101 drafting status: AI-assisted working proof, exact synthetic enumeration executed; compilation was then pending. See §7 for subsequent Lean verification. No independent review, priority clearance, or human data. Addendum to RC100, not a replacement of any existing manuscript.
 
 ## 1. Common finite experiment
 
@@ -46,3 +46,6 @@ RC102 should distinguish the model from task-utility-only accounts: pre-register
 
 ## 7. Observed formal verification update
 The eight scalar RC101 declarations in `lean/RC101Bridge.lean` compiled and passed the axiom audit on GitHub Actions (see `../VERIFICATION_RC101.md`). This does not certify the full stochastic-channel construction, the tree-level reduction, or manuscript-level novelty.
+
+## 8. RC102 correction
+The state-return discontinuity must not be interpreted as meaning acquisition. See [RC102](../rc102/RESEARCH_RC102.md) for the actual labelled hypothesis channel, exact matched-known-meaning witness, and fee-induced reversal.
