@@ -21,3 +21,5 @@ The original RC100 source and RC101 overlay are preserved in this merged working
 ## RC102
 
 New work: [model-level derivations and counterexample](rc102/RESEARCH_RC102.md), [exact regression](rc102/verify.py), [experimental design](rc102/EXPERIMENT_RC102.md), `Formal/Channel.lean`, and `Formal/Semantic.lean`. RC101's 54-declaration certificate remains valid at its recorded commit; inspect current CI for new candidate declarations. The project is still a theoretical research draft, not peer-reviewed or a validated theory of language origins.
+
+**Observed RC102 CI:** 104/104 Lean declarations compiled and passed axiom audit, exact regression, pinned raw replay and fresh grouped refits all passed at the commit in [VERIFICATION_RC102.md](VERIFICATION_RC102.md). [Empirical sensitivity results](rc102/EMPIRICAL_RETRAIN.md). The full normalized four-scene phase is now encoded, not the general linguistic theory.

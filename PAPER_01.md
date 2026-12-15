@@ -151,3 +151,6 @@ All six prior confusion matrices were reproduced on the pinned original source. 
 # RC102 — task-optimal transcripts and known-meaning controls
 
 A labelled meaning-hypothesis channel is induced by a task-optimal transcript: $A(y,b|i)=\sum_x \mu(x)Q(y|x)\mathbf1[b_i(x)=b]$. Two optimal four-scene policies with the same inventory and cost preserve each candidate's known-label erasure experiment across arms, yet unknown-meaning MAP success changes from $7/12$ to $2/3$. The corresponding posterior-sampling return changes from $41/72$ to $47/72$. This is a different controlled experiment from the common-BSC assumptions of Theorems 1–2. A higher-fee optimum can have lower scene-identification accuracy but higher meaning-identification accuracy. See [RC102](rc102/RESEARCH_RC102.md) for constructions, exact checks and limits. It is not evidence of human acquisition or empirical priority.
+
+### RC102 empirical sensitivity
+Fresh grouped refits after deleting the largest NLI component give mean nested-minus-NB0 macro-F1 +.05907 (30/30 positive); fixed-component training bootstrap gives +.08357 (89/100 positive). Removing expert semantic annotations strongly degrades classification. This is diagnostic, not semantic acquisition. See `rc102/EMPIRICAL_RETRAIN.md`.

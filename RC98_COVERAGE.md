@@ -53,3 +53,6 @@ Legend: **Candidate** = Lean statement and proof script written, compilation not
 - All other rows retain their open model-level gaps.
 
 RC102 additionally supplies a full finite four-scene bounded-tree candidate (Formal/FourScene.lean), with explicit legal-tree enumeration, optimum and all-optima architecture phase for arbitrary real fees and semantic witness linkage. General n/continuous-price tree theorem remains open in Lean.
+
+## Observed RC102 certificate
+104 declarations compiled and audited at the exact commit in VERIFICATION_RC102.md. The new finite channel and labelled-lift identities, exact semantic tree witnesses, and normalized four-scene bounded-depth optimum/all-optima phase are now verified, replacing their candidate status above. This does not close general n/continuous-price tree formalization, full earlier spectral/coding/feasibility results, or the stationary series construction.
