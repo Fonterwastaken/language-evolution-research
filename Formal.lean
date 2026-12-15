@@ -7,3 +7,6 @@ import Formal.Bridge
 import Formal.Channel
 import Formal.Semantic
 import Formal.FourScene
+
+import Formal.Paradigm
+import Formal.Review
