@@ -10,3 +10,5 @@ import Formal.FourScene
 
 import Formal.Paradigm
 import Formal.Review
+
+import Formal.ReviewClosure

@@ -32,3 +32,7 @@ Reanaliza LingFeatured NLI (Ziembicki, Seweryn i Wróblewska, doi:10.1017/S13513
 4. W jakim ograniczonym fragmencie diachronii da się jawnie modelować proces obserwacji i brak danych, bez utożsamiania go z treningiem z etykietami?
 
 Nie zakładamy, że optymalna polityka działania jest znaczeniem. Nie ma jeszcze niezależnej recenzji, badań uczestników ani potwierdzenia pochodzenia uniwersaliów.
+
+## Uzupełnienie RC104 — jednorazowe i wielokrotne rozpoznawanie
+
+Jednopróbkowa niezmienność przy wynikaniu nie oznacza niezmienności uczenia. W czterech równoprawdopodobnych scenach, przy dwóch zagnieżdżonych warunkach prawdy o częstościach 1/4 i 3/4, zarówno pełny widok sceny, jak i brak widoku dają błąd 1/4 po jednej próbie. Po dwóch niezależnych próbach błędy idealnego obserwatora wynoszą odpowiednio 1/8 i 1/4. Przy pełnym widoku błąd spada do 2^(−n−1); przy samych etykietach opisuje go test dwóch rozkładów dwumianowych. To przykład teoretyczny, nie wynik eksperymentu na ludziach. Patrz [dowód RC104](../rc104/RESEARCH_RC104.md) §A. Dlatego w pilotażu należy mierzyć krzywe uczenia, nie tylko jedną trafność.

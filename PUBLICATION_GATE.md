@@ -51,3 +51,7 @@ All four workflows green at the exact commit in VERIFICATION_RC102.md. 104 decla
 ## RC103 current gate (supersedes historical operational blockers above)
 
 Repository, formal CI, original raw replay and specified external morphology diagnostic completed. All four triggered RC103 workflows green; 123 declarations audited. Broad formalization, independent priority and author/reviewer proof verification are incomplete. Review can begin now with a restricted theorem/experimental question (REVIEW_START_HERE.md). Do not advertise a verified general theory, human learning effect, or acceptances from researchers. NLI independent semantic replication, actual learning of dependencies, human causal tests and venue/rights/ethics work remain open.
+
+## RC104 review closure
+
+The three scoped papers are ready to circulate for targeted critical review, not for announcements of verified worldwide breakthroughs. RC104 supplies exact multi-trial learning bounds, an opposite-overlap hierarchical model, and a finite robustness proof, alongside an explicit claim-level review checklist. No human experiments or new priority clearance. Existing mathematical and empirical evidence must be interpreted under stated assumptions; all authorship, rights, independent review and institutional-ethics gates remain. See [RC104](rc104/RESEARCH_RC104.md) and [review decision](rc104/REVIEW_DECISION.md).

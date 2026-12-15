@@ -175,3 +175,7 @@ For $n\le2^m$, finite independent prices strictly inside the score span and off 
 ## RC103 review addendum — boundary between utility and semantics
 
 The RC102 four-scene phase certificate remains valid for its specified finite normalized model; general all-optima formalization remains incomplete. The RC103 semantic entailment obstruction and explicit examples distinguish truth assessment, pragmatic naturalness and task decisions under a change in cost or physical scope (rc103/SEMANTIC_REVIEW_PL.md). We cannot identify lexical meaning with an optimal action. Independent human tests remain open.
+
+# RC104 — finite-law robustness and strict gap
+
+For a fixed loss in [0,B] and two finite laws P,Q of equal mass, the expectation discrepancy is at most B TV(P,Q), by centering at B/2. It is sharp. A uniform ε perturbation of all admissible policy costs preserves strict exclusion of an architecture whose reference gap exceeds 2ε. This is the formal finite-law component of the perturbation corollary; arbitrary price-law existence, repeated/noisy query policy classes and the linguistic interpretation remain separate. See [RC104](rc104/RESEARCH_RC104.md) §C.

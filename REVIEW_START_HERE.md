@@ -14,3 +14,7 @@ Start with [English review brief](rc103/REVIEW_BRIEF_EN.md), or [Polish semantic
 Reproduce: `python rc103/verify.py`; `python rc103/ud_validation.py` (network to pinned public repositories); `lake build`; `lake env lean Formal/Audit.lean`; consult [verification record](VERIFICATION_RC103.md) and [coverage ledger](RC98_COVERAGE.md). Use repository-pinned toolchain and manifests. Ask an independent reviewer to check the exact theorem, assumptions, nearest antecedents, proof steps and counterexamples. A green build does not certify claims absent from Lean.
 
 Before submission: resolve priority with specialists; author independently checks the proofs and makes appropriate AI disclosure; choose venue and review licensing; external semantic annotation study and any prospective human study require appropriate institutional ethics review, recruitment/consent, pilot and preregistration. Theoretical papers may be reviewed without participant data provided they make no empirical validation claim. No new claim of global novelty is made. Do not equate classical results with contributions of this project.
+
+## RC104 precise extensions
+
+Read [RC104 proof supplement](rc104/RESEARCH_RC104.md) and [review decision matrix](rc104/REVIEW_DECISION.md): exact repeated-trial testing bounds, class-discovery versus known-dependence contrast, and a finite perturbation estimate. Do not conflate distinct estimands or announce verified novelty. Current CI is linked in the repository Actions page; older records are historical.

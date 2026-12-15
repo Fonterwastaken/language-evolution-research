@@ -27,3 +27,7 @@ New work: [model-level derivations and counterexample](rc102/RESEARCH_RC102.md),
 ## RC103 — current review checkpoint
 
 Start with [reviewer entry point](REVIEW_START_HERE.md), [English technical brief](rc103/REVIEW_BRIEF_EN.md), and [Polish semantic examples](rc103/SEMANTIC_REVIEW_PL.md). [RC103 research](rc103/RESEARCH_RC103.md) adds categorical retention, a nested-entailment obstruction and exact posterior-category reconstruction. [External UD diagnostics](rc103/EMPIRICAL_EXTERNAL.md) report both positive and negative results. **123 declarations compiled and audited; all four triggered RC103 code workflows green** ([record](VERIFICATION_RC103.md)). Historical statuses above are preserved for provenance; the current manuscript-level gaps are in RC98_COVERAGE.md. Review drafts, not final submissions.
+
+## RC104 — targeted review closure
+
+[New proof supplement](rc104/RESEARCH_RC104.md), [review decision and priority boundaries](rc104/REVIEW_DECISION.md), [exact checks](rc104/verify.py), [results](rc104/results.json), and `Formal/ReviewClosure.lean`. Scope: multi-trial truth-label testing, hidden class vs known dependence, and bounded-loss perturbations. This is a review checkpoint, not a peer-reviewed discovery announcement. Current compiler status is separate from prose proof and prior certificates.

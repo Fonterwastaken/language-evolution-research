@@ -46,3 +46,5 @@ jobs:
           diff -u rc102/scene_general_results.json rc102_scene_actual.json
           python3 rc103/verify.py > rc103_actual.json
           diff -u rc103/results.json rc103_actual.json
+          python3 rc104/verify.py > rc104_actual.json
+          diff -u rc104/results.json rc104_actual.json

@@ -27,3 +27,7 @@ The finite Bayesian channel, one-step retention identity, posterior-category rec
 - Can the proposed contrast be calibrated without changing token count, target frequency, learner prior or perceptual salience? What measure of dependence would be realistic?
 
 Read `PAPER_02.md`, `rc103/RESEARCH_RC103.md`, `rc103/EMPIRICAL_EXTERNAL.md` and `VERIFICATION_RC103.md`. Code: https://github.com/Fonterwastaken/language-evolution-research. A targeted critical review of one theorem is more useful than approval of all three manuscripts at once.
+
+## RC104 follow-up: discovering a class versus using a known dependence
+
+A separate hierarchical toy model makes the distinction explicit. A fair latent class H∈{−1,+1} determines the correlation Hρ of two individually fair forms. Single-cell observations reveal nothing about H; co-observing both gives a binary symmetric parity observation. At joint inclusion c, class posterior transmission has eigenvalue cρ², whereas known-dependence target retention is p+(q−c)ρ². The overlap effects have opposite signs for these different estimands. See [RC104 proof](../rc104/RESEARCH_RC104.md) §B. This motivates separate known-class and class-discovery arms; neither was measured in humans.
