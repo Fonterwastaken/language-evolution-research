@@ -1,0 +1,27 @@
+// RC96: connector run used the decoded text returned for the pinned blob.
+// This local wrapper checks original bytes before running the same algorithm.
+import fs from 'node:fs'; import crypto from 'node:crypto';
+const buf=fs.readFileSync(process.argv[2]);
+const sha=crypto.createHash('sha1').update(`blob ${buf.length}\0`).update(buf).digest('hex');
+if(sha!=='f652189e937875eae41e347e98209c968e616de3')throw Error('wrong blob '+sha);
+const raw=buf.toString('utf8');
+function parse(s){let rows=[],row=[],field='',q=false;for(let i=0;i<s.length;i++){const c=s[i];if(c==='"'){if(q&&s[i+1]==='"'){field+='"';i++}else q=!q}else if(c===','&&!q){row.push(field);field=''}else if(c==='\n'&&!q){row.push(field.replace(/\r$/,''));rows.push(row);row=[];field=''}else field+=c}if(row.length||field){row.push(field);rows.push(row)}if(q)throw Error('unterminated');return rows}
+const all=parse(raw),head=all.shift(),labels=['C','E','N'],field=(x,p)=>head.filter((h,i)=>h.startsWith(p)&&x[i]==='1').map(h=>h.slice(p.length)).join('|')||'UNKNOWN';
+const rows=all.filter(x=>x.length===head.length&&labels.includes(x[5])).map(x=>({p:x[0],v:x[2].trim().toLowerCase(),f:x[3],neg:x[4],y:labels.indexOf(x[5]),c:field(x,'verb - main semantic class_'),t:field(x,'T - type of sentence_'),vt:field(x,'verb - tense_'),ht:field(x,'complement - tense_')}));
+const parent=new Map();function find(s){if(!parent.has(s))parent.set(s,s);if(parent.get(s)!==s)parent.set(s,find(parent.get(s)));return parent.get(s)}function union(a,b){let x=find(a),y=find(b);if(x!==y)parent.set(y,x)}
+for(const x of rows)union('V:'+x.v,'P:'+x.p);let groups=new Map();for(const x of rows){x.group=find('V:'+x.v);if(!groups.has(x.group))groups.set(x.group,[]);groups.get(x.group).push(x)}
+let sizes=[0,0,0,0,0];for(const g of [...groups.values()].sort((a,b)=>b.length-a.length||(a[0].group<b[0].group?-1:1))){let f=sizes.indexOf(Math.min(...sizes));for(const x of g)x.fold=f;sizes[f]+=g.length}
+const gs=[...groups.values()].sort((a,b)=>b.length-a.length||(a[0].group<b[0].group?-1:1));
+const alphas=[0,.5,1],names=['rule','context','nb_0','nb_0.5','nb_1','nb_nested','nb_no_factivity'];
+function add(m,k,y){if(!m.has(k))m.set(k,[0,0,0]);m.get(k)[y]++}function prob(cnt,base,a=10){cnt=cnt||[0,0,0];return cnt.map((v,i)=>(v+a*base[i])/(cnt.reduce((s,x)=>s+x,0)+a))}
+function argmax(a){return a.reduce((b,x,i)=>x>a[b]?i:b,0)}
+function fit(train,features){let pri=[0,0,0],maps=features.map(()=>new Map()),joint=new Map();for(const x of train){pri[x.y]++;features.forEach((f,i)=>add(maps[i],x[f],x.y));add(joint,JSON.stringify(features.map(f=>x[f])),x.y)}let base=prob(pri,[1/3,1/3,1/3],1);return {base,predict(x){let fp=prob(maps[0].get(x[features[0]]),base),ctx=prob(joint.get(JSON.stringify(features.map(f=>x[f]))),fp);let nb=base.slice();features.forEach((f,i)=>{let p=prob(maps[i].get(x[f]),base);nb=nb.map((v,j)=>v*p[j]/base[j])});let d=nb.reduce((s,v)=>s+v,0);return {ctx,nb:nb.map(v=>v/d)}}}}
+function conf(){return new Array(9).fill(0)}function metrics(c){let n=c.reduce((a,b)=>a+b,0),m=0;for(let i=0;i<3;i++){let d=c[i*3]+c[i*3+1]+c[i*3+2]+c[i]+c[i+3]+c[i+6];m+=d?2*c[i*4]/d:0}return [(c[0]+c[4]+c[8])/n,m/3,c[0]/(c[0]+c[1]+c[2]),c[0]/(c[0]+c[3]+c[6])]}
+let features=['f','neg','c','t','vt','ht'],choices=[];
+for(let f=0;f<5;f++){let train=rows.filter(x=>x.fold!==f),test=rows.filter(x=>x.fold===f);let selected=[];for(let feat of [features,features.slice(1)]){let cs=alphas.map(conf);for(let g=0;g<5;g++){if(g===f)continue;let model=fit(train.filter(x=>x.fold!==g),feat);for(const x of train.filter(x=>x.fold===g)){let {nb}=model.predict(x);alphas.forEach((a,i)=>cs[i][x.y*3+argmax(nb.map((v,j)=>v/model.base[j]**a))]++)}}selected.push(alphas[argmax(cs.map(c=>metrics(c)[1]))])}choices.push(selected);let model=fit(train,features),ab=fit(train,features.slice(1));for(const x of test){let {ctx,nb}=model.predict(x),z=ab.predict(x).nb;x.pred=[x.f==='True'?1:2,argmax(ctx),...alphas.map(a=>argmax(nb.map((v,j)=>v/model.base[j]**a))),argmax(nb.map((v,j)=>v/model.base[j]**selected[0])),argmax(z.map((v,j)=>v/ab.base[j]**selected[1]))]}}
+const blocks=gs.map(g=>{let c=names.map(conf);for(let x of g)x.pred.forEach((p,i)=>c[i][x.y*3+p]++);return c});
+function sum(bs){let out=names.map(conf);for(let b of bs)for(let i=0;i<names.length;i++)for(let j=0;j<9;j++)out[i][j]+=b[i][j];return out}
+let full=sum(blocks),without=sum(blocks.slice(1));let seed=100;function rng(){seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296}let bstats=names.map(()=>Array.from({length:4},()=>[])),deltas=[[],[],[],[]],abdelta=[[],[]];let B=4000;
+for(let t=0;t<B;t++){let c=sum(Array.from({length:blocks.length},()=>blocks[Math.floor(rng()*blocks.length)]));let ms=c.map(metrics);ms.forEach((m,i)=>m.forEach((v,j)=>{if(Number.isFinite(v))bstats[i][j].push(v)}));deltas.forEach((a,j)=>{let v=ms[5][j]-ms[2][j];if(Number.isFinite(v))a.push(v)});for(let j=0;j<2;j++)abdelta[j].push(ms[6][j]-ms[5][j])}
+function interval(a){a.sort((x,y)=>x-y);return [a[Math.floor(.025*(a.length-1))],a[Math.floor(.975*(a.length-1))],a.length]}
+console.log(JSON.stringify({n:rows.length,groups:gs.length,largest:gs[0].length,sizes,choices,names,full,metrics:full.map(metrics),without:without.map(metrics),largestMetrics:blocks[0].map(metrics),foldMetrics:sizes.map((_,f)=>sum(blocks.filter((_,i)=>gs[i][0].fold===f)).map(metrics)),intervals:bstats.map(a=>a.map(interval)),deltaNestedMinusNB0:deltas.map(interval),deltaNoFactivityMinusNested:abdelta.map(interval),B},null,2));

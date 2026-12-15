@@ -1,0 +1,46 @@
+# RC98 claim-level formalization ledger
+
+Legend: **Candidate** = Lean statement and proof script written, compilation not performed. **Partial** = supporting candidate statements written, but the stated manuscript result has unencoded mathematical steps. **Open** = no model-level Lean formalization. No row is Lean-certified.
+
+| Manuscript result | Status | Encoded content and remaining gap |
+|---|---|---|
+| P1 T1 independent-label sharp feasibility | Partial | Finite absolute-mean bound; majority expectation, necessity, attainment, Blackwell equivalence open. |
+| P1 T2 dependent-label sign feasibility | Open | Covariance range, pseudoinverse construction, mutual garbling equality case. |
+| P1 Prop 3 fixed-signal LP | Open | Coupling variables and both directions. |
+| P1 Prop 4 one-block dual | Open | Convex separation, attainment, balanced-pair formula. |
+| P1 finite-sample error (RC95/97) | Partial | Bayes risk, four-outcome one trial, recursively collapsed mixture, lower/upper/monotonic bounds; arbitrary product likelihood reduction and binomial identity open. |
+| P1 Prop 5 finite-field Bayes factor | Open | Fibers, ranks, convolution and likelihood comparison. |
+| P1 RC96 B1 multiway law | Open | Exact randomized tie calculation over competing blocks. |
+| P1 RC96 B2 asymptotic threshold | Open | Large deviations, independent binomial competitors and limiting regimes. |
+| P2 Lemma 1 Walsh spectrum | Open | Independent finite-product kernel and complete basis. Prior invariance encoded separately. |
+| P2 T2/T3 operator diameters | Open | Sharp marginal bounds, schedule constructions, operator norms. |
+| P2 T4 paired-schedule TV | Open | Fourier expansion, coefficient inequality, sharpness. |
+| P2 T5 four-meaning TV | Open | Matching reduction and convex diameter. |
+| P2 T6 row-space transfer | Open | Finite-field character orthogonality and convolution. |
+| P2 RC95 heat-bath correspondence | Partial | General finite posterior-sampling invariant law; heat-bath operator correspondence and spectral comparison open. |
+| P2 RC96 A1 quotient transition | Open | Coset counting, uniform fibers, tie probabilities and lumpability. |
+| P2 RC96 A2 stationary resolvent | Open | Unique stationary distribution, inverse/series, quotient normalization. |
+| P2 RC96 A3 covering-radius threshold | Partial | General conditional finite MAP threshold encoded; covering-radius identity open. |
+| P2 RC96 A4/A5 monotonicity | Open | Nonnegative matrix series and reset mixing. |
+| P2 RC96 D1 powered quotient | Open | Coset likelihood sum and beta-limit. |
+| P2 RC96 D2 matched-mask sign reversal | Partial | Orbit stationary sign and gap, weighted drift; parity likelihood and beta monotonicity open. |
+| P2 RC96 D3 symmetric channels | Partial | Orbit sign, strict positivity of weighted drift; involution decomposition, power monotonicity, and combination into full theorem open. |
+| P2 RC97 A general MAP threshold | Candidate/partial | Finite channel, support and exact threshold conditional on existence of stationary law and attained maxima; uniqueness and existence open. Flow inequality conditional on aggregate balance. |
+| P2 RC97 B effective distortion | Candidate/partial | Single-orbit sign, exact rational asymmetric counterexample; denominator positivity and aggregate channel modeling still open. |
+| P3 T1 phase/all optima | Open | Full finite decision-tree and inventory proof, cuts, strict refinement, existence. |
+| P3 T2 one-read separation | Partial | Scalar optimization of two gap bounds; actual inversion and missing-cut construction open. |
+| P3 T3 quantitative separation | Partial | High-fee scalar gap; low-fee envelope concavity and actual truncation proof open. |
+| P3 perturbation robustness | Open | TV/coupling and uniform policy cost comparison. |
+| P3 four-scene exact optimum | Open | All injective/noninjective inventory reduction. |
+| P3 RC96 C1/C2 all-price coexistence | Partial | Strict fee and paid-read inequality from boundary/truncation assumptions; policy existence, continuity, attainment, measure theory open. |
+| P3 RC96 C3 atomless example | Open | Explicit continuous tent integration. |
+| P3 RC97 harmonic design | Partial | Finite weighted integrated upper bound and midpoint crossing, geometric bound; tent definition, phase reduction and price-law supremum open. |
+| COMBO RC96 E1 posterior bridge | Partial | Pointwise and weighted moment bounds, exact recurrence; tower identity and block symmetry of the original model open. |
+
+## Next priority (after first real CI)
+
+1. Fix compilation using logs rather than inventing successful results. Audit exact formal statements and dependencies. A green build for these 46 declarations is NOT full formalization of the three manuscripts.
+2. Close P2 RC97 A and D3 end-to-end: finite stationary existence/uniqueness; full orbit stochasticity, positivity and beta sign; then D2 matched masks. These are the strongest candidate contributions and highest publication priority.
+3. Close P1 finite product likelihood, exact binomial law and Blackwell matching construction, then feasibility theorem and finite-field arguments.
+4. Close P3 exact finite decision-tree model, matching reduction, then continuous-price policy selection and existence.
+5. Close remaining original spectral, TV, coding and perturbation results. Independent expert review and empirical testing are distinct publication gates.

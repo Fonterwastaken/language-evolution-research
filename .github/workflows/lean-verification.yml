@@ -1,0 +1,27 @@
+name: Lean candidate verification
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  lean:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          build: true
+          test: false
+          lint: false
+          use-mathlib-cache: true
+      - name: Audit axiom dependencies
+        run: |
+          set -euo pipefail
+          lake env lean Formal/Audit.lean 2>&1 | tee lean-axioms.log
+          lake env lean rc101/lean/RC101Bridge.lean 2>&1 | tee rc101-axioms.log
+          python3 scripts/audit_axioms.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: lean-audit
+          path: '*axioms.log'
