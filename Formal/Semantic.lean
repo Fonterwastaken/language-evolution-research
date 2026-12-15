@@ -8,7 +8,7 @@ set_option maxHeartbeats 2000000
 
 -- Counts of equally likely scene/price trials conditional on each of two meanings.
 -- Each row gives the two likelihood numerators for one observed (price, cell, label).
-def Counts := List (ℕ × ℕ)
+abbrev Counts := List (ℕ × ℕ)
 
 def a : Counts := [(1,1),(0,0),(0,0),(1,1),(1,1),(1,1),(1,1),(1,1),
   (1,1),(1,1),(1,1),(0,0),(0,1),(2,1),(1,0),(0,1)]
@@ -55,11 +55,18 @@ theorem counts_normalized :
 theorem semantic_values :
     mapSuccess a = 7/12 ∧ returnSuccess a = 41/72 ∧
     mapSuccess b = 2/3 ∧ returnSuccess b = 47/72 ∧
-    mapSuccess high = 2/3 ∧ returnSuccess high = 11/18 := by decide
+    mapSuccess high = 2/3 ∧ returnSuccess high = 11/18 := by
+  norm_num [mapSuccess, returnSuccess, a, b, high, List.map, List.sum_cons, List.sum_nil, max_def]
 
-theorem matched_utility_semantic_gap : mapSuccess a < mapSuccess b ∧ returnSuccess a < returnSuccess b := by decide
+theorem matched_utility_semantic_gap : mapSuccess a < mapSuccess b ∧ returnSuccess a < returnSuccess b := by
+  obtain ⟨ha, ha', hb, hb', _, _⟩ := semantic_values
+  rw [ha, ha', hb, hb']
+  norm_num
 
 theorem scene_semantic_rank_reversal :
-    (1/2 : ℚ) < 2/3 ∧ mapSuccess a < mapSuccess high ∧ returnSuccess a < returnSuccess high := by decide
+    (1/2 : ℚ) < 2/3 ∧ mapSuccess a < mapSuccess high ∧ returnSuccess a < returnSuccess high := by
+  obtain ⟨ha, ha', _, _, hh, hh'⟩ := semantic_values
+  rw [ha, ha', hh, hh']
+  norm_num
 
 end RC102

@@ -42,3 +42,5 @@ jobs:
           diff -u rc102/results.json rc102_actual.json
           python3 rc102/power.py > rc102_power_actual.json
           diff -u rc102/power.json rc102_power_actual.json
+          python3 rc102/scene_general.py > rc102_scene_actual.json
+          diff -u rc102/scene_general_results.json rc102_scene_actual.json

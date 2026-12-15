@@ -1,0 +1,247 @@
+[
+  {
+    "weights": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "m": 2,
+    "fees": [
+      "1/144",
+      "1/3"
+    ],
+    "guaranteed_gap": "1/12",
+    "low": {
+      "inventories": 29,
+      "optimal_inventories": 2,
+      "loss": "1/432",
+      "cells": [
+        "8/3",
+        "8/3"
+      ],
+      "map": [
+        "2/3",
+        "2/3"
+      ],
+      "return": [
+        "2/3",
+        "2/3"
+      ]
+    },
+    "high": {
+      "inventories": 29,
+      "optimal_inventories": 3,
+      "loss": "1/72",
+      "cells": [
+        "5/3",
+        "2"
+      ],
+      "map": [
+        "5/12",
+        "1/2"
+      ],
+      "return": [
+        "5/12",
+        "1/2"
+      ]
+    }
+  },
+  {
+    "weights": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "m": 3,
+    "fees": [
+      "1/640",
+      "1/3"
+    ],
+    "guaranteed_gap": "1/20",
+    "low": {
+      "inventories": 576,
+      "optimal_inventories": 4,
+      "loss": "1/3200",
+      "cells": [
+        "5/2",
+        "5/2"
+      ],
+      "map": [
+        "1/2",
+        "1/2"
+      ],
+      "return": [
+        "1/2",
+        "1/2"
+      ]
+    },
+    "high": {
+      "inventories": 576,
+      "optimal_inventories": 4,
+      "loss": "1/160",
+      "cells": [
+        "7/4",
+        "2"
+      ],
+      "map": [
+        "7/20",
+        "2/5"
+      ],
+      "return": [
+        "7/20",
+        "2/5"
+      ]
+    }
+  },
+  {
+    "weights": [
+      10,
+      10,
+      10,
+      10,
+      11
+    ],
+    "m": 3,
+    "fees": [
+      "5/3264",
+      "1/3"
+    ],
+    "guaranteed_gap": "1/102",
+    "low": {
+      "inventories": 576,
+      "optimal_inventories": 4,
+      "loss": "205/665856",
+      "cells": [
+        "5/2",
+        "5/2"
+      ],
+      "map": [
+        "26/51",
+        "26/51"
+      ],
+      "return": [
+        "33277/66402",
+        "33277/66402"
+      ]
+    },
+    "high": {
+      "inventories": 576,
+      "optimal_inventories": 4,
+      "loss": "5/816",
+      "cells": [
+        "7/4",
+        "2"
+      ],
+      "map": [
+        "37/102",
+        "7/17"
+      ],
+      "return": [
+        "22163/62713",
+        "26977/66402"
+      ]
+    }
+  },
+  {
+    "weights": [
+      1,
+      1,
+      1,
+      1,
+      20
+    ],
+    "m": 3,
+    "fees": [
+      "1/3072",
+      "1/3"
+    ],
+    "guaranteed_gap": "-151/96",
+    "low": {
+      "inventories": 576,
+      "optimal_inventories": 4,
+      "loss": "1/36864",
+      "cells": [
+        "11/4",
+        "11/4"
+      ],
+      "map": [
+        "29/32",
+        "29/32"
+      ],
+      "return": [
+        "919/1056",
+        "919/1056"
+      ]
+    },
+    "high": {
+      "inventories": 576,
+      "optimal_inventories": 4,
+      "loss": "1/768",
+      "cells": [
+        "7/4",
+        "2"
+      ],
+      "map": [
+        "83/96",
+        "7/8"
+      ],
+      "return": [
+        "3963/4928",
+        "4699/5544"
+      ]
+    }
+  },
+  {
+    "weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "m": 3,
+    "fees": [
+      "1/1200",
+      "1/3"
+    ],
+    "guaranteed_gap": "1/30",
+    "low": {
+      "inventories": 4992,
+      "optimal_inventories": 7,
+      "loss": "1/3600",
+      "cells": [
+        "14/5",
+        "14/5"
+      ],
+      "map": [
+        "7/15",
+        "7/15"
+      ],
+      "return": [
+        "7/15",
+        "7/15"
+      ]
+    },
+    "high": {
+      "inventories": 4992,
+      "optimal_inventories": 10,
+      "loss": "1/150",
+      "cells": [
+        "8/5",
+        "2"
+      ],
+      "map": [
+        "4/15",
+        "1/3"
+      ],
+      "return": [
+        "4/15",
+        "1/3"
+      ]
+    }
+  }
+]

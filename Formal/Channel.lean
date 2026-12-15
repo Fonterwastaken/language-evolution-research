@@ -105,13 +105,16 @@ theorem kernel_bilinear {H Y : Type*} [Fintype H] [Fintype Y]
       apply Finset.sum_congr rfl
       intro y _
       unfold mean
-      rw [Finset.mul_sum, Finset.sum_mul]
-      apply Finset.sum_congr rfl
-      intro h _
-      rw [Finset.mul_sum]
-      apply Finset.sum_congr rfl
-      intro k _
-      ring
+      calc
+        (∑ h, ∑ k, marginal π Q y * posterior π Q y h * posterior π Q y k * (f h * g k)) =
+            ∑ h, (marginal π Q y * (posterior π Q y h * f h)) * (∑ k, posterior π Q y k * g k) := by
+              apply Finset.sum_congr rfl
+              intro h _
+              rw [Finset.mul_sum]
+              apply Finset.sum_congr rfl
+              intro k _
+              ring
+        _ = _ := by rw [← Finset.sum_mul, ← Finset.mul_sum]
 
 theorem kernel_positive_semidefinite {H Y : Type*} [Fintype H] [Fintype Y]
     (π : H → ℝ) (Q : H → Y → ℝ) (hw : ∀ y, 0 < marginal π Q y) (f : H → ℝ) :
