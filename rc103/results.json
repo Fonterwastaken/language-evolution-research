@@ -1,0 +1,33 @@
+{
+  "categorical_checks": 1320,
+  "binary_checks": 540,
+  "entailment_checks": 400,
+  "blackwell_checks": 10,
+  "total": 2270,
+  "common_erasure_channels": [
+    [
+      [
+        "1/2",
+        "1/2",
+        "0"
+      ],
+      [
+        "0",
+        "1/2",
+        "1/2"
+      ]
+    ],
+    [
+      [
+        "1/3",
+        "2/3",
+        "0"
+      ],
+      [
+        "0",
+        "2/3",
+        "1/3"
+      ]
+    ]
+  ]
+}

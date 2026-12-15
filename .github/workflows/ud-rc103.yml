@@ -1,0 +1,32 @@
+name: RC103 external corpus diagnostic
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  external:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout exact commit (SHA-1 or SHA-256)
+        shell: bash
+        run: |
+          set -euo pipefail
+          case "${#GITHUB_SHA}" in
+            40) format=sha1 ;;
+            64) format=sha256 ;;
+            *) echo "Unsupported commit hash format" >&2; exit 1 ;;
+          esac
+          git init --object-format="$format" .
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          if ! git fetch --no-tags --depth=1 origin "$GITHUB_SHA"; then
+            git fetch --no-tags --depth=1 origin "$GITHUB_REF"
+          fi
+          git checkout --detach FETCH_HEAD
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          git rev-parse HEAD | tee checkout-commit.log
+          echo "Checked-out commit: $(git rev-parse HEAD)" >> "$GITHUB_STEP_SUMMARY"
+      - name: Run pinned external-corpus diagnostic
+        run: python3 rc103/ud_validation.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rc103-ud-metrics
+          path: rc103/ud_results.json
