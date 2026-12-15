@@ -1,0 +1,18 @@
+name: RC100 pinned raw-data replay
+on: [push, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}
+      - run: git rev-parse HEAD
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python3 scripts/replay_rc100.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
