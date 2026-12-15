@@ -66,8 +66,8 @@ theorem exclusive_overlap {A : Type*} [Fintype A] (P Q : A → ℝ)
         intro a _
         rcases h a with he | hp | hq
         · rw [← he, min_self, ih _ (mul_nonneg hu (hP a))]
-        · simp only [hp, zero_mul, min_eq_left (hQ a), overlap_zero_left P Q hQ n _ (mul_nonneg hu (hQ a))]
-        · simp only [hq, mul_zero, min_eq_right (hP a), overlap_zero_right P Q hP n _ (mul_nonneg hu (hP a))]
+        · simp only [hp, mul_zero, zero_mul, min_eq_left (hQ a), overlap_zero_left P Q hQ n _ (mul_nonneg hu (hQ a))]
+        · simp only [hq, mul_zero, zero_mul, min_eq_right (hP a), overlap_zero_right P Q hP n _ (mul_nonneg hu (hP a))]
       _ = _ := by rw [← Finset.sum_mul, ← Finset.mul_sum]; ring
 
 -- The actual full scene/truth likelihood has the exclusive-or-common structure.
@@ -135,7 +135,7 @@ theorem bounded_expectation_TV {X : Type*} [Fintype X]
   rw [he]
   calc
     _ ≤ ∑ x, |(P x-Q x)*(f x-B/2)| := RC102.abs_finite_sum_le Finset.univ _
-    _ ≤ ∑ x, |P x-Q x|*(B/2) := by
+    _ ≤ ∑ x, |P x-Q x| * (B/2) := by
       apply Finset.sum_le_sum
       intro x _
       rw [abs_mul]
