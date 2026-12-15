@@ -1,0 +1,8 @@
+'RC101.weighted_variance_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RC101.weighted_refinement_nondecreasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RC101.midpoint_low_fee' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RC101.midpoint_high_fee' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RC101.midpoint_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RC101.low_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RC101.high_trace_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RC101.erasure_vs_bsc' depends on axioms: [propext, Classical.choice, Quot.sound]

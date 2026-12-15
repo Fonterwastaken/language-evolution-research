@@ -37,3 +37,6 @@ All three original Git blob identities and 30 full-corpus mask counts plus six N
 
 ## RC101 repository integration
 The repository now exists. At commit f09cbb1e83be0bccc1f566da40e7e414ca333b0ff36f2bf0e07c728ef0688af9, RC100 raw replay and RC99/RC101 exact checks passed in GitHub Actions. This resolves the original network-execution blocker for those exploratory results, not independent validation or human data. Lean install was successful but initial build failed for missing Lake manifest; the workflow now resolves dependencies before compilation. See live CI. RC101 derives a finite endogenous fee-to-transcript example only; no general language-origin theorem is asserted.
+
+## Observed green Lean CI
+54/54 encoded declarations compiled and passed axiom audit at the exact commit in VERIFICATION_RC101.md. The corresponding exact regression/manifest and raw-data workflows also passed. This closes compilation of the encoded candidate declarations, **not** full manuscript-level formalization, independent review, priority or empirical generalization.

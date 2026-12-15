@@ -1,0 +1,35 @@
+⚠ [6653/6659] Built Formal.Bridge
+warning: ././././Formal/Bridge.lean:76:32: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ././././Formal/Bridge.lean:79:26: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././Formal/Bridge.lean:76:32: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [6654/6659] Built Formal.Identification
+warning: ././././Formal/Identification.lean:14:2: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: ././././Formal/Identification.lean:65:33: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././Formal/Identification.lean:68:33: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././Formal/Identification.lean:73:83: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [6655/6659] Built Formal.Core
+warning: ././././Formal/Core.lean:20:27: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././Formal/Core.lean:58:24: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: ././././Formal/Core.lean:64:0: 'LinguisticsRC97.drift_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Formal/Core.lean:65:0: 'LinguisticsRC97.asymmetric_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Formal/Core.lean:66:0: 'LinguisticsRC97.map_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Formal/Core.lean:67:0: 'LinguisticsRC97.clipping_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Formal/Core.lean:68:0: 'LinguisticsRC97.harmonic_crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Formal/Core.lean:69:0: 'LinguisticsRC97.pair_error_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [6656/6659] Built Formal.Lexical
+warning: ././././Formal/Lexical.lean:47:5: unused variable `hD`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6657/6659] Built Formal.Transmission
+warning: ././././Formal/Transmission.lean:29:26: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [6658/6659] Built Formal
+Build completed successfully.

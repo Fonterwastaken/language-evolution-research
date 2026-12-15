@@ -1,6 +1,6 @@
 # RC98 claim-level formalization ledger
 
-Legend: **Candidate** = Lean statement and proof script written, compilation not performed. **Partial** = supporting candidate statements written, but the stated manuscript result has unencoded mathematical steps. **Open** = no model-level Lean formalization. No row is Lean-certified.
+Legend: **Candidate** = Lean statement and proof script written, compilation not performed. **Partial** = supporting candidate statements written, but the stated manuscript result has unencoded mathematical steps. **Open** = no model-level Lean formalization. Historical RC98 scope statuses are retained. RC101 subsequently compiled and audited all 46 RC98 declarations and 8 RC101 declarations at the commit in VERIFICATION_RC101.md. The individual encoded statements are certified; the table still accurately records incomplete manuscript-level coverage.
 
 | Manuscript result | Status | Encoded content and remaining gap |
 |---|---|---|

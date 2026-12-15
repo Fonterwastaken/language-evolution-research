@@ -42,3 +42,6 @@ The first compile may expose parser errors, tactic failures, or version-specific
 
 ## RC101 integration update
 The historical RC98 status above is superseded for infrastructure only: the public repo is now created, and CI can fetch the exact commit via SHA-256-aware checkout. Lean 4.19.0 installation was observed; candidate compilation and axiom audit must be confirmed from actual CI. Eight RC101 candidate declarations are added separately. The all-claim coverage ledger remains open.
+
+## Observed compiler result
+See VERIFICATION_RC101.md: 46 RC98 + 8 RC101 declarations compiled and passed kernel axiom audit at the stated commit. The historical limitations of the encoded mathematical statements remain in force. The Lake manifest was recovered from the actual successful run.
