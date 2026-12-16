@@ -285,3 +285,6 @@ Allowing an independent trial-specific choice of the inventory, instead of a fix
 
 ## RC179 — external criticism and narrowed interpretation
 See [response and proofs](rc179/RESPONSE_AND_PROOFS.md), [four-scene example in Polish](rc179/REVIEW_NOTE_PL.md), and [experimental designs](rc179/EXPERIMENTS.md). New exact computations and analytical arguments are separate from the frozen Lean certificate; neither novelty nor human explanation has been established. The quantifier acquisition and decision architecture claims must not be conflated.
+
+## RC181 — separate information-selection hypothesis
+[Conditional all-optima theorem for noisy counts](rc181/THEOREMS.md), with arbitrary Boolean candidates, gives a distinct information-gain criterion that prevents constant-rule collapse. It also provides an exact no-go result and finite identity-leak phase diagrams. This is not a consequence of the fee theorem, not a comprehensive quantifier theory, and not covered by the frozen Lean certificate. [Falsification protocol](rc181/FALSIFICATION_PROTOCOL.md).

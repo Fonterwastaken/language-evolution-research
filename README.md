@@ -73,3 +73,6 @@ Start with [claim-level coverage](rc107/FORMAL_CLOSURE.md), [exact compiler evid
 [Mathematical corrections and counterexamples](rc179/RESPONSE_AND_PROOFS.md), [accessible Polish four-scene note](rc179/REVIEW_NOTE_PL.md), [two experiment designs](rc179/EXPERIMENTS.md). The 449+8 Lean library is unchanged. This checkpoint does not claim that linguistic universals are explained or that the reviewers endorse the work.
 
 [RC180: object-level observation noise robustness](rc180/NATURAL_NOISE.md), exact finite models; original formal library unchanged.
+
+## RC181 — nondegenerate information selection
+[New conditional theorems, counterexamples and exact identity-leak boundaries](rc181/THEOREMS.md); [Polish review note](rc181/REVIEW_NOTE_PL.md); [falsification protocol](rc181/FALSIFICATION_PROTOCOL.md). No independent review, empirical validation or new Lean certificate claimed.
