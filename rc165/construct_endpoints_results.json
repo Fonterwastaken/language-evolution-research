@@ -1,0 +1,9 @@
+{
+  "method": "exact BigInt rational constructive hypersimplex decomposition; no floating point or LP",
+  "fixtures": 336,
+  "constructions": 1008,
+  "maxUnmergedSupport": 129,
+  "vertexLeaves": 12573,
+  "seed": 26349,
+  "allPassed": true
+}
