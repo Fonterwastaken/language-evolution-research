@@ -265,6 +265,8 @@ The original normalized four-scene exact frontier has a verified Lean IsLeast th
 
 The former restriction to B below or equal to the entry budget has been removed. See [the full theorem and proof](rc119/FULL_PARAMETRIC_FRONTIER.md), which gives all four segments, all attainable budgets and two new per-price affine supports, using a single fixed inventory throughout the upper segments. Independent exact-integer regression results are in [full_frontier_results.json](rc119/full_frontier_results.json). The normalized real-parameter theorem and raw-inventory equivalence now have successful individual Lean compilation and axiom audits (RC151 run 49769492213); the general-policy and physical-scaling bridges retain the separate analytical scope described in [RC152 compiler evidence](rc152/COMPILER_CLOSURE.md).
 
-## Formal verification status — RC151
+## Formal verification status — RC166
 
-For the current claim-by-claim scope, compiler evidence and outstanding proof bridges, see [RC151 claim-to-proof audit](rc151/CLAIM_TO_PROOF_AUDIT.md). Candidate declarations are not verified theorems until their exact-commit compilation and axiom checks pass. The project is not fully formalized, independently reviewed or empirically confirmed.
+RC122 exact_full_frontier, RC145 exact_raw_frontier, RC150 two_mask_normalization and all five RC159 arbitrary-tree frontier statements have positive individual Lean axiom audits. The [general measurable independent-seed reduction](rc159/CLOSURE_AND_GENERAL_POLICY.md) is analytical, not yet kernel-verified. RC163 and RC166 contain candidate physical-unit and hidden-regret bridges. The general all-optima architecture theorem remains analytical. Neither mathematical certification nor a human lexical interpretation is fully complete.
+
+See the [current review gate](rc166/CURRENT_REVIEW_GATE.md) and [bounded priority screen](rc164/VERIFICATION_AND_PRIORITY.md). Candidate declarations are not verified until exact compilation and axiom checks pass.

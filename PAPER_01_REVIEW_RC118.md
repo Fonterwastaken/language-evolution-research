@@ -154,6 +154,8 @@ Posterior splitting, cut metrics, the majority inequality and Chernoff exponents
 7. Arieli et al. (2021). Feasible Joint Posterior Beliefs. https://doi.org/10.1086/714993
 8. Papoutsidakis et al. (2023). Efficient Evaluation of the Probability of Error of Random Coding Ensembles. https://arxiv.org/abs/2305.09450
 
-## Formal verification status — RC151
+## Formal verification status — RC166
 
-For the current claim-by-claim scope, compiler evidence and outstanding proof bridges, see [RC151 claim-to-proof audit](rc151/CLAIM_TO_PROOF_AUDIT.md). Candidate declarations are not verified theorems until their exact-commit compilation and axiom checks pass. The project is not fully formalized, independently reviewed or empirically confirmed.
+RC147 majority construction and its combinatorial count law passed individual Lean axiom audits. RC156 contains the actual zero-profile necessity and labelled-TV bridge; the prior build had two local numeral goals, repaired in RC164 but awaiting exact-commit confirmation. The general attaining cut laws and Bayes multiway formula are analytical. The corrected public-data replay passed at RC160; human intervention and independent review remain open.
+
+See the [current review gate](rc166/CURRENT_REVIEW_GATE.md) and [bounded priority screen](rc164/VERIFICATION_AND_PRIORITY.md). Candidate declarations are not verified until exact compilation and axiom checks pass.

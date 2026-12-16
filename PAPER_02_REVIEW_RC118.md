@@ -200,6 +200,8 @@ The [experimental engineering note](rc118/EXPERIMENTAL_ENGINEERING.md) specifies
 7. Dyer, Greenhill & Ullrich (2014). Structure and eigenvalues of heat-bath Markov chains. https://doi.org/10.1016/j.laa.2014.04.018
 8. O’Donnell (2014). Analysis of Boolean Functions, §2.4. Cambridge University Press.
 
-## Formal verification status — RC151
+## Formal verification status — RC166
 
-For the current claim-by-claim scope, compiler evidence and outstanding proof bridges, see [RC151 claim-to-proof audit](rc151/CLAIM_TO_PROOF_AUDIT.md). Candidate declarations are not verified theorems until their exact-commit compilation and axiom checks pass. The project is not fully formalized, independently reviewed or empirically confirmed.
+RC140 actual image multiplier passed individual audit; RC149 syndrome grouping is the remaining baseline module requiring an exact build after RC161. RC162 contains candidate prime-field row-space and Fourier inversion bridges, rather than restricting the claim to binary fields. The [RC165 constructive endpoint algorithm](rc165/CONSTRUCTIVE_ATTAINMENT.md) replaces the extreme-point existence argument and verified 1,008 actual distributions using exact rational arithmetic. The general schedule proof remains analytical; no scientific priority is asserted.
+
+See the [current review gate](rc166/CURRENT_REVIEW_GATE.md) and [bounded priority screen](rc164/VERIFICATION_AND_PRIORITY.md). Candidate declarations are not verified until exact compilation and axiom checks pass.

@@ -76,3 +76,5 @@ jobs:
           diff -u rc110/verification_results.json rc110_family_actual.json
           node rc110/verify_architectures.js > rc110_architectures_actual.json
           diff -u rc110/architecture_results.json rc110_architectures_actual.json
+          node rc165/construct_endpoints.js > rc165_actual.json
+          diff -u rc165/construct_endpoints_results.json rc165_actual.json
