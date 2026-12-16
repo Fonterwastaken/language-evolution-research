@@ -77,6 +77,12 @@ import Formal
 #print axioms RC102.semantic_low_trees_optimal
 #print axioms RC102.semantic_high_tree_optimal
 #print axioms RC102.finite_scene_gap
+#print axioms RC107Horizon.overlap_scale
+#print axioms RC107Horizon.overlap_add
+#print axioms RC107Horizon.overlap_sum
+#print axioms RC107Horizon.all_horizon_garbling
+#print axioms RC107Horizon.bsc_map_gap
+#print axioms RC107Horizon.tagged_all_horizons
 #print axioms RC98.bayesRisk_eq_half_of_equal
 #print axioms RC98.bayesRisk_lower_on_agreement
 #print axioms RC98.min_le_root
@@ -156,6 +162,10 @@ import Formal
 #print axioms RC102.semantic_values
 #print axioms RC102.matched_utility_semantic_gap
 #print axioms RC102.scene_semantic_rank_reversal
+#print axioms RC107Stationary.step_simplex
+#print axioms RC107Stationary.residual_contraction
+#print axioms RC107Stationary.stationary_exists
+#print axioms RC107Stationary.stationary_exists_unique
 #print axioms RC98.binary_stationarity_iff
 #print axioms RC98.binaryStationary_range
 #print axioms RC98.binary_stationary_gap
