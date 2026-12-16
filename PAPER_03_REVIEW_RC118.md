@@ -267,7 +267,7 @@ The former restriction to B below or equal to the entry budget has been removed.
 
 ## Formal verification status — RC167
 
-RC122 exact_full_frontier, RC145 exact_raw_frontier, RC150 two_mask_normalization and all five RC159 arbitrary-tree frontier statements have positive individual Lean axiom audits. The [general measurable independent-seed reduction](rc159/CLOSURE_AND_GENERAL_POLICY.md) is analytical, not yet kernel-verified. RC163 hidden-regret and positive-scale IsLeast bridges passed individual axiom audits; RC166 actual-unit identities and the end-to-end actual feasible-set theorem are candidates; RC170 corrects the reported margin proof failures. RC168 adds a candidate measure-theoretic averaging bridge. The general all-optima architecture theorem remains analytical. Neither mathematical certification nor a human lexical interpretation is fully complete.
+RC122 exact_full_frontier, RC145 exact_raw_frontier, RC150 two_mask_normalization and all five RC159 arbitrary-tree frontier statements have positive individual Lean axiom audits. The [general measurable independent-seed reduction](rc159/CLOSURE_AND_GENERAL_POLICY.md) is analytical, not yet kernel-verified. RC163 hidden-regret and positive-scale IsLeast bridges passed individual axiom audits; RC166 actual-unit identities and the end-to-end actual feasible-set theorem are candidates; RC170 corrects the reported margin proof failures. All four RC168 measure-theoretic averaging declarations passed the individual axiom audit in run 49777441175; the full history-to-representative derivation remains analytical. RC172 addresses the nine compiler-reported goals in RC166; final aggregate evidence is required. The general all-optima architecture theorem remains analytical. Neither mathematical certification nor a human lexical interpretation is fully complete.
 
 See the [current review gate](rc166/CURRENT_REVIEW_GATE.md) and [bounded priority screen](rc164/VERIFICATION_AND_PRIORITY.md). Candidate declarations are not verified until exact compilation and axiom checks pass.
 
@@ -276,3 +276,5 @@ Fixed baseline RC161: [all 397 main and 8 bridge declarations audited](https://g
 ## Architectural commitment sensitivity (RC169)
 
 Allowing an independent trial-specific choice of the inventory, instead of a fixed shared inventory, makes the frontier continuous. See [proof and exhaustive integer fixture replay](rc169/RANDOM_INVENTORY_BOUNDARY.md). This is a separate relaxation, not the original storage constraint.
+
+[RC173 exhaustive boundary audit](rc173/BOUNDARY_AUDIT.md) verifies the whole budget axis for 772 rational parameter fixtures, separately from formal proof.

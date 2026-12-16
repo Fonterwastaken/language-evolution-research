@@ -202,7 +202,7 @@ The [experimental engineering note](rc118/EXPERIMENTAL_ENGINEERING.md) specifies
 
 ## Formal verification status — RC167
 
-RC140 actual image multiplier passed individual audit; RC149 syndrome grouping and all other original modules passed the full RC161 build and axiom audit. RC162 contains candidate prime-field row-space and Fourier inversion bridges, rather than restricting the claim to binary fields. The [RC165 constructive endpoint algorithm](rc165/CONSTRUCTIVE_ATTAINMENT.md) replaces the extreme-point existence argument and verified 1,008 actual distributions using exact rational arithmetic. The general schedule proof remains analytical; no scientific priority is asserted.
+RC140 actual image multiplier passed individual audit; RC149 syndrome grouping and all other original modules passed the full RC161 build and axiom audit. All thirteen RC162 prime-field row-space and Fourier inversion declarations passed the individual axiom audit in run 49777441175, rather than restricting the claim to binary fields. The [RC165 constructive endpoint algorithm](rc165/CONSTRUCTIVE_ATTAINMENT.md) replaces the extreme-point existence argument and verified 1,008 actual distributions using exact rational arithmetic. The general schedule proof remains analytical; no scientific priority is asserted.
 
 See the [current review gate](rc166/CURRENT_REVIEW_GATE.md) and [bounded priority screen](rc164/VERIFICATION_AND_PRIORITY.md). Candidate declarations are not verified until exact compilation and axiom checks pass.
 

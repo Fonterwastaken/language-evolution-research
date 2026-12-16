@@ -1,0 +1,11 @@
+{
+  "configs": 772,
+  "policies": 2119140,
+  "pointChecks": 24964,
+  "intervalChecks": 12096,
+  "jumpChecks": 772,
+  "thresholdEqualities": 192,
+  "upperKinkEqualities": 168,
+  "arithmetic": "BigInt rational cross-products",
+  "status": "pass"
+}

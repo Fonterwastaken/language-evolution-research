@@ -80,3 +80,5 @@ jobs:
           diff -u rc165/construct_endpoints_results.json rc165_actual.json
           node rc169/check_random_inventory.js > rc169_actual.json
           diff -u rc169/results.json rc169_actual.json
+          node rc173/check_all_budgets.js > rc173_actual.json
+          diff -u rc173/results.json rc173_actual.json
