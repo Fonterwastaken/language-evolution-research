@@ -75,10 +75,13 @@ theorem identical_experiment_chance {Z : Type*} [Fintype Z] (p response : Z → 
     (hp : ∑ z,p z=1) :
     ((∑ z,p z*response z)+(∑ z,p z*(1-response z)))/2=1/2 := by
   have h : (∑ z,p z*response z)+(∑ z,p z*(1-response z))=1 := by
-    rw [← Finset.sum_add_distrib,← hp]
-    apply Finset.sum_congr rfl
-    intro z _
-    ring
+    calc
+      _ = ∑ z,(p z*response z+p z*(1-response z)) := by rw [Finset.sum_add_distrib]
+      _ = ∑ z,p z := by
+        apply Finset.sum_congr rfl
+        intro z _
+        ring
+      _ = 1 := hp
   rw [h]
 
 end RC131

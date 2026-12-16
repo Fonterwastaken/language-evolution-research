@@ -240,6 +240,13 @@ import Formal
 #print axioms RC131.cut_upper_odd
 #print axioms RC131.weighted_cut_interval
 #print axioms RC131.identical_experiment_chance
+#print axioms RC132.possible_factor
+#print axioms RC132.trace_factor
+#print axioms RC132.actual_hidden_trace_tv
+#print axioms RC132.nonnegative_component_zero
+#print axioms RC132.deterministic_garbling
+#print axioms RC132.perfect_action_tv_lower
+#print axioms RC132.randomized_storage_lower
 #print axioms RC103.trueMass_order
 #print axioms RC103.complement_mass
 #print axioms RC103.labelledTV_nested
