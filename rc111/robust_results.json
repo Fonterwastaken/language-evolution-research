@@ -1,0 +1,137 @@
+{
+  "status": "pass",
+  "arithmetic": "exact integer certificate, all sign-cell vertices checked; primal and dual equal",
+  "records": [
+    {
+      "inventory": [
+        6,
+        10
+      ],
+      "sign_cell_vertices": 17,
+      "optimal_excess_numerator": 6,
+      "denominator": 12,
+      "witness_partitions": [
+        [
+          1,
+          4,
+          10
+        ],
+        [
+          1,
+          2,
+          4,
+          8
+        ],
+        [
+          1,
+          6,
+          8
+        ]
+      ],
+      "dual_contrasts": [
+        [
+          -1,
+          1,
+          -1,
+          1
+        ],
+        [
+          -1,
+          1,
+          1,
+          -1
+        ]
+      ],
+      "dual_denominator": 2,
+      "legal_partitions_by_task": [
+        3,
+        1,
+        3
+      ]
+    },
+    {
+      "inventory": [
+        6,
+        12
+      ],
+      "sign_cell_vertices": 17,
+      "optimal_excess_numerator": 2,
+      "denominator": 12,
+      "witness_partitions": [
+        [
+          1,
+          2,
+          12
+        ],
+        [
+          3,
+          12
+        ],
+        [
+          1,
+          6,
+          8
+        ]
+      ],
+      "dual_contrasts": [
+        [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        [
+          -1,
+          1,
+          1,
+          -1
+        ]
+      ],
+      "dual_denominator": 2,
+      "legal_partitions_by_task": [
+        3,
+        4,
+        3
+      ]
+    },
+    {
+      "inventory": [
+        10,
+        12
+      ],
+      "sign_cell_vertices": 17,
+      "optimal_excess_numerator": 4,
+      "denominator": 12,
+      "witness_partitions": [
+        [
+          1,
+          2,
+          12
+        ],
+        [
+          3,
+          12
+        ],
+        [
+          3,
+          4,
+          8
+        ]
+      ],
+      "dual_contrasts": [
+        [
+          0,
+          -1,
+          1,
+          0
+        ]
+      ],
+      "dual_denominator": 1,
+      "legal_partitions_by_task": [
+        3,
+        4,
+        3
+      ]
+    }
+  ]
+}

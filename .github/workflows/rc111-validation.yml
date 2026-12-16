@@ -1,0 +1,73 @@
+name: RC111 independent mathematical and empirical validation
+on:
+  push:
+    branches: [rc111-holistic-validation]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  mathematics:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout exact commit (SHA-1 or SHA-256)
+        shell: bash
+        run: |
+          set -euo pipefail
+          case "${#GITHUB_SHA}" in
+            40) format=sha1 ;;
+            64) format=sha256 ;;
+            *) echo "Unsupported commit hash format" >&2; exit 1 ;;
+          esac
+          git init --object-format="$format" .
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          if ! git fetch --no-tags --depth=1 origin "$GITHUB_SHA"; then
+            git fetch --no-tags --depth=1 origin "$GITHUB_REF"
+          fi
+          git checkout --detach FETCH_HEAD
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          git rev-parse HEAD | tee checkout-commit.log
+          echo "Checked-out commit: $(git rev-parse HEAD)" >> "$GITHUB_STEP_SUMMARY"
+      - name: Verify source integrity
+        run: sha256sum -c SHA256SUMS.txt
+      - name: Exact cut and minimax certificates
+        run: |
+          node rc111/verify_cut_realization.js > cut_actual.json
+          diff -u rc111/cut_results.json cut_actual.json
+          node rc111/verify_robust.js > robust_actual.json
+          diff -u rc111/robust_results.json robust_actual.json
+      - name: Independent numerical LP checks
+        run: |
+          python3 -m pip install numpy scipy
+          python3 rc111/unequal_schedule.py
+  empirical:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout exact commit (SHA-1 or SHA-256)
+        shell: bash
+        run: |
+          set -euo pipefail
+          case "${#GITHUB_SHA}" in
+            40) format=sha1 ;;
+            64) format=sha256 ;;
+            *) echo "Unsupported commit hash format" >&2; exit 1 ;;
+          esac
+          git init --object-format="$format" .
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          if ! git fetch --no-tags --depth=1 origin "$GITHUB_SHA"; then
+            git fetch --no-tags --depth=1 origin "$GITHUB_REF"
+          fi
+          git checkout --detach FETCH_HEAD
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          git rev-parse HEAD | tee checkout-commit.log
+          echo "Checked-out commit: $(git rev-parse HEAD)" >> "$GITHUB_STEP_SUMMARY"
+      - name: Obtain public OSF data and check pinned byte hashes
+        run: |
+          curl --fail --location --retry 2 --max-time 120 'https://osf.io/download/upjta/' -o /tmp/data.csv
+          curl --fail --location --retry 2 --max-time 120 'https://osf.io/download/wvjdc/' -o /tmp/data_allparticipants.csv
+          node rc111/quantifier_reanalysis.js /tmp/data.csv /tmp/data_allparticipants.csv > /tmp/quantifier_actual.json
+          node -e 'const a=require("/tmp/quantifier_actual.json"),b=require("./rc111/quantifier_results.json");for(const k of ["cleaned","allparticipants_sensitivity"]){if(JSON.stringify(a[k])!==JSON.stringify(b[k]))throw Error("Rendered-text and raw-byte replay differ: "+k)}console.log("Pinned byte-level data replay matches committed aggregate results.")'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rc111-aggregate-reanalysis
+          path: /tmp/quantifier_actual.json
