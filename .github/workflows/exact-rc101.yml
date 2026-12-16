@@ -88,3 +88,5 @@ jobs:
           diff -u rc180/results.json rc180_actual.json
           node rc181/check_information_selection.js > rc181_actual.json
           diff -u rc181/results.json rc181_actual.json
+          node rc182/check_outside.js > rc182_actual.json
+          diff -u rc182/results.json rc182_actual.json

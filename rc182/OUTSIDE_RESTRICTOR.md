@@ -1,0 +1,12 @@
+# RC182 — outside-restrictor counterfactual and corrected four-person classification
+
+The three-person result in RC181 did not contain an actual outside-restrictor object. This audit adds a fourth independent fair bit representing a nonstudent, and allows all 65,536 truth tables on the full four-bit space, including rules depending on this outsider.
+
+Observe noisy count of the first three bits with probability 1-eta, and the full four-bit noisy vector with probability eta, flagged and independent; each status flips independently with probability 1/4. The exact Brier optimum is the SAME envelope as for three students:
+max(49/1024, 1/48+eta/24).
+For eta<83/128, majority of the first three students and its complement are the only optima. For 83/128<eta<1, the six optima are individual inside-student bits and their complements. At the breakpoint both classes tie. At eta=1 the outside bit and its complement also maximize, along with the six inside bits. Hence in this finite model conservativity holds at every eta<1 but quantity fails already above 83/128; at eta=1 conservativity is no longer forced. This is a genuine distinction between the two properties. It does not show that arbitrary outside-information channels preserve conservativity, or explain why human observation favors the restrictor.
+
+Proof by exact enumeration: for every truth table the full posterior numerators are summed directly over all 16 true states, grouped by the count of the first three observed bits for the count-only channel. Both scores use a common integer denominator 2415919104. Evaluate every affine score at eta=0,83/128,1 and the midpoints of the intervals. Exact upper bounds and equality with the claimed lines verify the entire interval; checking midpoints classifies the open-interval optima since an affine score below the upper line at both endpoints cannot meet it at an interior point unless identical. There are 327680 exact comparisons; no Monte Carlo approximation. For any eta<1 the optimum classification excludes outside-dependent predicates. 
+The four-person case in RC181 also has 16 intermediate optima rather than only 8: the 8 majority-of-three functions and the 8 four-person-majority functions with ties resolved by a selected person's bit, including both polarities. Exact mask classification matches the independently enumerated set. The breakpoint values are unchanged. 
+New finite computations are not Lean-certified. No human data or priority claim.
+

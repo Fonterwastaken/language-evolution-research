@@ -10,3 +10,5 @@
 
 [Dłuższy dowód i kontrprzykłady](THEOREMS.md), [wyniki reprodukcji](results.json). Projekt rozwijany ze znaczną pomocą AI; nowe twierdzenia nie są objęte wcześniejszym certyfikatem Lean.
 
+
+Dodatkowa kontrola: do trzech studentów dodałem osobę spoza tej grupy i dopuściłem wszystkie 65 536 funkcji na czterech statusach. W tym dokładnym modelu konserwatywność utrzymuje się aż do pełnej obserwacji indywidualnej, podczas gdy ilościowość zanika wcześniej, przy udziale 83/128. Są to więc rzeczywiście dwie odrębne właściwości, nie jeden wspólny efekt. [Dowód obliczeniowy i ograniczenia](../rc182/OUTSIDE_RESTRICTOR.md).
