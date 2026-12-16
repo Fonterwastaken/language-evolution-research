@@ -158,12 +158,10 @@ theorem actual_syndrome_multiplier {G H : Type*} [Fintype G] [Fintype H]
       rw [← hr,eq_comm,coset_eq_iff]
     calc
       _ = ∑ y ∈ C,F y := by
-        rw [Finset.sum_filter]
-        apply Finset.sum_congr rfl
-        intro y _
-        by_cases hy : y ∈ C
-        · simp [hy,(hmem y).mpr hy]
-        · simp [hy,fun h => hy ((hmem y).mp h)]
+        have hfilter : Finset.univ.filter (fun y : H => coset A y=C)=C := by
+          ext y
+          simp [hmem y]
+        rw [← hfilter,Finset.sum_filter]
       _ = ∑ y ∈ C,((w y:ℂ)*imageChar A χ (y-representative C))*
           backward A w χ C/(mass w C:ℂ) := by
         apply Finset.sum_congr rfl
