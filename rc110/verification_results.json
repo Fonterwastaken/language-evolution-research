@@ -1,0 +1,8 @@
+{
+  "parameter_configurations": 14410,
+  "integer_tree_price_evaluations": 4798530,
+  "witness_policies": 43230,
+  "inventories": 29,
+  "status": "pass",
+  "arithmetic": "exact integers (all values within safe integer range)"
+}

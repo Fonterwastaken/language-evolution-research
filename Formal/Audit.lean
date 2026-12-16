@@ -169,6 +169,11 @@ import Formal
 #print axioms RC109Info.same_action_split_strict
 #print axioms RC109Info.universal_no_extra_split
 #print axioms RC109Info.public_mixture_tv
+#print axioms RC110.feasible_lower
+#print axioms RC110.feasible_mix
+#print axioms RC110.frontier_attained
+#print axioms RC110.exact_frontier
+#print axioms RC110.hidden_tag_abs
 #print axioms RC103.trueMass_order
 #print axioms RC103.complement_mass
 #print axioms RC103.labelledTV_nested
