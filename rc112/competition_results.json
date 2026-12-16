@@ -1,0 +1,328 @@
+{
+  "cleaned": {
+    "participants": 185,
+    "folds": [
+      {
+        "fold": 0,
+        "flat": {
+          "n": 48,
+          "q": 0.8,
+          "lambda": 0
+        },
+        "structured": {
+          "n": 48,
+          "q": 0.8,
+          "lambda": 1.5
+        },
+        "beta": {
+          "n": 48,
+          "alpha": 1
+        }
+      },
+      {
+        "fold": 1,
+        "flat": {
+          "n": 48,
+          "q": 0.8,
+          "lambda": 0
+        },
+        "structured": {
+          "n": 48,
+          "q": 0.8,
+          "lambda": 1.5
+        },
+        "beta": {
+          "n": 48,
+          "alpha": 1
+        }
+      },
+      {
+        "fold": 2,
+        "flat": {
+          "n": 48,
+          "q": 0.8,
+          "lambda": 0
+        },
+        "structured": {
+          "n": 48,
+          "q": 0.8,
+          "lambda": 1.5
+        },
+        "beta": {
+          "n": 48,
+          "alpha": 1
+        }
+      },
+      {
+        "fold": 3,
+        "flat": {
+          "n": 48,
+          "q": 0.8,
+          "lambda": 0
+        },
+        "structured": {
+          "n": 48,
+          "q": 0.8,
+          "lambda": 1.5
+        },
+        "beta": {
+          "n": 48,
+          "alpha": 1
+        }
+      },
+      {
+        "fold": 4,
+        "flat": {
+          "n": 48,
+          "q": 0.8,
+          "lambda": 0
+        },
+        "structured": {
+          "n": 48,
+          "q": 0.8,
+          "lambda": 0.5
+        },
+        "beta": {
+          "n": 48,
+          "alpha": 1
+        }
+      }
+    ],
+    "overall": {
+      "participants": 185,
+      "logloss": {
+        "pop": 0.5849394169296662,
+        "beta": 0.5261495648054066,
+        "flat": 0.5638098239857265,
+        "structured": 0.5601020543297326
+      },
+      "structured_minus_flat": -0.0037077696559938765,
+      "conditional_bootstrap_95": [
+        -0.010340571580774392,
+        0.0032080852313436134
+      ]
+    },
+    "by_condition": {
+      "atleastthree": {
+        "participants": 49,
+        "logloss": {
+          "pop": 0.40955101338010236,
+          "beta": 0.3894889569727211,
+          "flat": 0.45226732465522723,
+          "structured": 0.4355746524067755
+        },
+        "structured_minus_flat": -0.016692672248451626,
+        "conditional_bootstrap_95": [
+          -0.027933297520981486,
+          -0.006844834283166443
+        ]
+      },
+      "atmosttwo": {
+        "participants": 44,
+        "logloss": {
+          "pop": 0.634791654298314,
+          "beta": 0.5239874560737127,
+          "flat": 0.5697627224794276,
+          "structured": 0.577873352714755
+        },
+        "structured_minus_flat": 0.008110630235327532,
+        "conditional_bootstrap_95": [
+          -0.0033549506207730256,
+          0.020463005860070518
+        ]
+      },
+      "between3and6": {
+        "participants": 46,
+        "logloss": {
+          "pop": 0.6199333603475988,
+          "beta": 0.583955720225028,
+          "flat": 0.6013801031001468,
+          "structured": 0.5972307082915542
+        },
+        "structured_minus_flat": -0.004149394808592503,
+        "conditional_bootstrap_95": [
+          -0.015765755266590735,
+          0.008220207521399611
+        ]
+      },
+      "even_quant": {
+        "participants": 46,
+        "logloss": {
+          "pop": 0.6890875024184332,
+          "beta": 0.6159847695596133,
+          "flat": 0.6393624782076462,
+          "structured": 0.6386235213523442
+        },
+        "structured_minus_flat": -0.0007389568553020383,
+        "conditional_bootstrap_95": [
+          -0.018518374222970656,
+          0.016810347171993978
+        ]
+      }
+    },
+    "scope": "Predict actual binary responses inferred from correctness and count-defined truth; structural prior over all 512 Boolean rules on counts 0–8; hyperparameters selected solely using other subjects' final tests; held-out participants contribute training responses only; not a causal channel manipulation."
+  },
+  "allparticipants": {
+    "participants": 196,
+    "folds": [
+      {
+        "fold": 0,
+        "flat": {
+          "n": 48,
+          "q": 0.8,
+          "lambda": 0
+        },
+        "structured": {
+          "n": 48,
+          "q": 0.8,
+          "lambda": 1.5
+        },
+        "beta": {
+          "n": 48,
+          "alpha": 1
+        }
+      },
+      {
+        "fold": 1,
+        "flat": {
+          "n": 48,
+          "q": 0.8,
+          "lambda": 0
+        },
+        "structured": {
+          "n": 48,
+          "q": 0.8,
+          "lambda": 1.5
+        },
+        "beta": {
+          "n": 48,
+          "alpha": 1
+        }
+      },
+      {
+        "fold": 2,
+        "flat": {
+          "n": 48,
+          "q": 0.8,
+          "lambda": 0
+        },
+        "structured": {
+          "n": 48,
+          "q": 0.8,
+          "lambda": 0.5
+        },
+        "beta": {
+          "n": 48,
+          "alpha": 1
+        }
+      },
+      {
+        "fold": 3,
+        "flat": {
+          "n": 24,
+          "q": 0.8,
+          "lambda": 0
+        },
+        "structured": {
+          "n": 24,
+          "q": 0.8,
+          "lambda": 1.5
+        },
+        "beta": {
+          "n": 48,
+          "alpha": 1
+        }
+      },
+      {
+        "fold": 4,
+        "flat": {
+          "n": 48,
+          "q": 0.8,
+          "lambda": 0
+        },
+        "structured": {
+          "n": 48,
+          "q": 0.8,
+          "lambda": 3
+        },
+        "beta": {
+          "n": 48,
+          "alpha": 1
+        }
+      }
+    ],
+    "overall": {
+      "participants": 196,
+      "logloss": {
+        "pop": 0.590739369309531,
+        "beta": 0.540282305521854,
+        "flat": 0.5820414526517793,
+        "structured": 0.5848166725658723
+      },
+      "structured_minus_flat": 0.002775219914092731,
+      "conditional_bootstrap_95": [
+        -0.0065397591045775055,
+        0.01324410153477808
+      ]
+    },
+    "by_condition": {
+      "atleastthree": {
+        "participants": 49,
+        "logloss": {
+          "pop": 0.40955101338010236,
+          "beta": 0.3894889569727211,
+          "flat": 0.45561204987713283,
+          "structured": 0.43876291072439366
+        },
+        "structured_minus_flat": -0.016849139152739064,
+        "conditional_bootstrap_95": [
+          -0.031013561753769448,
+          -0.003437124476811251
+        ]
+      },
+      "atmosttwo": {
+        "participants": 50,
+        "logloss": {
+          "pop": 0.644935854837131,
+          "beta": 0.5526552113972475,
+          "flat": 0.6018367123772973,
+          "structured": 0.6115789969312397
+        },
+        "structured_minus_flat": 0.009742284553942347,
+        "conditional_bootstrap_95": [
+          -0.011834069693209855,
+          0.035407628894598434
+        ]
+      },
+      "between3and6": {
+        "participants": 48,
+        "logloss": {
+          "pop": 0.6253312370923333,
+          "beta": 0.5902489892768473,
+          "flat": 0.6194078259179625,
+          "structured": 0.6157619573087649
+        },
+        "structured_minus_flat": -0.0036458686091977595,
+        "conditional_bootstrap_95": [
+          -0.018299173860866165,
+          0.011838888353004763
+        ]
+      },
+      "even_quant": {
+        "participants": 49,
+        "logloss": {
+          "pop": 0.6827392776888672,
+          "beta": 0.6295032843973268,
+          "flat": 0.6516678165886161,
+          "structured": 0.6732481918374071
+        },
+        "structured_minus_flat": 0.021580375248791108,
+        "conditional_bootstrap_95": [
+          -0.00045098469954704223,
+          0.045640022629066336
+        ]
+      }
+    },
+    "scope": "Predict actual binary responses inferred from correctness and count-defined truth; structural prior over all 512 Boolean rules on counts 0–8; hyperparameters selected solely using other subjects' final tests; held-out participants contribute training responses only; not a causal channel manipulation."
+  }
+}

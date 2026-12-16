@@ -1,0 +1,101 @@
+{
+  "status": "pass",
+  "result": [
+    {
+      "n": 2,
+      "patterns": 4,
+      "min_nonzero_cut": 1,
+      "max_cut": 1
+    },
+    {
+      "n": 3,
+      "patterns": 8,
+      "min_nonzero_cut": 2,
+      "max_cut": 2
+    },
+    {
+      "n": 4,
+      "patterns": 16,
+      "min_nonzero_cut": 3,
+      "max_cut": 4
+    },
+    {
+      "n": 5,
+      "patterns": 32,
+      "min_nonzero_cut": 4,
+      "max_cut": 6
+    },
+    {
+      "n": 6,
+      "patterns": 64,
+      "min_nonzero_cut": 5,
+      "max_cut": 9
+    },
+    {
+      "n": 7,
+      "patterns": 128,
+      "min_nonzero_cut": 6,
+      "max_cut": 12
+    },
+    {
+      "n": 8,
+      "patterns": 256,
+      "min_nonzero_cut": 7,
+      "max_cut": 16
+    },
+    {
+      "n": 9,
+      "patterns": 512,
+      "min_nonzero_cut": 8,
+      "max_cut": 20
+    },
+    {
+      "n": 10,
+      "patterns": 1024,
+      "min_nonzero_cut": 9,
+      "max_cut": 25
+    },
+    {
+      "n": 11,
+      "patterns": 2048,
+      "min_nonzero_cut": 10,
+      "max_cut": 30
+    },
+    {
+      "n": 12,
+      "patterns": 4096,
+      "min_nonzero_cut": 11,
+      "max_cut": 36
+    }
+  ],
+  "parity": [
+    {
+      "parity": 0,
+      "denominator": 8,
+      "pair_disagreements": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "nonconstant": 6,
+      "success_theta_1_4": 0.296875
+    },
+    {
+      "parity": 1,
+      "denominator": 8,
+      "pair_disagreements": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "nonconstant": 8,
+      "success_theta_1_4": 0.3125
+    }
+  ]
+}

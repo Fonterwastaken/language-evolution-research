@@ -174,6 +174,12 @@ import Formal
 #print axioms RC110.frontier_attained
 #print axioms RC110.exact_frontier
 #print axioms RC110.hidden_tag_abs
+#print axioms RC112.posterior_sign_tv
+#print axioms RC112.one_shot_four_bounds
+#print axioms RC112.energy_sandwich
+#print axioms RC112.balanced_prevalence
+#print axioms RC112.balanced_label_range
+#print axioms RC112.prod_union_bound
 #print axioms RC103.trueMass_order
 #print axioms RC103.complement_mass
 #print axioms RC103.labelledTV_nested

@@ -1,0 +1,25 @@
+// Run with original OSF data.csv and optionally data_allparticipants.csv.
+const fs=require("fs"),crypto=require("crypto");
+function parseCSV(s){
+ let rows=[],row=[],field="",quoted=false;
+ for(let i=0;i<s.length;i++){let c=s[i];if(c==='"'){if(quoted&&s[i+1]==='"'){field+='"';i++;}else quoted=!quoted;}else if(c===','&&!quoted){row.push(field);field="";}else if(c==='\n'&&!quoted){row.push(field.replace(/\r$/,""));rows.push(row);row=[];field="";}else field+=c;}
+ if(field||row.length){row.push(field.replace(/\r$/,""));rows.push(row);}if(quoted)throw Error("unclosed quote");return rows;
+}
+function rng(seed){return ()=>{seed|=0;seed=seed+0x6D2B79F5|0;let t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return ((t^t>>>14)>>>0)/4294967296}}
+function competition(csv){
+ const rows=parseCSV(csv),names=rows.shift().map(x=>x.replace(/\\_/g,"_").replace(/^\uFEFF/,"")),ix=["Subject","Training_correct","Testing_correct","Gleeb","Number_of_target"].map(x=>names.indexOf(x));
+ const rules={atleastthree:c=>+(c>=3),atmosttwo:c=>+(c<=2),between3and6:c=>+(c>=3&&c<=6),even_quant:c=>+(c%2===0)};
+ let ps=new Map();for(let row of rows){let [id,train,test,g,c]=ix.map(i=>row[i]);g=g.replace(/\\_/g,"_");if(!(g in rules)||!["0","1"].includes(train)&&!["0","1"].includes(test))continue;let p=ps.get(id)||{id,g,train:[],test:[]};let truth=rules[g](+c);if(["0","1"].includes(train))p.train.push([+c,+train?truth:1-truth]);if(["0","1"].includes(test))p.test.push([+c,+test?truth:1-truth]);ps.set(id,p);}
+ let P=[...ps.values()].filter(p=>p.train.length===84&&p.test.length===12);const rnd=rng(621);for(let g of Object.keys(rules)){let sub=P.filter(p=>p.g===g).sort((a,b)=>a.id.localeCompare(b.id,"en",{numeric:true}));for(let i=sub.length-1;i>0;i--){let j=Math.floor(rnd()*(i+1));[sub[i],sub[j]]=[sub[j],sub[i]];}sub.forEach((p,i)=>p.fold=i%5);}
+ let patterns=Array.from({length:512},(_,m)=>{let b=Array.from({length:9},(_,i)=>(m>>i)&1);return {b,tr:b.slice(1).reduce((s,v,i)=>s+(v!==b[i]),0)}});
+ let specs=[];for(let n of [24,48,84])for(let q of [.65,.8,.9])for(let lambda of [0,.5,1.5,3])specs.push({n,q,lambda});
+ const score=(p,pred)=>p.test.reduce((s,[c,y])=>s-(y?Math.log(pred[c]):Math.log(1-pred[c]))/12,0);
+ for(let p of P){p.loss=specs.map(({n,q,lambda})=>{let obs=Array.from({length:9},()=>[0,0]);for(let [c,y] of p.train.slice(-n))obs[c][y]++;let l=patterns.map(({b,tr})=>-lambda*tr+b.reduce((s,v,c)=>s+obs[c][v]*Math.log(q)+obs[c][1-v]*Math.log(1-q),0));let max=Math.max(...l),w=l.map(x=>Math.exp(x-max)),z=w.reduce((s,v)=>s+v,0);let pred=Array.from({length:9},(_,c)=>1-q+(2*q-1)*patterns.reduce((s,v,i)=>s+w[i]*v.b[c]/z,0));return score(p,pred);});p.beta=[];for(let n of [24,48,84])for(let alpha of [1,4,12]){let obs=Array.from({length:9},()=>[0,0]);for(let [c,y] of p.train.slice(-n))obs[c][y]++;p.beta.push(score(p,obs.map(([no,yes])=>(yes+alpha/2)/(no+yes+alpha))));}}
+ let folds=[],rowsOut=[];const avg=(p,f)=>p.reduce((s,v)=>s+f(v),0)/p.length;
+ for(let f=0;f<5;f++){let train=P.filter(p=>p.fold!==f),test=P.filter(p=>p.fold===f);let best=(ids,key)=>ids.reduce((i,j)=>avg(train,p=>p[key][j])<avg(train,p=>p[key][i])?j:i);let flat=best(specs.map((s,i)=>s.lambda===0?i:-1).filter(i=>i>=0),"loss"),structured=best(specs.map((s,i)=>s.lambda>0?i:-1).filter(i=>i>=0),"loss"),beta=best(Array.from({length:9},(_,i)=>i),"beta");let pop={};for(let p of train)for(let [c,y] of p.test){let k=p.g+"|"+c;let t=pop[k]??=[0,0];t[y]++;}
+ for(let p of test){let pred=Array.from({length:9},(_,c)=>{let [no,yes]=pop[p.g+"|"+c]??[0,0];return (yes+2)/(no+yes+4)});rowsOut.push({g:p.g,pop:score(p,pred),beta:p.beta[beta],flat:p.loss[flat],structured:p.loss[structured]});}folds.push({fold:f,flat:specs[flat],structured:specs[structured],beta:{n:[24,48,84][Math.floor(beta/3)],alpha:[1,4,12][beta%3]}});}
+ function summarize(A){let rand=rng(991),d=A.map(p=>p.structured-p.flat),boot=[];for(let i=0;i<4000;i++){let s=0;for(let j=0;j<d.length;j++)s+=d[Math.floor(rand()*d.length)];boot.push(s/d.length);}boot.sort((a,b)=>a-b);return {participants:A.length,logloss:Object.fromEntries(["pop","beta","flat","structured"].map(k=>[k,avg(A,p=>p[k])])),structured_minus_flat:avg(A,p=>p.structured-p.flat),conditional_bootstrap_95:[boot[100],boot[3900]]};}
+ return {participants:P.length,folds,overall:summarize(rowsOut),by_condition:Object.fromEntries(Object.keys(rules).map(g=>[g,summarize(rowsOut.filter(p=>p.g===g))])),scope:"Predict actual binary responses inferred from correctness and count-defined truth; structural prior over all 512 Boolean rules on counts 0–8; hyperparameters selected solely using other subjects' final tests; held-out participants contribute training responses only; not a causal channel manipulation."};
+}
+const hashes=["54d275b75c795ffed0a3c53b872547af4ac07134621f9de8da55ae46ca1e3d42","29d044acc589892728a6032aaf784092aa0cbe66bfebf1e94e1e7"];
+const out=process.argv.slice(2).map((p,i)=>{const b=fs.readFileSync(p);if(crypto.createHash("sha256").update(b).digest("hex")!==hashes[i])throw Error("Hash mismatch");return competition(b.toString("utf8"));});console.log(JSON.stringify({cleaned:out[0],allparticipants:out[1]??null},null,2));
