@@ -45,3 +45,5 @@ Start with [reviewer entry point](REVIEW_START_HERE.md), [English technical brie
 ## RC106 — adversarial assumption audit
 
 [Robustness and counterexamples](rc106/ROBUSTNESS_RC106.md) prove the A/B Blackwell ordering under arbitrary interior meaning priors and symmetric label noise, exact noisy acquisition bounds, generalized spectral formulas, failure of informative mask / independent-error shortcuts, and exact architecture margins. [Exact tests](rc106/robustness.py), [results](rc106/results.json): 4,145 synthetic assertions. No independent human review or claim of global priority.
+
+**Observed RC105–106 CI:** [155 audited declarations, five workflows passed](VERIFICATION_RC106.md) at the certified code commit. The separate complete [Blackwell catalogue](rc106/BLACKWELL_CATALOGUE.md) has passed the exact regression as well. No claim of full manuscript formalization or independent priority.

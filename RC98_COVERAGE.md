@@ -74,3 +74,6 @@ Two-label posterior coupling is reduced exactly to Fréchet bounds and a finite 
 
 ## RC106 assumption extensions
 Written proofs and 4,145 exact checks for A/B arbitrary prior/noisy truth labels, arbitrary deterministic noisy acquisition, biased independent features, correlated sign noise, informative mask counterexample, joint-law/approximate learner stability, and architecture margins. These particular extensions are not yet fully mechanized.
+
+## RC105–RC106 observed certificate
+155 declarations compiled and audited, including the RC105 aggregate joint posterior feasibility and normalized optimal-partition catalogue and sharp matched balanced-label bound, with verified conversion from integer scores to the rational metrics. See VERIFICATION_RC106.md. The new general arbitrary-prior/noisy-label dominance and spectral extensions, arbitrary-marginal schedule and all-480 Blackwell classification remain prose proofs/exact verification; no entire-theory formal certification. Original unmechanized general N feasibility, broader coding and arbitrary-n continuous-price models still need review.

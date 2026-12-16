@@ -64,3 +64,6 @@ Internal independent-method audit sharpens the two-label BSC case, and the finit
 
 ## RC106 adversarial review gate
 New exact assumption tests and strengthened theorem proofs are in rc106/ROBUSTNESS_RC106.md. Matched task-optimal A/B Blackwell order and exact noisy-prior gap, informative mask and correlated error counterexamples, corrected spectral formulas, finite architecture margins. Internal mathematical checks only. Global priority, model-level formalization, independent proof review, ethics, calibrated participant study and actual human evidence remain separate open gates.
+
+## RC106 observed gate
+155 declarations audited and all five code workflows green at the commit in VERIFICATION_RC106.md. The all-480 Blackwell catalogue also passed exact CI; its complete classification uses rational garbling certificates, not human data. Recommend independent review of the precise constrained theorem and its assumption boundaries, not an announcement of a proven language-origin theory. The mathematical priority claim remains unconfirmed and author/reviewer verification, independent replication of learning mechanisms and participant ethics/calibration remain outstanding.
