@@ -30,7 +30,7 @@ theorem upper_supports (q w2 w3 d g R V B : ℝ)
           2*q*w3*g-2*(B-(q*w3*d+q*w2/6)) := by
         field_simp [ne_of_gt hg] <;> ring
       rw [he]
-      linarith only [hl,hR]
+      nlinarith only [hl,hR]
     exact (mul_le_mul_right hg).mp h
 
 -- The two upper affine lines meet at the middle budget; which is dominant

@@ -1,4 +1,4 @@
-import Formal.RC118Storage
+import Formal.RC115Quantifier
 
 set_option autoImplicit false
 open scoped BigOperators
@@ -6,7 +6,7 @@ namespace RC118Param
 open RC102 RC109
 
 -- Normalize by q: scene masses become (r,1,1,2), r≥1.
--- The score gaps are 1/3 and the third price is 2/3+d, 0<d≤1/6.
+-- The score gaps are 1/3 and the third price is 2/3+d, 0<d ≤ 1/6.
 noncomputable def pos (d : ℝ) (t x : ℕ) : ℝ :=
   if t=1 then
     match x with
@@ -34,7 +34,7 @@ noncomputable def realCell (r d : ℝ) (t : ℕ) (s : List ℕ) : ℝ :=
 noncomputable def realReg (r d : ℝ) (t : ℕ) (a : QueryTree) : ℝ :=
   ((partitionOf a).map (realCell r d t)).sum
 
-theorem margin_lower (r d : ℝ) (t x : ℕ) (hr : 1≤r) (hd : 0≤d)
+theorem margin_lower (r d : ℝ) (t x : ℕ) (hr : 1≤r) (hd : 0 ≤ d)
     (hd' : d≤1/6) (ht : t=1 ∨ t=3 ∨ t=5) (hx : x≤3) :
     scale d t*((wt x*(2*x-t):ℕ):ℝ)≤pos d t x ∧
     scale d t*((wt x*(t-2*x):ℕ):ℝ)≤neg r d t x := by
@@ -83,7 +83,7 @@ theorem valid_inventory (inv : List ℕ) (hi : inv∈inventories) :
 
 theorem legal_cell_bound (inv : List ℕ) (a : QueryTree) (hi : inv∈inventories)
     (ha : legalTree 2 scenes inv a) :
-    ∀ c∈partitionOf a,∀ x∈c,x≤3 := by
+    ∀ c ∈ partitionOf a, ∀ x ∈ c, x ≤ 3 := by
   have h := all_true_of_mem (trees 2 scenes inv) validCells a (legal_tree_mem _ _ _ _ ha) (valid_inventory inv hi)
   unfold validCells at h
   intro c hc x hx

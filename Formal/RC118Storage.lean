@@ -55,6 +55,7 @@ theorem weighted_pair_tv {X Y : Type*} [Fintype X] [Fintype Y]
       _ = ∑ x, c*(oneLabel u x*det f x y-oneLabel v x*det f x y) := by
         apply Finset.sum_congr rfl
         intro x _
+        change p x*((1+pairH p u v c x)/2-(1-pairH p u v c x)/2)*det f x y = _
         rw [show (1+pairH p u v c x)/2-(1-pairH p u v c x)/2=pairH p u v c x by ring,
           pair_mass p u v c hp]
         ring
@@ -105,7 +106,7 @@ theorem balanced_no_extra_split {X Y Z : Type*} [Fintype X] [Fintype Y] [Fintype
   obtain ⟨b,d,hr,hb,hd,h0,h1⟩ := balanced_pair_separates p f a u v hp hn hf ha
   have h := he b d hr hb hd
   rw [h0,h1] at h
-  have hc : 0<min (p u) (p v) := lt_min (hp u) (hp v)
+  have hc : 0 < min (p u) (p v) := lt_min (hp u) (hp v)
   linarith
 
 -- A nonconstant binary root that is constant on each action fiber has
