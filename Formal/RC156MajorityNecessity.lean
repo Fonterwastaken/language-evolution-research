@@ -173,7 +173,9 @@ theorem zero_profile_necessary {I Y : Type*} [Fintype I] [DecidableEq I]
     have hsum := (mul_eq_zero.mp H).resolve_left (ne_of_gt hθ)
     have hle : (if s y i=s y i₀ then 0 else w y)≤
         ∑ z,if s z i=s z i₀ then 0 else w z :=
-      Finset.single_le_sum (fun z _ => by split_ifs <;> simp [hw z]) (Finset.mem_univ y)
+      Finset.single_le_sum (f := fun z : Y => if s z i=s z i₀ then (0:ℝ) else w z)
+        (fun z _ => by change 0 ≤ (if s z i=s z i₀ then (0:ℝ) else w z); split_ifs <;> simp [hw z])
+        (Finset.mem_univ y)
     rw [if_neg hn,hsum] at hle
     linarith
   apply common_sign_necessary Q w (fun y => s y i₀) θ hQ hr hw1 (fun y => hs y i₀)
