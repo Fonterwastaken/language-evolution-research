@@ -1,0 +1,3 @@
+# RC122 actual posterior kernel formalization
+
+Formal/RC122Posterior.lean defines the finite additive-noise Bayes return kernel directly, proves translation covariance, symmetry, complex-character eigenfunction identity, annihilation of characters nontrivial on the measurement kernel, and row normalization under nonnegative unit-mass noise. This is the actual kernel, not an assumed convolution. The conditional syndrome squared-modulus formula for surviving characters, row-space duality and full complex character orthogonality remain to be mechanized. The RC109 analytical proof and exact binary/ternary fixtures remain valid within their assumptions. This new Lean module is a compilation candidate, not confirmed by CI yet.

@@ -222,6 +222,13 @@ import Formal
 #print axioms RC122.feasible_mix
 #print axioms RC122.frontier_attained
 #print axioms RC122.exact_full_frontier
+#print axioms RC122Posterior.normalizer_shift
+#print axioms RC122Posterior.kernel_shift
+#print axioms RC122Posterior.kernel_symmetric
+#print axioms RC122Posterior.kernel_invisible
+#print axioms RC122Posterior.actual_character_eigen
+#print axioms RC122Posterior.invisible_character_zero
+#print axioms RC122Posterior.kernel_row
 #print axioms RC103.trueMass_order
 #print axioms RC103.complement_mass
 #print axioms RC103.labelledTV_nested

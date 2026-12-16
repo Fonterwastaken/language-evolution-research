@@ -38,6 +38,8 @@ jobs:
           node rc112/stimulus_generator.js > /tmp/synthetic_stimuli.json
           node rc118/pilot_qa.js > /tmp/pilot_qa.json
           diff -u rc118/pilot_qa_results.json /tmp/pilot_qa.json
+          node rc122/analysis_lock.js --qa > /tmp/analysis_qa.json
+          diff -u rc122/analysis_qa_results.json /tmp/analysis_qa.json
           node rc119/robust_quantifier.js > /tmp/robust_quantifier.json
           diff -u rc119/robust_quantifier_results.json /tmp/robust_quantifier.json
           node rc119/verify_full_frontier.js > /tmp/full_frontier.json
