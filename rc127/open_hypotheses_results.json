@@ -1,0 +1,26 @@
+{
+  "status": "pass",
+  "scope": "Synthetic Bayesian learner sensitivity, not human data; complete candidate truth tables on counts 1–4, no extrapolation claims",
+  "trials": 24,
+  "seed": 12345678,
+  "results": [
+    {
+      "arm": 0,
+      "simulated_sessions": 10000,
+      "conflict_accuracy": {
+        "two_rules": 0.5,
+        "all_16_flat": 0.5,
+        "all_16_simplicity": 0.49995
+      }
+    },
+    {
+      "arm": 1,
+      "simulated_sessions": 10000,
+      "conflict_accuracy": {
+        "two_rules": 0.962,
+        "all_16_flat": 0.91445,
+        "all_16_simplicity": 0.92985
+      }
+    }
+  ]
+}

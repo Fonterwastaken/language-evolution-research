@@ -229,6 +229,12 @@ import Formal
 #print axioms RC122Posterior.actual_character_eigen
 #print axioms RC122Posterior.invisible_character_zero
 #print axioms RC122Posterior.kernel_row
+#print axioms RC124.posterior_character_energy
+#print axioms RC125.factored_hidden
+#print axioms RC125.hidden_mixture_tv
+#print axioms RC125.seedWeight_row
+#print axioms RC125.seedWeight_nonnegative
+#print axioms RC125.seed_recovery
 #print axioms RC103.trueMass_order
 #print axioms RC103.complement_mass
 #print axioms RC103.labelledTV_nested
