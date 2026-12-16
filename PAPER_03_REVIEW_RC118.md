@@ -263,7 +263,7 @@ The original normalized four-scene exact frontier has a verified Lean IsLeast th
 
 # RC119 update — complete parametric frontier
 
-The former restriction to B below or equal to the entry budget has been removed. See [the full theorem and proof](rc119/FULL_PARAMETRIC_FRONTIER.md), which gives all four segments, all attainable budgets and two new per-price affine supports, using a single fixed inventory throughout the upper segments. Independent exact-integer regression results are in [full_frontier_results.json](rc119/full_frontier_results.json). The extension is analytic, not yet fully mechanized.
+The former restriction to B below or equal to the entry budget has been removed. See [the full theorem and proof](rc119/FULL_PARAMETRIC_FRONTIER.md), which gives all four segments, all attainable budgets and two new per-price affine supports, using a single fixed inventory throughout the upper segments. Independent exact-integer regression results are in [full_frontier_results.json](rc119/full_frontier_results.json). The normalized real-parameter theorem and raw-inventory equivalence now have successful individual Lean compilation and axiom audits (RC151 run 49769492213); the general-policy and physical-scaling bridges retain the separate analytical scope described in [RC152 compiler evidence](rc152/COMPILER_CLOSURE.md).
 
 ## Formal verification status — RC151
 

@@ -173,7 +173,9 @@ theorem actual_syndrome_multiplier {G H : Type*} [Fintype G] [Fintype H]
           (mass w (coset A y):ℂ)=_
         rw [hcy,coset_moment_factor A w χ hm hk C y hcy]
         ring
-      _ = _ := by rw [Finset.sum_div,← Finset.sum_mul,forward]
+      _ = _ := by
+        unfold forward
+        rw [Finset.sum_mul,Finset.sum_div]
   · rw [if_neg hc]
     have hn (y : H) : coset A y≠C := fun h => hc ⟨y,h⟩
     simp [hn]
