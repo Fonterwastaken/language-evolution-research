@@ -263,3 +263,11 @@ import Formal
 #print axioms RC109Walsh.walsh_parseval
 #print axioms RC109Walsh.character_cancel
 #print axioms RC109Walsh.syndrome_square
+#print axioms RC118.pair_mass
+#print axioms RC118.pairH_bound
+#print axioms RC118.pairH_centered
+#print axioms RC118.weighted_pair_tv
+#print axioms RC118.balanced_pair_separates
+#print axioms RC118.balanced_no_extra_split
+#print axioms RC118.root_partition
+#print axioms RC118.balanced_storage_lower

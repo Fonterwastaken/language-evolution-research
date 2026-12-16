@@ -31,3 +31,4 @@ import Formal.WalshBasis
 import Formal.RC110Submission
 import Formal.RC112Synthesis
 import Formal.RC115Quantifier
+import Formal.RC118Storage
