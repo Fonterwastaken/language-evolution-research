@@ -10,3 +10,5 @@ Partial build evidence:
 - ⚠ [6682/6688] Built Formal.RC119Frontier
 - ✔ [6684/6688] Built Formal.RC118Storage
 These are observations from the older build, not a complete axiom audit or a pass on the current commit. Dependent modules may still have errors. New exact-commit build required. No new declarations added.
+
+Restored the exact RC119Frontier source from the observed successful module build in job 153277907852. All three theorem statements match the later version exactly; only untested tactic edits were reverted. RC118Storage is also byte-identical to the module that compiled in that job. Both modules still require the complete axiom audit on the final revision. No change to theorem count.
