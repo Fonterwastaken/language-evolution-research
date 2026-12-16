@@ -1,0 +1,22 @@
+{
+  "status": "pass",
+  "field": 5,
+  "source_dimension": 2,
+  "observation_dimension": 2,
+  "matrices": 40,
+  "noise_fixtures": 160,
+  "rank_cases": {
+    "0": 4,
+    "1": 44,
+    "2": 112
+  },
+  "exact_character_comparisons": 4000,
+  "zero_likelihood_columns": 283,
+  "nonzero_visible_nontrivial_modes": 2864,
+  "methods": [
+    "actual Bayes kernel Fourier transform",
+    "quotient-free spectral energy",
+    "syndrome-conditioned character moments"
+  ],
+  "arithmetic": "BigInt common denominator; exact reduction modulo 1+z+z^2+z^3+z^4"
+}

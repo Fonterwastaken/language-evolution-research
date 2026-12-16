@@ -1,0 +1,19 @@
+# RC133–134 review entry point
+
+## Independent mathematical review (not a breakthrough announcement)
+
+Paper 01: [short cut-polytope proof](../rc111/PAPER01_CUT_POLYTOPE.md), [general one-shot identification bounds](../rc112/MATHEMATICAL_SYNTHESIS.md), [exact quantifier design](../rc112/QUANTIFIER_EXPERIMENT.md). Classical majority and posterior splitting are not new. Question: does an established common-signal feasibility theorem already imply the sharp universal cut-profile threshold? Compare Arieli, Babichenko, Sandomirskiy & Tamuz, *Feasible Joint Posterior Beliefs*, JPE (2021), https://authors.library.caltech.edu/records/xww49-kn658, which instead studies different agents' signals about a common binary state. This is a distinction of models, not a proof of novelty.
+
+Paper 02: [fixed-budget schedule proof](../rc111/PAPER02_UNEQUAL_SCHEDULE.md), [actual posterior energy and syndrome identity](../rc124/SPECTRAL_AND_SEED_CLOSURE.md). Rafferty, Griffiths & Klein (2014), DOI 10.1111/cogs.12112, already analyze nonuniform parameter dropping and convergence. Question: are the sharp comparisons under fixed singleton marginals and different joint mask laws implicit in this or related work? The invariant prior is not an explanation of the emergence of a linguistic universal.
+
+Paper 03: [full all-budget frontier](../rc119/FULL_PARAMETRIC_FRONTIER.md), [hidden-seed equivalence](../rc124/SPECTRAL_AND_SEED_CLOSURE.md), [randomized storage scope](../rc132/TRACE_AND_CAPACITY.md). Compare Rassouli & Gündüz, *Optimal Utility-Privacy Trade-off with Total Variation Distance as a Privacy Measure*, https://spiral.imperial.ac.uk/entities/publication/cf28abe1-0e9b-419a-ba63-ec7d0391a582. Standard TV tradeoff optimization is established. Question: does an existing restricted-disclosure or costly-feature-acquisition theorem imply the discontinuous fixed reusable dictionary frontier? The resource constraint is one inventory chosen before public tasks; randomizing across inventories changes the model.
+
+## Additional adversarial computational test
+
+verify_five.js compares the original Bayes return kernel, the quotient-free complex spectral energy identity and the syndrome formula over GF(5), using exact BigInt coefficients in the cyclotomic field. This adds a prime beyond the previous binary/ternary fixtures, including rank zero, one and two, correlated noise and impossible observation columns. Results: 40 matrices, 160 fixtures, 4000 exact character comparisons; 283 zero-likelihood columns. The three evaluators agree exactly. This is a bounded internal regression, not an external referee, nor a proof of all finite fields. It is included in CI.
+
+## Publication and experiment gate
+
+The consolidated papers remain review drafts: [Paper 01](../PAPER_01_REVIEW_RC118.md), [Paper 02](../PAPER_02_REVIEW_RC118.md), [Paper 03](../PAPER_03_REVIEW_RC118.md). Later proof extensions are linked above. For verification status use [RC129 gate](../rc129/RELEASE_GATE.md) and [RC131 audit](../rc131/CRITICAL_PATH_AUDIT.md). Latest new Lean modules are queued, not verified. Do not describe the whole project as fully formalized. The previously verified 271 declarations and the earlier pinned OSF replay certify their own commit. New mathematical declarations must compile with the same axiom and source coverage checks. No independent review, human approval or human data. For institutional consultation see [methods packet](../rc119/METHODS_REVIEW_PACKET.md), [pilot implementation](../rc127/PILOT_IMPLEMENTATION_GATE.md) and [blocked analysis](../rc127/blocked_analysis.js). All new participant data require an approved study, consent, data management and institutional collaboration.
+
+No public claims about novelty or historical language evolution are justified by the regression tests. The author must review the proofs and references and disclose extensive AI assistance before publication.
