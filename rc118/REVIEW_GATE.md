@@ -1,0 +1,11 @@
+# RC118 release gate for independent review
+
+Latest independently confirmed checkpoints: RC112–RC117 Lean run 49749245517 completed successfully (263 main theorem declarations, 8 RC101 declarations, 29 main modules). Corrected OSF data and competing models raw-byte replay run 49752206684 succeeded; pilot-design/empirical replay run 49752556350 succeeded. These runs refer to their exact commits, not all subsequent changes.
+
+RC118Storage and RC118Parametric are new candidates. Initial storage source audit failed because audit lines were appended out of file order; corrected. Latest new Lean compilation must be checked before claiming these modules verified. Do not equate any finite exact enumeration or compilation of lemmas with proof of every prose statement.
+
+The three REVIEW_RC118 manuscripts consolidate main sections and recent proofs; archival files preserve prior addenda and complete historical citations. They are review drafts, not typeset camera-ready submissions, not independent referee endorsements. Author must review each proof, equation, citation, and extensive AI assistance before publication. Priority comparison is bounded, not a systematic proof of absence of equivalent prior results. Main remaining mathematical obligations: complete parametric attainment/IsLeast, randomized and tree-level capacity bridge, general finite-field posterior-to-spectrum formalization, and full general all-optima theorem. External mathematical scrutiny and author review remain necessary.
+
+Empirical: corrected data replay and alternative-model comparison completed; new human intervention remains untested. Pilot engine only generates synthetic examples; no participant data, no approval, no secure deployed interface. Institutional partner, ethics review/exemption, consent, separate calibration and pilot, locked preregistration and human experiments remain necessary. None can be claimed as completed merely by adding more code. Prepare reviewer-facing questions without implying prior endorsement.
+
+No new follow-up emails prepared or sent under the user's conditional instruction to do so upon verified breakthrough. Scientific consultation could be justified earlier with explicit candidate-result wording, but public breakthrough announcement is not warranted.
