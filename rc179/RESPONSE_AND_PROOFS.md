@@ -61,3 +61,5 @@ Exhaustive exact audit for M={1,2}: all 65,536 truth tables on the 16 scene pair
 ## 6. What remains
 
 The manuscript objections have concrete corrections, exact examples, counterexamples and separate falsifiable mechanisms. No claim that the empirical question is solved. We have not performed independent human experiments, verified the proposed assumptions as natural, replicated the cited neural simulation, fully mechanized the new results, or established novelty or external referee acceptance. The stable 449+8 certificate concerns the prior encoded library only. See the separate experiment protocol and Polish review note.
+
+**Robustness control:** [RC180](../rc180/NATURAL_NOISE.md) derives count confusion from independently specified individual-student observation errors. Under a binomial count distribution and four truth-prevalence-balanced rules, exact four-example MAP stationarity still reverses between ordinary and shuffled confusion (61.4% vs 38.6% monotone for independent bit flips; 86.2% vs 13.8% for a single selected bit flip). Neither model is calibrated to human data.

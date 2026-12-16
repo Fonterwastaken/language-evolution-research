@@ -23,3 +23,5 @@ Perfors & Navarro 2014 manipulated environment/meaning frequencies and found wor
 ## Review criteria
 
 Before any study: independent critique of stimuli and causal interpretation; actual cue-comprehension pilot; ethics process; lock hypotheses, sample size, uncertainty, missingness and outcome multiplicity. A failed manipulation, null result, degenerate rules or alternative-model superiority must be reported. Do not claim universals, historical causation or endorsement from professor correspondence.
+
+Before fixing the primary cue manipulation, independently calibrate both exchangeable object-level error models of [RC180](../rc180/NATURAL_NOISE.md) and the original uniform-count path design. Do not select a model by the same data used to confirm the acquisition effect. The shuffled channel is an experimental control, not a purported natural process.

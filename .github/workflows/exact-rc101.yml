@@ -84,3 +84,5 @@ jobs:
           diff -u rc173/results.json rc173_actual.json
           node rc179/check_response.js > rc179_actual.json
           diff -u rc179/results.json rc179_actual.json
+          node rc180/check_natural_noise.js > rc180_actual.json
+          diff -u rc180/results.json rc180_actual.json

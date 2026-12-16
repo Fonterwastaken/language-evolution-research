@@ -1,0 +1,238 @@
+[
+  {
+    "name": "independent bit flips",
+    "arm": 0,
+    "joint": [
+      [
+        27,
+        27,
+        9,
+        1
+      ],
+      [
+        27,
+        99,
+        57,
+        9
+      ],
+      [
+        9,
+        57,
+        99,
+        27
+      ],
+      [
+        1,
+        9,
+        27,
+        27
+      ]
+    ],
+    "jointDen": 512,
+    "ruleMasks": [
+      3,
+      12,
+      5,
+      10
+    ],
+    "prevalence": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "knownRuleAccuracy": [
+      0.703125,
+      0.703125,
+      0.5625,
+      0.5625
+    ],
+    "stationaryMonotone": 0.614213296362443,
+    "stationaryExact": [
+      "4341200",
+      "7067903"
+    ],
+    "classOffDiagonalNumerators": [
+      "268045811712",
+      "426757324800"
+    ],
+    "transitionDenominator": "824633720832"
+  },
+  {
+    "name": "independent bit flips",
+    "arm": 1,
+    "joint": [
+      [
+        27,
+        9,
+        27,
+        1
+      ],
+      [
+        9,
+        99,
+        57,
+        27
+      ],
+      [
+        27,
+        57,
+        99,
+        9
+      ],
+      [
+        1,
+        27,
+        9,
+        27
+      ]
+    ],
+    "jointDen": 512,
+    "ruleMasks": [
+      3,
+      12,
+      5,
+      10
+    ],
+    "prevalence": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "knownRuleAccuracy": [
+      0.5625,
+      0.5625,
+      0.703125,
+      0.703125
+    ],
+    "stationaryMonotone": 0.385786703637557,
+    "stationaryExact": [
+      "2726703",
+      "7067903"
+    ],
+    "classOffDiagonalNumerators": [
+      "426757324800",
+      "268045811712"
+    ],
+    "transitionDenominator": "824633720832"
+  },
+  {
+    "name": "one selected bit flip",
+    "arm": 0,
+    "joint": [
+      [
+        3,
+        3,
+        0,
+        0
+      ],
+      [
+        3,
+        9,
+        6,
+        0
+      ],
+      [
+        0,
+        6,
+        9,
+        3
+      ],
+      [
+        0,
+        0,
+        3,
+        3
+      ]
+    ],
+    "jointDen": 48,
+    "ruleMasks": [
+      3,
+      12,
+      5,
+      10
+    ],
+    "prevalence": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "knownRuleAccuracy": [
+      0.75,
+      0.75,
+      0.5,
+      0.5
+    ],
+    "stationaryMonotone": 0.8622386223862238,
+    "stationaryExact": [
+      "701",
+      "813"
+    ],
+    "classOffDiagonalNumerators": [
+      "6967296",
+      "43607808"
+    ],
+    "transitionDenominator": "63700992"
+  },
+  {
+    "name": "one selected bit flip",
+    "arm": 1,
+    "joint": [
+      [
+        3,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        9,
+        6,
+        3
+      ],
+      [
+        3,
+        6,
+        9,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        3
+      ]
+    ],
+    "jointDen": 48,
+    "ruleMasks": [
+      3,
+      12,
+      5,
+      10
+    ],
+    "prevalence": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "knownRuleAccuracy": [
+      0.5,
+      0.5,
+      0.75,
+      0.75
+    ],
+    "stationaryMonotone": 0.13776137761377613,
+    "stationaryExact": [
+      "112",
+      "813"
+    ],
+    "classOffDiagonalNumerators": [
+      "43607808",
+      "6967296"
+    ],
+    "transitionDenominator": "63700992"
+  }
+]
