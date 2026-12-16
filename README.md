@@ -37,3 +37,5 @@ Start with [reviewer entry point](REVIEW_START_HERE.md), [English technical brie
 ## RC105 — sharp posterior-coupling envelope
 
 [New derivations and priority audit](rc105/RESEARCH_RC105.md). Independent exact enumeration establishes the 1/12 gap as maximal within the normalized four-scene balanced-label low-fee model. The two-label common-channel feasibility interval and sharp BSC score envelope extend Papers 01–02. New Lean candidate `Formal/Coupling.lean`; see CI before claiming certification.
+
+[Entailment extension](rc105/ENTAILMENT_RC105.md): matched known-label experiments and equal one-trial MAP can still produce different multi-trial learning and posterior recovery.

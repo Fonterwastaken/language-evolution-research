@@ -52,3 +52,5 @@ jobs:
           diff -u rc105/audit_results.json rc105_audit_actual.json
           python3 rc105/coupling.py > rc105_coupling_actual.json
           diff -u rc105/coupling_results.json rc105_coupling_actual.json
+          python3 rc105/entailment.py > rc105_entailment_actual.json
+          diff -u rc105/entailment_results.json rc105_entailment_actual.json

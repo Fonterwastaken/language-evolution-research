@@ -44,6 +44,11 @@ import Formal
 #print axioms RC105.collision_coeff_order
 #print axioms RC105.low_catalogue_check
 #print axioms RC105.optimal_parts_mem
+#print axioms RC105.map_num_eq
+#print axioms RC105.ret_row_eq
+#print axioms RC105.ret_num_eq
+#print axioms RC105.all_rows_small
+#print axioms RC105.catalogue_rows_small
 #print axioms RC105.all_matched_bounds
 #print axioms RC105.catalogue_sharp_bound
 #print axioms RC105.bound_attainment
