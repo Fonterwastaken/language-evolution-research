@@ -365,6 +365,10 @@ import Formal
 #print axioms RC166.actual_tv_scaled
 #print axioms RC166.actual_cost_scaled
 #print axioms RC166.actual_info_scaled
+#print axioms RC168.countable_trace_average
+#print axioms RC168.finite_pushforward
+#print axioms RC168.finite_pushforward_mass
+#print axioms RC168.finite_reduction
 #print axioms RC103.trueMass_order
 #print axioms RC103.complement_mass
 #print axioms RC103.labelledTV_nested
