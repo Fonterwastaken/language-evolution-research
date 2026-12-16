@@ -36,7 +36,7 @@ theorem contrast_stability {X : Type*} [Fintype X] (p h q a : X → ℝ)
   rw [he]
   calc
     _ ≤ ∑ x, |p x*h x*(q x-a x)| := by
-      exact Finset.abs_sum_le_sum_abs _ _
+      exact RC102.abs_finite_sum_le Finset.univ (fun x => p x*h x*(q x-a x))
     _ ≤ _ := by
       apply Finset.sum_le_sum
       intro x _

@@ -1,5 +1,11 @@
 import Formal
 
+#print axioms RC108TV.labelledTV_contrast
+#print axioms RC108TV.labelledTV_garble
+#print axioms RC108TV.action_channel_identity
+#print axioms RC108TV.actual_channel_regret
+#print axioms RC108TV.common_noise_tv
+#print axioms RC108TV.suffix_variation
 #print axioms RC107Architecture.all_margins
 #print axioms RC107Architecture.wrong_low_lower
 #print axioms RC107Architecture.wrong_high_lower
