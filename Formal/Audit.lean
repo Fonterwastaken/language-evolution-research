@@ -90,6 +90,15 @@ import Formal
 #print axioms RC108.knapsack_dual
 #print axioms RC108.knapsack_threshold_optimal
 #print axioms RC108.overlap_lower
+#print axioms RC108Decision.secant_payoff
+#print axioms RC108Decision.jensen_gap_bound
+#print axioms RC108Decision.full_information_value
+#print axioms RC108Feasibility.mass_zero
+#print axioms RC108Feasibility.channel_factorization
+#print axioms RC108Feasibility.channel_stochastic
+#print axioms RC108Feasibility.posterior_lp_iff
+#print axioms RC108Feasibility.perturb_feasible
+#print axioms RC108Feasibility.positive_signal
 #print axioms RC107Horizon.overlap_scale
 #print axioms RC107Horizon.overlap_add
 #print axioms RC107Horizon.overlap_sum

@@ -1,4 +1,4 @@
-name: Exact RC96–RC106 enumeration
+name: Exact RC96–RC108 enumeration
 on: [push, pull_request, workflow_dispatch]
 permissions:
   contents: read
@@ -60,3 +60,5 @@ jobs:
           diff -u rc106/results.json rc106_actual.json
           python3 rc106/blackwell_catalogue.py > rc106_blackwell_actual.json
           diff -u rc106/blackwell_catalogue_results.json rc106_blackwell_actual.json
+          python3 rc108/exact_frontier.py > rc108_frontier_actual.json
+          diff -u rc108/exact_frontier_results.json rc108_frontier_actual.json

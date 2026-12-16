@@ -1,8 +1,6 @@
 """Independent exact frontier construction, cross-checked against generic LP."""
 from fractions import Fraction as F
 import random,json
-import numpy as np
-from scipy.optimize import linprog
 
 def frontier(p, scores, prices, weights, h):
     T=sum(x*y for x,y in zip(p,h)); lo=min(0,T); hi=max(0,T)
@@ -27,6 +25,8 @@ def value(base,items,B):
     return base-2*R,used
 
 def lp(p,scores,prices,weights,h,B):
+    import numpy as np
+    from scipy.optimize import linprog
     n=len(p);m=len(prices);N=n*m+2*m; T=sum(x*y for x,y in zip(p,h))
     c=np.array([0.]*(n*m)+[float(w) for w in weights for _ in range(2)])
     ar=[];br=[]; cost=np.zeros(N);const=F(0)
