@@ -9,7 +9,7 @@ theorem secant_payoff (a b s t : ℝ) (hab : a < b) (hs : a ≤ s) (hs' : s ≤ 
     (ht : a ≤ t) (ht' : t ≤ b) : max 0 (s-t) ≤ (s-a)*(b-t)/(b-a) := by
   have hba := sub_pos.mpr hab
   apply max_le
-  · positivity
+  · exact div_nonneg (mul_nonneg (sub_nonneg.mpr hs) (sub_nonneg.mpr ht')) (le_of_lt hba)
   · apply (le_div_iff₀ hba).mpr
     nlinarith only [mul_nonneg (sub_nonneg.mpr hs') (sub_nonneg.mpr ht)]
 
