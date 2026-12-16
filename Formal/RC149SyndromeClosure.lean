@@ -103,12 +103,12 @@ theorem coset_moment_factor {G H : Type*} [Fintype H] [AddCommGroup G]
       imageChar A χ (y-representative C)*backward A w χ C := by
   have hy' : y ∈ C := by rw [← hy,mem_coset]; exact related_refl A y
   have hr : representative C ∈ C := rep_mem C ⟨y,hy'⟩
-  have hyr : related A y (representative C) := (mem_coset A y _).mp (hy ▸ hr)
+  have hyr : related A y (representative C) := (mem_coset A y _).mp (hy.symm ▸ hr)
   unfold backward
   rw [Finset.mul_sum]
   apply Finset.sum_congr rfl
   intro e he
-  have hye : related A y e := (mem_coset A y e).mp (hy ▸ he)
+  have hye : related A y e := (mem_coset A y e).mp (hy.symm ▸ he)
   have hre : related A (representative C) e :=
     related_trans A _ y e (related_symm A _ _ hyr) hye
   have hfac := imageChar_add A χ hm hk (y-representative C)
@@ -157,7 +157,7 @@ theorem actual_syndrome_multiplier {G H : Type*} [Fintype G] [Fintype H]
     have hmem (y : H) : coset A y=C ↔ y ∈ C := by
       rw [← hr,eq_comm,coset_eq_iff]
     calc
-      _ = ∑ y ∈ C,F y := by rw [Finset.sum_filter]; congr 1; ext y; simp [hmem]
+      _ = ∑ y ∈ C,F y := by rw [← Finset.sum_filter]; congr 1; ext y; simp [hmem]
       _ = ∑ y ∈ C,((w y:ℂ)*imageChar A χ (y-representative C))*
           backward A w χ C/(mass w C:ℂ) := by
         apply Finset.sum_congr rfl
@@ -186,8 +186,8 @@ theorem backward_conjugate {G H : Type*} [Fintype H] [AddCommGroup G]
   apply Finset.sum_congr rfl
   intro e he
   have hre := related_trans A e y (representative C)
-    (related_symm A y e ((mem_coset A y e).mp (hy ▸ he)))
-    ((mem_coset A y _).mp (hy ▸ hr))
+    (related_symm A y e ((mem_coset A y e).mp (hy.symm ▸ he)))
+    ((mem_coset A y _).mp (hy.symm ▸ hr))
   obtain ⟨x,hx⟩ := hre
   have hn : A (-x)=representative C-e := by rw [map_neg,hx,neg_sub]
   rw [← hn,← hx,imageChar_apply A χ hm hk,imageChar_apply A χ hm hk,hu]

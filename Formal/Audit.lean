@@ -308,6 +308,17 @@ import Formal
 #print axioms RC149.actual_syndrome_multiplier
 #print axioms RC149.backward_conjugate
 #print axioms RC149.actual_unitary_syndrome
+#print axioms RC150.left_empty_right_full
+#print axioms RC150.right_empty_left_full
+#print axioms RC150.live_split
+#print axioms RC150.live_empty
+#print axioms RC150.normalized_live
+#print axioms RC150.canonical_live
+#print axioms RC150.normalized_partition
+#print axioms RC150.remove_length_lt
+#print axioms RC150.legal_depth_mono
+#print axioms RC150.normalized_legal
+#print axioms RC150.two_mask_normalization
 #print axioms RC103.trueMass_order
 #print axioms RC103.complement_mass
 #print axioms RC103.labelledTV_nested
