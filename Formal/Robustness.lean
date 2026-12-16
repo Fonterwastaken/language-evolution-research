@@ -76,8 +76,13 @@ def commonTypes : Fin 6 → ℕ × ℕ × ℕ := ![(2,1,1),(2,1,1),(2,1,1),(2,2,
 noncomputable def commonRows (e : ℝ) (h : Bool) (y : Fin 6 × Bool) : ℝ :=
   let c := commonTypes y.1
   noisyCount e c.1 (if h then c.2.2 else c.2.1) y.2 / 12
-noncomputable def alignedRows (cs : List (ℕ × ℕ × ℕ)) (e : ℝ) (h : Bool) (y : Fin 8 × Bool) : ℝ :=
-  let c := (cs[y.1.val]?).getD (0,0,0)
+def alignedVecA : Fin 8 → ℕ × ℕ × ℕ := ![(2,1,1),(2,1,1),(2,1,1),(2,2,1),(1,0,0),(1,0,1),(1,0,0),(1,1,1)]
+def alignedVecB : Fin 8 → ℕ × ℕ × ℕ := ![(2,1,1),(2,1,1),(2,1,1),(2,2,1),(1,0,0),(1,0,1),(1,0,1),(1,1,0)]
+
+theorem aligned_vectors : List.ofFn alignedVecA = alignedA ∧ List.ofFn alignedVecB = alignedB := by decide
+
+noncomputable def alignedRows (cs : Fin 8 → ℕ × ℕ × ℕ) (e : ℝ) (h : Bool) (y : Fin 8 × Bool) : ℝ :=
+  let c := cs y.1
   noisyCount e c.1 (if h then c.2.2 else c.2.1) y.2 / 12
 
 def alignIndex : (Fin 6 × Bool) ⊕ Fin 4 → Fin 8 × Bool
@@ -85,20 +90,20 @@ def alignIndex : (Fin 6 × Bool) ⊕ Fin 4 → Fin 8 × Bool
   | .inr y => (![6,6,7,7] y, ![false,true,false,true] y)
 
 theorem aligned_likelihood_A (e : ℝ) (h : Bool) (y : (Fin 6 × Bool) ⊕ Fin 4) :
-    alignedRows alignedA e h (alignIndex y) = channelA (commonRows e) e h y := by
+    alignedRows alignedVecA e h (alignIndex y) = channelA (commonRows e) e h y := by
   cases y with
   | inl z =>
     obtain ⟨i,t⟩ := z
-    fin_cases i <;> cases t <;> cases h <;> simp [alignedRows,alignedA,alignIndex,channelA,commonRows,commonTypes,noisyCount] <;> ring
-  | inr z => fin_cases z <;> cases h <;> simp [alignedRows,alignedA,alignIndex,channelA,extraA,noisyCount] <;> ring
+    fin_cases i <;> cases t <;> cases h <;> simp [alignedRows,alignedVecA,alignIndex,channelA,commonRows,commonTypes,noisyCount] <;> ring
+  | inr z => fin_cases z <;> cases h <;> simp [alignedRows,alignedVecA,alignIndex,channelA,extraA,noisyCount] <;> ring
 
 theorem aligned_likelihood_B (e : ℝ) (h : Bool) (y : (Fin 6 × Bool) ⊕ Fin 4) :
-    alignedRows alignedB e h (alignIndex y) = channelB (commonRows e) e h y := by
+    alignedRows alignedVecB e h (alignIndex y) = channelB (commonRows e) e h y := by
   cases y with
   | inl z =>
     obtain ⟨i,t⟩ := z
-    fin_cases i <;> cases t <;> cases h <;> simp [alignedRows,alignedB,alignIndex,channelB,commonRows,commonTypes,noisyCount] <;> ring
-  | inr z => fin_cases z <;> cases h <;> simp [alignedRows,alignedB,alignIndex,channelB,extraB,noisyCount] <;> ring
+    fin_cases i <;> cases t <;> cases h <;> simp [alignedRows,alignedVecB,alignIndex,channelB,commonRows,commonTypes,noisyCount] <;> ring
+  | inr z => fin_cases z <;> cases h <;> simp [alignedRows,alignedVecB,alignIndex,channelB,extraB,noisyCount] <;> ring
 
 
 -- Arbitrary prior, decision utility and stochastic decision rule: pullback through garbling.

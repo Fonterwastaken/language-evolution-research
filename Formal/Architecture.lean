@@ -47,8 +47,12 @@ theorem wrong_high_lower (g : ℝ) (hg : 0 ≤ g) (inv : List ℕ) (s : PhaseSta
       have hmul := mul_nonneg hg (sub_nonneg.mpr hcast)
       have ha := min_le_left (g/3) (1/36:ℝ)
       have hb := min_le_right (g/3) (1/36:ℝ)
-      simp [phaseCost,hr']
-      nlinarith only [hmul,ha,hb]
+      have hmid : min (g/3) (1/36:ℝ) ≤ 1/72+g/6 := by linarith only [ha,hb]
+      apply le_trans hmid
+      unfold phaseCost
+      rw [hr']
+      norm_num
+      nlinarith only [hmul]
     · have hh : 2 ≤ s.regret := by omega
       have hcast : (2:ℝ) ≤ s.regret := by exact_mod_cast hh
       have hmul : 0 ≤ g*(s.paid:ℝ) := mul_nonneg hg (by positivity)
@@ -57,7 +61,7 @@ theorem wrong_high_lower (g : ℝ) (hg : 0 ≤ g) (inv : List ℕ) (s : PhaseSta
       nlinarith only [hcast,hmul]
 
 theorem wrong_high_witnesses : validStats [6,12] ⟨0,4,8⟩ ∧ validStats [6,12] ⟨2,0,6⟩ ∧ cutInventory [6,12] = false := by
-  exact ⟨low_witness,by decide,by decide⟩
+  exact ⟨low_witness,⟨by decide,by decide⟩,by decide⟩
 
 theorem architecture_low_stable (g ε : ℝ) (hg : 0 < g) (hgap : 2*ε < 1/72-g/3)
     (inv : List ℕ) (s : PhaseStats) (hs : validStats inv s)

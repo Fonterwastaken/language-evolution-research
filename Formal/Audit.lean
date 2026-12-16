@@ -155,6 +155,7 @@ import Formal
 #print axioms RC107.tagged_nonnegative
 #print axioms RC107.tagged_rows
 #print axioms RC107.tagged_dominance
+#print axioms RC107.aligned_vectors
 #print axioms RC107.aligned_likelihood_A
 #print axioms RC107.aligned_likelihood_B
 #print axioms RC107.decision_pullback
