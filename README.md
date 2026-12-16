@@ -80,3 +80,5 @@ Start with [claim-level coverage](rc107/FORMAL_CLOSURE.md), [exact compiler evid
 [RC182 — outside-restrictor exact separation and intermediate classification](rc182/OUTSIDE_RESTRICTOR.md).
 
 [RC183 — distribution-free impossibility boundary](rc183/NO_GO.md). Same exposure and per-scene accuracy can support any balanced optimum; the empirical channel assumptions are indispensable.
+
+[One-page Polish note for external criticism](rc183/ONE_PAGE_PL.md). The note is accessible and explicitly does not claim that the historical problem is solved.
