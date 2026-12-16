@@ -14,7 +14,7 @@ def Feasible (B V : ℝ) : Prop :=
     (∑ i, w i * (totalReg (a i) (b i) (c i) : ℝ)) ≤ 90*B ∧
     (∑ i, w i * (totalTV (a i) (b i) (c i) : ℝ)) = 15*V
 
-def frontier (B : ℝ) : ℝ :=
+noncomputable def frontier (B : ℝ) : ℝ :=
   if B < 1/90 then 8/15-12*B else max 0 (2/5-12*B)
 
 theorem feasible_lower (B V : ℝ) (h : Feasible B V) : frontier B ≤ V := by
