@@ -62,3 +62,6 @@ Start with [claim-level coverage](rc107/FORMAL_CLOSURE.md), [exact compiler evid
 ## RC109 additions
 
 [New theory and independent exact tests](rc109/THEOREMS_RC109.md): fixed-inventory information frontier, exact discontinuity, universal cut storage threshold, general correlated-noise syndrome spectrum. See the exact workflow result and coverage ledger before treating candidate formal statements as certified. The unrestricted RC108 frontier is not generally attained by constrained dictionaries. No new participant data, independent review or priority clearance.
+
+## RC174 — frozen formal library complete
+[Final certificate](rc174/FINAL_LEAN_CERTIFICATE.md): 449/449 main declarations and 8/8 RC101 bridges, full aggregate Lean build and axiom audit at RC172. This is the current formal status; preceding checkpoint figures are historical. The three manuscripts are still research drafts, with analytical scope and independent review gates distinct from the verified library.

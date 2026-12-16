@@ -161,3 +161,5 @@ RC147 majority construction and its combinatorial count law passed individual Le
 See the [current review gate](rc166/CURRENT_REVIEW_GATE.md) and [bounded priority screen](rc164/VERIFICATION_AND_PRIORITY.md). Candidate declarations are not verified until exact compilation and axiom checks pass.
 
 Fixed baseline RC161: [all 397 main and 8 bridge declarations audited](https://github.com/Fonterwastaken/language-evolution-research/actions/runs/49775167951). All six exact-commit workflows passed. Extended mathematical claims must be assessed separately.
+
+**Frozen-library verification update (RC174):** the exact RC172 build passed all 449 main declarations and 8 RC101 bridges, including every RC166 actual-unit theorem. See [final certificate](rc174/FINAL_LEAN_CERTIFICATE.md). This certifies the encoded library, not the remaining analytical extensions, priority or empirical linguistic conclusions.

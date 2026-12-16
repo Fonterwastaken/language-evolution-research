@@ -21,3 +21,6 @@ The RC166 run 49776743096, job 153349444013, passed individual axiom checks for 
 
 ## RC172–173 frozen closure
 435/449 are verified by source correspondence, including RC162 and RC168. RC172 fixes every concrete RC170 compiler error without changing the theorem statements. RC173 adds a separate complete-budget-axis fixture test; it adds no Lean declarations. See [RC173](../rc173/BOUNDARY_AUDIT.md). The latest aggregate compiler result is the release gate.
+
+## RC174 — frozen formal library certified
+449/449 main and 8/8 separate bridge declarations passed at RC172 commit e92fad4d63e36a974827e66e831abe369e912ef0905212e5795d710c7f387fc0. The prior incomplete statuses above are historical. See [final certificate](../rc174/FINAL_LEAN_CERTIFICATE.md). No manuscript-wide or human validation claim.
