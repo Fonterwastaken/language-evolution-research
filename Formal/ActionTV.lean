@@ -55,7 +55,7 @@ theorem action_channel_identity {X : Type*} [Fintype X] (p b d q : X → ℝ) :
     RC103.labelledTV p (actionChannel q) b d = RC108.tvAction (∑ x, p x*(b x-d x)) (RC108.contrast p (fun x => b x-d x) q) := by
   rw [labelledTV_contrast]
   have h : RC108.contrast p (fun x => b x-d x) (fun x => actionChannel q x false) = (∑ x, p x*(b x-d x))-RC108.contrast p (fun x => b x-d x) q := by
-    simp only [RC108.contrast,actionChannel,Bool.false_eq_true,if_false,mul_sub,mul_one,Finset.sum_sub_distrib]
+    simp [RC108.contrast,actionChannel,mul_sub,Finset.sum_sub_distrib]
   have h1 : RC108.contrast p (fun x => b x-d x) (fun x => actionChannel q x true) = RC108.contrast p (fun x => b x-d x) q := by simp [actionChannel]
   simp only [Fintype.sum_bool,h,h1,RC108.tvAction]
   ring
@@ -94,7 +94,7 @@ theorem common_noise_tv {X Y : Type*} [Fintype X] [Fintype Y]
 theorem suffix_variation (n : ℕ) (s : ℕ → ℝ) :
     (∑ i ∈ Finset.range n, |s i-s (i+1)|) ≤ |s 0|+|s n|+2*(∑ i ∈ Finset.range n, |s i|)-2*|s 0| := by
   induction n with
-  | zero => simp
+  | zero => simp <;> ring_nf
   | succ n ih =>
     rw [Finset.sum_range_succ,Finset.sum_range_succ]
     have h := abs_sub_le (s n) (0:ℝ) (s (n+1))

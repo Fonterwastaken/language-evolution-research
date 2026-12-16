@@ -62,14 +62,15 @@ theorem price_regret_bound {X : Type*} [Fintype X] (p h q a c : X → ℝ) (T δ
   have h4 : (∑ x, p x*|q x-a x|) ≤ (∑ x, p x*c x*|q x-a x|)/δ := by
     apply (le_div_iff₀ hδ).mpr
     simpa only [mul_comm δ] using h3
-  linarith
+  rw [mul_div_assoc]
+  linarith only [h1,h2,h4]
 
 -- A universal fractional-knapsack dual certificate. This applies to every finite scene/price count.
-theorem knapsack_dual {I : Type*} [Fintype I] (c cap x : I → ℝ) (B λ : ℝ)
-    (hλ : 0 ≤ λ) (hx : ∀ i, 0 ≤ x i ∧ x i ≤ cap i) (hB : (∑ i, c i*x i) ≤ B) :
-    (∑ i, x i) ≤ λ*B + ∑ i, cap i*max 0 (1-λ*c i) := by
-  have hp (i : I) : x i ≤ λ*(c i*x i)+cap i*max 0 (1-λ*c i) := by
-    by_cases h : 0 ≤ 1-λ*c i
+theorem knapsack_dual {I : Type*} [Fintype I] (c cap x : I → ℝ) (B lam : ℝ)
+    (hlam : 0 ≤ lam) (hx : ∀ i, 0 ≤ x i ∧ x i ≤ cap i) (hB : (∑ i, c i*x i) ≤ B) :
+    (∑ i, x i) ≤ lam*B + ∑ i, cap i*max 0 (1-lam*c i) := by
+  have hp (i : I) : x i ≤ lam*(c i*x i)+cap i*max 0 (1-lam*c i) := by
+    by_cases h : 0 ≤ 1-lam*c i
     · rw [max_eq_right h]
       have h1 := mul_le_mul_of_nonneg_right (hx i).2 h
       nlinarith only [h1]
@@ -78,27 +79,27 @@ theorem knapsack_dual {I : Type*} [Fintype I] (c cap x : I → ℝ) (B λ : ℝ)
       nlinarith only [h1]
   have hs := Finset.sum_le_sum (fun i (_ : i ∈ Finset.univ) => hp i)
   rw [Finset.sum_add_distrib,← Finset.mul_sum] at hs
-  have hb := mul_le_mul_of_nonneg_left hB hλ
+  have hb := mul_le_mul_of_nonneg_left hB hlam
   linarith
 
 -- Threshold saturation produces equality, hence an optimal exact certificate.
-theorem knapsack_threshold_optimal {I : Type*} [Fintype I] (c cap x y : I → ℝ) (B λ : ℝ)
-    (hλ : 0 ≤ λ) (hy : ∀ i, 0 ≤ y i ∧ y i ≤ cap i) (hB : (∑ i, c i*y i) ≤ B)
+theorem knapsack_threshold_optimal {I : Type*} [Fintype I] (c cap x y : I → ℝ) (B lam : ℝ)
+    (hlam : 0 ≤ lam) (hy : ∀ i, 0 ≤ y i ∧ y i ≤ cap i) (hB : (∑ i, c i*y i) ≤ B)
     (hcost : (∑ i, c i*x i) = B)
-    (hfill : ∀ i, 0 < 1-λ*c i → x i=cap i)
-    (hzero : ∀ i, 1-λ*c i < 0 → x i=0) : (∑ i, y i) ≤ ∑ i, x i := by
-  have h := knapsack_dual c cap y B λ hλ hy hB
-  have he (i : I) : x i = λ*(c i*x i)+cap i*max 0 (1-λ*c i) := by
-    rcases lt_trichotomy (1-λ*c i) 0 with hn|hz|hp
+    (hfill : ∀ i, 0 < 1-lam*c i → x i=cap i)
+    (hzero : ∀ i, 1-lam*c i < 0 → x i=0) : (∑ i, y i) ≤ ∑ i, x i := by
+  have h := knapsack_dual c cap y B lam hlam hy hB
+  have he (i : I) : x i = lam*(c i*x i)+cap i*max 0 (1-lam*c i) := by
+    rcases lt_trichotomy (1-lam*c i) 0 with hn|hz|hp
     · rw [hzero i hn,max_eq_left (le_of_lt hn)]
       ring
     · rw [max_eq_left (le_of_eq hz),mul_zero,add_zero]
       nlinarith only [congrArg (fun r : ℝ => r*x i) hz]
     · rw [hfill i hp,max_eq_right (le_of_lt hp)]
       ring
-  have hs : (∑ i, x i) = λ*B + ∑ i, cap i*max 0 (1-λ*c i) := by
+  have hs : (∑ i, x i) = lam*B + ∑ i, cap i*max 0 (1-lam*c i) := by
     calc
-      _ = ∑ i, (λ*(c i*x i)+cap i*max 0 (1-λ*c i)) := Finset.sum_congr rfl (fun i _ => he i)
+      _ = ∑ i, (lam*(c i*x i)+cap i*max 0 (1-lam*c i)) := Finset.sum_congr rfl (fun i _ => he i)
       _ = _ := by rw [Finset.sum_add_distrib,← Finset.mul_sum,hcost]
   linarith
 
