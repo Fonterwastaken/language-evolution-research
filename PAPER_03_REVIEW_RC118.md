@@ -259,3 +259,8 @@ The original normalized four-scene exact frontier has a verified Lean IsLeast th
 
 8. Ji & Carin (2007). Cost-sensitive feature acquisition and classification. https://www.sciencedirect.com/science/article/pii/S0031320306004808
 9. A Survey on Active Feature Acquisition Strategies (2026). https://ijcai.org/proceedings/2026/860
+
+
+# RC119 update — complete parametric frontier
+
+The former restriction to B below or equal to the entry budget has been removed. See [the full theorem and proof](rc119/FULL_PARAMETRIC_FRONTIER.md), which gives all four segments, all attainable budgets and two new per-price affine supports, using a single fixed inventory throughout the upper segments. Independent exact-integer regression results are in [full_frontier_results.json](rc119/full_frontier_results.json). The extension is analytic, not yet fully mechanized.

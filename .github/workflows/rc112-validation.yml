@@ -38,6 +38,8 @@ jobs:
           node rc112/stimulus_generator.js > /tmp/synthetic_stimuli.json
           node rc118/pilot_qa.js > /tmp/pilot_qa.json
           diff -u rc118/pilot_qa_results.json /tmp/pilot_qa.json
+          node rc119/verify_full_frontier.js > /tmp/full_frontier.json
+          diff -u rc119/full_frontier_results.json /tmp/full_frontier.json
           node rc118/plan.js > /tmp/design_power.json
           diff -u rc118/design_power_results.json /tmp/design_power.json
           node rc111/verify_cut_realization.js > /tmp/cut_actual.json

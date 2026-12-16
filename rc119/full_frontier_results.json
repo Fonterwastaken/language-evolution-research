@@ -1,0 +1,8 @@
+{
+  "status": "pass",
+  "parameter_configurations": 14410,
+  "integer_tree_price_evaluations": 4798530,
+  "endpoint_witnesses": 43230,
+  "strict_second_kink_configurations": 11330,
+  "arithmetic": "exact integers, all products within safe integer range"
+}
