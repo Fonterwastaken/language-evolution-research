@@ -14,3 +14,4 @@ import Formal.Review
 import Formal.ReviewClosure
 
 import Formal.Coupling
+import Formal.Extremality

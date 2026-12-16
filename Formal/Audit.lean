@@ -42,6 +42,11 @@ import Formal
 #print axioms RC105.joint_prior_columns
 #print axioms RC105.bsc_interval
 #print axioms RC105.collision_coeff_order
+#print axioms RC105.low_catalogue_check
+#print axioms RC105.optimal_parts_mem
+#print axioms RC105.all_matched_bounds
+#print axioms RC105.catalogue_sharp_bound
+#print axioms RC105.bound_attainment
 #print axioms RC102.legal_tree_mem
 #print axioms RC102.mem_legal_tree
 #print axioms RC102.legal_policy_stats
