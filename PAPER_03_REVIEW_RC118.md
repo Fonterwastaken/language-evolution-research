@@ -288,3 +288,6 @@ See [response and proofs](rc179/RESPONSE_AND_PROOFS.md), [four-scene example in 
 
 ## RC181 — separate information-selection hypothesis
 [Conditional all-optima theorem for noisy counts](rc181/THEOREMS.md), with arbitrary Boolean candidates, gives a distinct information-gain criterion that prevents constant-rule collapse. It also provides an exact no-go result and finite identity-leak phase diagrams. This is not a consequence of the fee theorem, not a comprehensive quantifier theory, and not covered by the frozen Lean certificate. [Falsification protocol](rc181/FALSIFICATION_PROTOCOL.md).
+
+## RC185 release scope
+[Current release gate and closest literature](rc185/RELEASE_GATE.md). RC179–185 provides conditional analytical extensions, not new Lean certificates or independent empirical verification. No general historical emergence or priority claim.

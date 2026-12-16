@@ -92,3 +92,5 @@ jobs:
           diff -u rc182/results.json rc182_actual.json
           node rc183/check_no_go.js > rc183_actual.json
           diff -u rc183/results.json rc183_actual.json
+          node rc185/check_binomial.js > rc185_actual.json
+          diff -u rc185/results.json rc185_actual.json

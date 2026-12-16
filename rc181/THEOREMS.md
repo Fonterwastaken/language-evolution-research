@@ -62,3 +62,5 @@ Close precedents: Carcassi, Steinert-Threlkeld & Szymanik (2021), https://doi.or
 [RC182 outside-restrictor extension and exact intermediate classification](../rc182/OUTSIDE_RESTRICTOR.md).
 
 [RC183 no-go theorem](../rc183/NO_GO.md): any balanced partition can uniquely maximize information up to complement while all scene/cue marginals and diagonal accuracies match. This precludes distribution-free inference from those controls alone.
+
+[RC185 binomial-channel robustness](../rc185/BINOMIAL_CHANNEL.md) proves a different sufficient high-noise theorem and a low-noise counterexample for every even restrictor size. The uniform-count path conclusion does not transfer unconditionally.

@@ -1,0 +1,606 @@
+{
+  "exact": true,
+  "fixtures": [
+    {
+      "students": 2,
+      "ruleCount": 8,
+      "firstLevelMax": [
+        "1",
+        "2"
+      ],
+      "firstLevelNonthresholdUpper": [
+        "0",
+        "1"
+      ],
+      "sufficientRhoSquared": [
+        "1",
+        "2"
+      ],
+      "thresholdMasks": [
+        1,
+        3,
+        4,
+        6
+      ],
+      "fixtures": [
+        {
+          "kind": "high-noise interior",
+          "rhoSquared": [
+            "1",
+            "4"
+          ],
+          "optima": [
+            1,
+            3,
+            4,
+            6
+          ],
+          "maxBrier": [
+            "9",
+            "256"
+          ],
+          "strictlyBeatsAllMonotone": false
+        },
+        {
+          "kind": "low-noise nonmonotonicity",
+          "rhoSquared": [
+            "15",
+            "16"
+          ],
+          "optima": [
+            2,
+            5
+          ],
+          "maxBrier": [
+            "225",
+            "1024"
+          ],
+          "strictlyBeatsAllMonotone": true
+        },
+        {
+          "kind": "two-student exact boundary",
+          "rhoSquared": [
+            "1",
+            "2"
+          ],
+          "optima": [
+            1,
+            3,
+            4,
+            6
+          ],
+          "maxBrier": [
+            "5",
+            "64"
+          ],
+          "strictlyBeatsAllMonotone": false
+        },
+        {
+          "kind": "two-student exact boundary",
+          "rhoSquared": [
+            "2",
+            "3"
+          ],
+          "optima": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "maxBrier": [
+            "1",
+            "9"
+          ],
+          "strictlyBeatsAllMonotone": false
+        },
+        {
+          "kind": "two-student exact boundary",
+          "rhoSquared": [
+            "3",
+            "4"
+          ],
+          "optima": [
+            2,
+            5
+          ],
+          "maxBrier": [
+            "9",
+            "64"
+          ],
+          "strictlyBeatsAllMonotone": true
+        }
+      ]
+    },
+    {
+      "students": 3,
+      "ruleCount": 16,
+      "firstLevelMax": [
+        "3",
+        "4"
+      ],
+      "firstLevelNonthresholdUpper": [
+        "3",
+        "16"
+      ],
+      "sufficientRhoSquared": [
+        "9",
+        "13"
+      ],
+      "thresholdMasks": [
+        3,
+        12
+      ],
+      "fixtures": [
+        {
+          "kind": "high-noise interior",
+          "rhoSquared": [
+            "9",
+            "26"
+          ],
+          "optima": [
+            3,
+            12
+          ],
+          "maxBrier": [
+            "18981",
+            "281216"
+          ],
+          "strictlyBeatsAllMonotone": false
+        }
+      ]
+    },
+    {
+      "students": 4,
+      "ruleCount": 32,
+      "firstLevelMax": [
+        "9",
+        "16"
+      ],
+      "firstLevelNonthresholdUpper": [
+        "1",
+        "4"
+      ],
+      "sufficientRhoSquared": [
+        "5",
+        "12"
+      ],
+      "thresholdMasks": [
+        3,
+        7,
+        24,
+        28
+      ],
+      "fixtures": [
+        {
+          "kind": "high-noise interior",
+          "rhoSquared": [
+            "5",
+            "24"
+          ],
+          "optima": [
+            3,
+            7,
+            24,
+            28
+          ],
+          "maxBrier": [
+            "864115",
+            "28311552"
+          ],
+          "strictlyBeatsAllMonotone": false
+        },
+        {
+          "kind": "low-noise nonmonotonicity",
+          "rhoSquared": [
+            "503",
+            "512"
+          ],
+          "optima": [
+            10,
+            21
+          ],
+          "maxBrier": [
+            "64013554081",
+            "274877906944"
+          ],
+          "strictlyBeatsAllMonotone": true
+        }
+      ]
+    },
+    {
+      "students": 5,
+      "ruleCount": 64,
+      "firstLevelMax": [
+        "45",
+        "64"
+      ],
+      "firstLevelNonthresholdUpper": [
+        "125",
+        "256"
+      ],
+      "sufficientRhoSquared": [
+        "55",
+        "131"
+      ],
+      "thresholdMasks": [
+        7,
+        56
+      ],
+      "fixtures": [
+        {
+          "kind": "high-noise interior",
+          "rhoSquared": [
+            "55",
+            "262"
+          ],
+          "optima": [
+            7,
+            56
+          ],
+          "maxBrier": [
+            "11780932885975",
+            "316043179220992"
+          ],
+          "strictlyBeatsAllMonotone": false
+        }
+      ]
+    },
+    {
+      "students": 6,
+      "ruleCount": 128,
+      "firstLevelMax": [
+        "75",
+        "128"
+      ],
+      "firstLevelNonthresholdUpper": [
+        "243",
+        "512"
+      ],
+      "sufficientRhoSquared": [
+        "57",
+        "269"
+      ],
+      "thresholdMasks": [
+        7,
+        15,
+        112,
+        120
+      ],
+      "fixtures": [
+        {
+          "kind": "high-noise interior",
+          "rhoSquared": [
+            "57",
+            "538"
+          ],
+          "optima": [
+            7,
+            15,
+            112,
+            120
+          ],
+          "maxBrier": [
+            "390077947295038161",
+            "24830965735874953216"
+          ],
+          "strictlyBeatsAllMonotone": false
+        },
+        {
+          "kind": "low-noise nonmonotonicity",
+          "rhoSquared": [
+            "3047",
+            "3072"
+          ],
+          "optima": [
+            12,
+            24,
+            103,
+            115
+          ],
+          "maxBrier": [
+            "833587387252438007198185",
+            "3442605166011971360784384"
+          ],
+          "strictlyBeatsAllMonotone": true
+        }
+      ]
+    },
+    {
+      "students": 7,
+      "ruleCount": 256,
+      "firstLevelMax": [
+        "175",
+        "256"
+      ],
+      "firstLevelNonthresholdUpper": [
+        "2527",
+        "4096"
+      ],
+      "sufficientRhoSquared": [
+        "91",
+        "523"
+      ],
+      "thresholdMasks": [
+        15,
+        240
+      ],
+      "fixtures": [
+        {
+          "kind": "high-noise interior",
+          "rhoSquared": [
+            "91",
+            "1046"
+          ],
+          "optima": [
+            15,
+            240
+          ],
+          "maxBrier": [
+            "20889568297276076268871",
+            "1402883955648913335517184"
+          ],
+          "strictlyBeatsAllMonotone": false
+        }
+      ]
+    },
+    {
+      "students": 8,
+      "ruleCount": 512,
+      "firstLevelMax": [
+        "1225",
+        "2048"
+      ],
+      "firstLevelNonthresholdUpper": [
+        "289",
+        "512"
+      ],
+      "sufficientRhoSquared": [
+        "69",
+        "892"
+      ],
+      "thresholdMasks": [
+        15,
+        31,
+        480,
+        496
+      ],
+      "fixtures": [
+        {
+          "kind": "high-noise interior",
+          "rhoSquared": [
+            "69",
+            "1784"
+          ],
+          "optima": [
+            15,
+            31,
+            480,
+            496
+          ],
+          "maxBrier": [
+            "39006005219534768253952483689",
+            "6724170715860035624496063840256"
+          ],
+          "strictlyBeatsAllMonotone": false
+        },
+        {
+          "kind": "low-noise nonmonotonicity",
+          "rhoSquared": [
+            "260919",
+            "262144"
+          ],
+          "optima": [
+            24,
+            48,
+            463,
+            487
+          ],
+          "maxBrier": [
+            "89839726223549529690558423373907423109744101745",
+            "365375409332725729550921208179070754913983135744"
+          ],
+          "strictlyBeatsAllMonotone": true
+        }
+      ]
+    },
+    {
+      "students": 9,
+      "ruleCount": 1024,
+      "firstLevelMax": [
+        "11025",
+        "16384"
+      ],
+      "firstLevelNonthresholdUpper": [
+        "42849",
+        "65536"
+      ],
+      "sufficientRhoSquared": [
+        "1251",
+        "22687"
+      ],
+      "thresholdMasks": [
+        31,
+        992
+      ],
+      "fixtures": [
+        {
+          "kind": "high-noise interior",
+          "rhoSquared": [
+            "1251",
+            "45374"
+          ],
+          "optima": [
+            31,
+            992
+          ],
+          "maxBrier": [
+            "5057772195743174752714446416047995844947291",
+            "1090303612385215777927958039934502266088718336"
+          ],
+          "strictlyBeatsAllMonotone": false
+        }
+      ]
+    },
+    {
+      "students": 10,
+      "ruleCount": 2048,
+      "firstLevelMax": [
+        "19845",
+        "32768"
+      ],
+      "firstLevelNonthresholdUpper": [
+        "78125",
+        "131072"
+      ],
+      "sufficientRhoSquared": [
+        "1255",
+        "52947"
+      ],
+      "thresholdMasks": [
+        31,
+        63,
+        1984,
+        2016
+      ],
+      "fixtures": [
+        {
+          "kind": "high-noise interior",
+          "rhoSquared": [
+            "1255",
+            "105894"
+          ],
+          "optima": [
+            31,
+            63,
+            1984,
+            2016
+          ],
+          "maxBrier": [
+            "3090993984486900729399030126154130478341713607927275",
+            "1721431289774854807690946194974861801136223474807734272"
+          ],
+          "strictlyBeatsAllMonotone": false
+        },
+        {
+          "kind": "low-noise nonmonotonicity",
+          "rhoSquared": [
+            "1306751",
+            "1310720"
+          ],
+          "optima": [
+            55,
+            159,
+            1888,
+            1992
+          ],
+          "maxBrier": [
+            "966511429153419931068524118530270547042774928818589268853461267209",
+            "3923188584616675477397368389504791510063972152790021570560000000000"
+          ],
+          "strictlyBeatsAllMonotone": true
+        }
+      ]
+    },
+    {
+      "students": 11,
+      "ruleCount": 4096,
+      "firstLevelMax": [
+        "43659",
+        "65536"
+      ],
+      "firstLevelNonthresholdUpper": [
+        "693011",
+        "1048576"
+      ],
+      "sufficientRhoSquared": [
+        "5533",
+        "355565"
+      ],
+      "thresholdMasks": [
+        63,
+        4032
+      ],
+      "fixtures": [
+        {
+          "kind": "high-noise interior",
+          "rhoSquared": [
+            "5533",
+            "711130"
+          ],
+          "optima": [
+            63,
+            4032
+          ],
+          "maxBrier": [
+            "163054671746603581249772982939158330697667542579377442067018510177",
+            "125829608582164040416707101297690236504120050471107638067200000000000"
+          ],
+          "strictlyBeatsAllMonotone": false
+        }
+      ]
+    },
+    {
+      "students": 12,
+      "ruleCount": 8192,
+      "firstLevelMax": [
+        "160083",
+        "262144"
+      ],
+      "firstLevelNonthresholdUpper": [
+        "637563",
+        "1048576"
+      ],
+      "sufficientRhoSquared": [
+        "2769",
+        "411013"
+      ],
+      "thresholdMasks": [
+        63,
+        127,
+        8064,
+        8128
+      ],
+      "fixtures": [
+        {
+          "kind": "high-noise interior",
+          "rhoSquared": [
+            "2769",
+            "822026"
+          ],
+          "optima": [
+            63,
+            127,
+            8064,
+            8128
+          ],
+          "maxBrier": [
+            "205369760024357119377954235500361398174154386879690039155092692396858248001",
+            "399288272011344802934614039173719067927213647259988143306455259191794418581504"
+          ],
+          "strictlyBeatsAllMonotone": false
+        },
+        {
+          "kind": "low-noise nonmonotonicity",
+          "rhoSquared": [
+            "8370821",
+            "8388608"
+          ],
+          "optima": [
+            316,
+            1936,
+            6255,
+            7875
+          ],
+          "maxBrier": [
+            "31445635553657925776028892548718044406931999927717525212151815245385179099070222896952905",
+            "127314748520905380391777855525586135065716774604121015664758778084648831235208544136462336"
+          ],
+          "strictlyBeatsAllMonotone": true
+        }
+      ]
+    }
+  ],
+  "totalRuleEvaluations": 27320
+}

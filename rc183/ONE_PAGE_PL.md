@@ -18,3 +18,5 @@ W tym modelu dowód działa dla dowolnej skończonej liczby równomiernie rozło
 
 [Dowody i założenia](../rc181/THEOREMS.md) · [Test spoza restryktora](../rc182/OUTSIDE_RESTRICTOR.md) · [Twierdzenie o ograniczeniach](../rc183/NO_GO.md) · [Projekt testu empirycznego](../rc181/FALSIFICATION_PROTOCOL.md)
 
+
+**Istotne nowe ograniczenie:** w bardziej naturalnym kanale niezależnych błędów poszczególnych statusów, przy obserwacji tylko liczby zdających, można udowodnić optymalność zrównoważonych progów dla dostatecznie dużego szumu. Jednak dla parzystej liczby studentów i małego szumu istnieją reguły niemonotoniczne lepsze od każdego progu. Dla dwóch studentów przejście jest dokładne: przy kwadracie korelacji kanału poniżej 2/3 optymalne są progi, powyżej — parzystość. [Dowód i dokładne testy](../rc185/BINOMIAL_CHANNEL.md). Nie należy więc utożsamiać lokalnego szumu na równomiernych liczebnościach z dowolnym naturalnym kanałem obserwacji.

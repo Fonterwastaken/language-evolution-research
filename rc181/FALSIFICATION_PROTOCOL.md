@@ -6,3 +6,5 @@ For three students use the 256 possible full truth tables as the mathematical ca
 
 
 RC183 establishes that the matched marginal controls cannot by themselves identify a preferred semantic property. Measure the full confusion matrix (including outside-restrictor and identity cues) and independently estimate the lexical selection criterion; do not infer them from observed preference for universal properties.
+
+RC185: distinguish uniform path from the independently flipped status binomial channel. With two students, ideal Brier optimality changes exactly at rho^2=2/3. Pre-register competing quantitative predictions and separate acquisition from selection; calibrate perceptual errors and semantic-response noise independently. See [release gate](../rc185/RELEASE_GATE.md).

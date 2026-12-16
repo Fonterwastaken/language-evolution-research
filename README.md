@@ -82,3 +82,6 @@ Start with [claim-level coverage](rc107/FORMAL_CLOSURE.md), [exact compiler evid
 [RC183 — distribution-free impossibility boundary](rc183/NO_GO.md). Same exposure and per-scene accuracy can support any balanced optimum; the empirical channel assumptions are indispensable.
 
 [One-page Polish note for external criticism](rc183/ONE_PAGE_PL.md). The note is accessible and explicitly does not claim that the historical problem is solved.
+
+## RC185 — binomial observation channel and publication gate
+[General high-noise theorem, exact two-student phase and low-noise obstruction](rc185/BINOMIAL_CHANNEL.md); [release gate and literature comparison](rc185/RELEASE_GATE.md). The frozen Lean library is unchanged. Breakthrough announcement remains blocked pending external review and, for linguistic claims, empirical testing.
