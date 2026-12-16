@@ -29,3 +29,5 @@ The smallest self-contained joint result for review is [Matched task utility doe
 
 ## New adversarial checks (RC105–106)
 Read [RC105 coupling and extremality](rc105/RESEARCH_RC105.md), [nested-label witness](rc105/ENTAILMENT_RC105.md), [unequal exposure](rc105/UNEQUAL_EXPOSURE_RC105.md), then [assumption attack and exact repairs](rc106/ROBUSTNESS_RC106.md). For independent review, specifically test the B→A garbling at matched task utility, the joint-label posterior feasibility condition and its BSC envelope, and the exogeneity/correlated-noise counterexamples. Avoid general priority claims for classical Blackwell, Fourier or Gibbs machinery.
+
+Additional independent exact catalogue: [RC106 Blackwell comparison](rc106/BLACKWELL_CATALOGUE.md) and its 14 rational certificates. Review the finite coverage, exact matrix reconstruction and strictness test. This is not a new general Blackwell theorem.

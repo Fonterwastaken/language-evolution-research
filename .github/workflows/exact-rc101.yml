@@ -58,3 +58,5 @@ jobs:
           diff -u rc105/unequal_schedule_results.json rc105_unequal_actual.json
           python3 rc106/robustness.py > rc106_actual.json
           diff -u rc106/results.json rc106_actual.json
+          python3 rc106/blackwell_catalogue.py > rc106_blackwell_actual.json
+          diff -u rc106/blackwell_catalogue_results.json rc106_blackwell_actual.json
