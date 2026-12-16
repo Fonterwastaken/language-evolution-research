@@ -1,0 +1,10 @@
+{
+  "matrices": 784,
+  "noise_fixtures": 1568,
+  "exact_eigenvalue_checks": 11764,
+  "repeated_row_examples": {
+    "shared": "1/4",
+    "independent": "2/5",
+    "opposed": "1/2"
+  }
+}

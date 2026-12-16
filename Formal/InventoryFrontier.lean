@@ -84,7 +84,11 @@ theorem weighted_mixture_bound {I : Type*} [Fintype I] (w r v : I → ℝ) (k : 
   calc
     k = ∑ i,w i*k := by rw [← Finset.sum_mul,hs,one_mul]
     _ ≤ ∑ i,w i*(v i+2*r i) := Finset.sum_le_sum (fun i _ => mul_le_mul_of_nonneg_left (h i) (hw i))
-    _ = _ := by simp only [mul_add,Finset.sum_add_distrib,Finset.mul_sum]; apply congrArg₂ (·+·) rfl; apply Finset.sum_congr rfl; intro i _; ring
+    _ = ∑ i,(w i*v i+2*(w i*r i)) := by
+      apply Finset.sum_congr rfl
+      intro i _
+      ring
+    _ = _ := by rw [Finset.sum_add_distrib,← Finset.mul_sum]
 
 theorem weighted_mixture_min_regret {I : Type*} [Fintype I] (w r : I → ℝ)
     (hw : ∀ i,0 ≤ w i) (hs : ∑ i,w i=1) (h : ∀ i,1 ≤ r i) :
@@ -128,6 +132,7 @@ theorem cut_budget {P I X : Type*} [Fintype P] [Fintype I]
 
 theorem code_capacity {X I : Type*} [Fintype X] [Fintype I]
     (code : X → I → Bool) (hi : Function.Injective code) : Fintype.card X ≤ 2^(Fintype.card I) := by
+  classical
   simpa using Fintype.card_le_of_injective code hi
 
 end RC109

@@ -66,3 +66,5 @@ jobs:
           diff -u rc108/amplification_results.json rc108_amplification_actual.json
           python3 rc109/constrained.py > rc109_constrained_actual.json
           diff -u rc109/constrained_results.json rc109_constrained_actual.json
+          python3 rc109/syndrome.py > rc109_syndrome_actual.json
+          diff -u rc109/syndrome_results.json rc109_syndrome_actual.json
