@@ -235,6 +235,11 @@ import Formal
 #print axioms RC125.seedWeight_row
 #print axioms RC125.seedWeight_nonnegative
 #print axioms RC125.seed_recovery
+#print axioms RC131.cut_lower
+#print axioms RC131.cut_upper_even
+#print axioms RC131.cut_upper_odd
+#print axioms RC131.weighted_cut_interval
+#print axioms RC131.identical_experiment_chance
 #print axioms RC103.trueMass_order
 #print axioms RC103.complement_mass
 #print axioms RC103.labelledTV_nested
