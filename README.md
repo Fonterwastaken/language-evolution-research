@@ -58,3 +58,7 @@ Start with [claim-level coverage](rc107/FORMAL_CLOSURE.md), [exact compiler evid
 - [Claim-level formal scope and residual obligations](rc108/FORMAL_SCOPE_RC108.md)
 - Exact rational tests: `python3 rc108/exact_frontier.py`; independent numerical LP: `python3 rc108/frontier.py` (requires NumPy/SciPy); independent-copy likelihood calculation: `python3 rc108/amplification.py`.
 - RC108 compiler status must be tied to the exact GitHub Actions run. No claim of independent specialist review, human validation, or world priority.
+
+## RC109 additions
+
+[New theory and independent exact tests](rc109/THEOREMS_RC109.md): fixed-inventory information frontier, exact discontinuity, universal cut storage threshold, general correlated-noise syndrome spectrum. See the exact workflow result and coverage ledger before treating candidate formal statements as certified. The unrestricted RC108 frontier is not generally attained by constrained dictionaries. No new participant data, independent review or priority clearance.

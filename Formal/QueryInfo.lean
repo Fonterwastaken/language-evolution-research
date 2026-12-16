@@ -38,7 +38,7 @@ theorem singleton_tv_same {X Y : Type*} [Fintype X] [Fintype Y] (p : X → ℝ) 
   classical
   rw [singleton_tv_formula]
   calc
-    _ = ∑ y,|p u-p v|*det f v y := by
+    _ = ∑ y,|p u-p v| * det f v y := by
       apply Finset.sum_congr rfl
       intro y _
       by_cases hy : f v=y <;> simp [det,h,hy]

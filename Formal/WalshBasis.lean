@@ -119,7 +119,7 @@ theorem walsh_parseval {I : Type*} [Fintype I] [DecidableEq I] (f : (I → Bool)
 -- Cancellation on a finite group whenever a real sign character is nontrivial.
 theorem character_cancel {G : Type*} [Group G] [Fintype G] (χ : G → ℝ) (g : G)
     (hm : ∀ a b,χ (a*b)=χ a*χ b) (hg : χ g = -1) : ∑ x,χ x=0 := by
-  have h := (Equiv.mulLeft g).sum_comp χ
+  have h := Equiv.sum_comp (Equiv.mulLeft g) χ
   change (∑ x,χ (g*x))=∑ x,χ x at h
   simp only [hm,← Finset.mul_sum,hg,neg_one_mul] at h
   linarith
