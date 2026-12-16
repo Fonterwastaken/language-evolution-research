@@ -2,7 +2,7 @@ import Formal.RC139CountLaw
 import Formal.GeneralFeasibility
 
 set_option autoImplicit false
-open scoped BigOperators
+open scoped BigOperators symmDiff
 namespace RC147
 open RC136Majority
 

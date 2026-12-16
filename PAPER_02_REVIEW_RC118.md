@@ -199,3 +199,7 @@ The [experimental engineering note](rc118/EXPERIMENTAL_ENGINEERING.md) specifies
 6. Kirby, Dowman & Griffiths (2007). Innateness and culture in the evolution of language. https://doi.org/10.1073/pnas.0608222104
 7. Dyer, Greenhill & Ullrich (2014). Structure and eigenvalues of heat-bath Markov chains. https://doi.org/10.1016/j.laa.2014.04.018
 8. O’Donnell (2014). Analysis of Boolean Functions, §2.4. Cambridge University Press.
+
+## Formal verification status — RC151
+
+For the current claim-by-claim scope, compiler evidence and outstanding proof bridges, see [RC151 claim-to-proof audit](rc151/CLAIM_TO_PROOF_AUDIT.md). Candidate declarations are not verified theorems until their exact-commit compilation and axiom checks pass. The project is not fully formalized, independently reviewed or empirically confirmed.

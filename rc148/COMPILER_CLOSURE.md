@@ -1,6 +1,6 @@
 # RC148 — third compiler pass
 
-Run 49766948822, job 153316644970, exact commit 1334e949bd580a5978d15654f12f2a34c184f9037729acb01f2b178671153be9. Partial axiom audit confirmed **66** new declarations (12 modules? 11 modules: the previous nine plus RC136Majority and RC136Syndrome), all passing the existing three-axiom allowlist. Together with 263 previously audited main declarations this gives 329 main declarations with audit evidence. The 8 RC101 bridge declarations are separate. The 66 are unchanged by this patch and RC147; the complete project has not passed CI.
+Run 49766948822, job 153316644970, exact commit 1334e949bd580a5978d15654f12f2a34c184f9037729acb01f2b178671153be9. Partial axiom audit confirmed **66** new declarations (11 modules: the previous nine plus RC136Majority and RC136Syndrome), all passing the existing three-axiom allowlist. Together with 263 previously audited main declarations this gives 329 main declarations with audit evidence. The 8 RC101 bridge declarations are separate. The 66 are unchanged by this patch and RC147; the complete project has not passed CI.
 
 Exactly three modules failed in that completed aggregate build:
 - RC139CountLaw lines 43 and 50: metavariable inference for a sum over a function of subset cardinality. Supply the two lambda functions explicitly.

@@ -153,3 +153,7 @@ Posterior splitting, cut metrics, the majority inequality and Chernoff exponents
 
 7. Arieli et al. (2021). Feasible Joint Posterior Beliefs. https://doi.org/10.1086/714993
 8. Papoutsidakis et al. (2023). Efficient Evaluation of the Probability of Error of Random Coding Ensembles. https://arxiv.org/abs/2305.09450
+
+## Formal verification status — RC151
+
+For the current claim-by-claim scope, compiler evidence and outstanding proof bridges, see [RC151 claim-to-proof audit](rc151/CLAIM_TO_PROOF_AUDIT.md). Candidate declarations are not verified theorems until their exact-commit compilation and axiom checks pass. The project is not fully formalized, independently reviewed or empirically confirmed.
