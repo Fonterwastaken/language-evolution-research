@@ -55,3 +55,6 @@ import Formal.RC156MajorityNecessity
 import Formal.RC157BinaryCharacters
 
 import Formal.RC159ArbitraryFrontier
+
+import Formal.RC162PrimeSpectral
+import Formal.RC163PhysicalRegret
