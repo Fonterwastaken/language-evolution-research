@@ -1,0 +1,42 @@
+{
+  "theta": 0.5,
+  "ideal_observer": true,
+  "benchmarks": [
+    {
+      "training_trials": 4,
+      "block_accuracy": 0.763671875,
+      "open_transfer_conflict_accuracy": 0.56591796875,
+      "same_block_conflict_accuracy": 0.5
+    },
+    {
+      "training_trials": 8,
+      "block_accuracy": 0.8495397567749023,
+      "open_transfer_conflict_accuracy": 0.5873849391937256,
+      "same_block_conflict_accuracy": 0.5
+    },
+    {
+      "training_trials": 12,
+      "block_accuracy": 0.898779925191775,
+      "open_transfer_conflict_accuracy": 0.5996949812979437,
+      "same_block_conflict_accuracy": 0.5
+    },
+    {
+      "training_trials": 16,
+      "block_accuracy": 0.9300615755227,
+      "open_transfer_conflict_accuracy": 0.607515393880675,
+      "same_block_conflict_accuracy": 0.5
+    },
+    {
+      "training_trials": 24,
+      "block_accuracy": 0.9651195259278379,
+      "open_transfer_conflict_accuracy": 0.6162798814819594,
+      "same_block_conflict_accuracy": 0.5
+    },
+    {
+      "training_trials": 32,
+      "block_accuracy": 0.9820093332488418,
+      "open_transfer_conflict_accuracy": 0.6205023333122104,
+      "same_block_conflict_accuracy": 0.5
+    }
+  ]
+}

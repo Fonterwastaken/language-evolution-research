@@ -1,0 +1,15 @@
+# RC111 — Paper 01: sharp universal realization of pairwise meaning-distance profiles
+
+Let X be n independent fair signs and theta>0. A channel with the same known-label Blackwell experiment BSC(theta) for each coordinate has conditional posterior means E[X_i|Z]=theta V_i, V_i in {-1,1}. Conversely this posterior-mean condition implies the corresponding binary experiment is Blackwell-equivalent to the BSC. For joint labelled laws P_i=Law(Z,X_i), TV(P_i,P_j)=theta Pr(V_i != V_j). Thus the normalized pairwise TV vector lies in the cut polytope CUT(n), the convex hull of all binary cut semimetrics.
+
+**Theorem (sharp universal threshold).** Every point of CUT(n) is simultaneously realizable if and only if 0<theta<=c_n=binom(n-1,floor((n-1)/2))/2^(n-1). This is a universal guarantee over distance profiles, not the maximal threshold for every individual profile.
+
+Necessity: the zero distance profile requires all V_i equal almost surely. By conditional Jensen, n theta <= E|sum_i X_i| = n c_n. (The majority identity is the same classical bound used in Paper 01.)
+
+Sufficiency: express the desired cut vector as a convex combination of antipodal sign patterns v,-v with weights w_v. Independently of X draw v according to w. Take the fair-tie majority M of v_i X_i. Then E[X_i|v,M]=c_n M v_i by exchangeability and sign symmetry. Flip M independently with probability (1-theta/c_n)/2, obtaining T. Since M is fair and T is its BSC output, E[X_i|v,T]=theta T v_i. The output Z=(v,T) is allowed, and its sign pattern V=T v realizes the chosen cut semimetric, regardless of T. Averaging over w gives exactly the desired cut vector. Each individual posterior mean has magnitude theta and mean zero, so the matched known-label BSC experiment is preserved. QED.
+
+The construction permits arbitrary finite mixtures of cut profiles (including all partitions as a special case, but the earlier partition-specific sharper threshold c_maxblock is unchanged). Standard cut-polytope geometry and majority bounds are not new; the candidate contribution is the exact universal realizability threshold with fixed individual Blackwell information. Novelty requires comparison to posterior splitting and multi-hypothesis experiment design.
+
+Pairwise finite-sample error: write d=Pr(V_i != V_j). On informative trials the binary label is a BSC observation with correlation theta; on other trials the two likelihoods coincide. For N independent trials K~Bin(N,d), the conditional equal-prior error is the binomial majority error with K observations, including half weight for ties. The Chernoff coefficient is 1-d+d sqrt(1-theta^2) and the equal-prior asymptotic pairwise exponent is its negative logarithm. This follows by conditional likelihood symmetry. It also recovers the classical finite-multiway minimum pairwise Chernoff exponent under the usual distinctness and finite-alphabet conditions; pairwise profiles do NOT determine exact finite multiway error.
+
+The original majority threshold and these claims are separate from human learning, where the effective channel and prior must be measured independently.

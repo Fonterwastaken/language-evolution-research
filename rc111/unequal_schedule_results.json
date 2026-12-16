@@ -1,0 +1,9 @@
+{
+  "fixtures": 852,
+  "lp_optimizations": 1704,
+  "noninteger_upper_endpoints": 428,
+  "max_abs_error": 3.3306690738754696e-16,
+  "status": "pass",
+  "seed": 20261216,
+  "interpretation": "exact rational formula vs independent floating-point linear programming; not formal verification"
+}

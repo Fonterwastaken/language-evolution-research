@@ -1,0 +1,929 @@
+{
+  "source": {
+    "doi": "10.1016/j.cognition.2026.106523",
+    "osf": "https://osf.io/gv25w/",
+    "cleaned_raw_sha256": "54d275b75c795ffed0a3c53b872547af4ac07134621f9de8da55ae46ca1e3d42",
+    "allparticipants_raw_sha256": "29d044acc589892728a6032aaf784092aa0cbe66bfebf1e4ec6c31ae1f94e1e7",
+    "retrieval": "OSF CSV rendered as text; header and condition underscores normalized; raw byte checksum not independently verified in this execution"
+  },
+  "cleaned": {
+    "source_rows": 40918,
+    "participants_with_any_trials": 363,
+    "excluded_incomplete_subjects": 0,
+    "columns": [
+      "Subject",
+      "Gender",
+      "Age",
+      "Color_test_correct",
+      "Training_correct",
+      "Testing_correct",
+      "Typed_response",
+      "Gleeb",
+      "Block",
+      "Number_of_target"
+    ],
+    "methods": "5-fold participant-disjoint, stratified by condition; fixed empirical shrinkage; predictions on held-out final test only; lower logloss/Brier better; bootstrap conditional on fitted predictions",
+    "all": {
+      "participants": 363,
+      "train_trials": 30492,
+      "test_trials": 4356,
+      "mean_train_accuracy": 0.606946,
+      "mean_test_accuracy": 0.669192,
+      "unseen_count_test_trials": 0,
+      "metrics": {
+        "condition": {
+          "logloss": 0.623172,
+          "brier": 0.216323
+        },
+        "history": {
+          "logloss": 0.579928,
+          "brier": 0.199587
+        },
+        "count": {
+          "logloss": 0.60086,
+          "brier": 0.20872
+        },
+        "history_count": {
+          "logloss": 0.560593,
+          "brier": 0.192733
+        },
+        "personal_count": {
+          "logloss": 0.548821,
+          "brier": 0.187676
+        }
+      },
+      "count_added_to_history": {
+        "paired_logloss_change": -0.019335,
+        "participant_bootstrap_95": [
+          -0.027935,
+          -0.011005
+        ]
+      },
+      "personal_count_added": {
+        "paired_logloss_change": -0.011772,
+        "participant_bootstrap_95": [
+          -0.018818,
+          -0.004888
+        ]
+      }
+    },
+    "numeric": {
+      "participants": 185,
+      "train_trials": 15540,
+      "test_trials": 2220,
+      "mean_train_accuracy": 0.626834,
+      "mean_test_accuracy": 0.682883,
+      "unseen_count_test_trials": 0,
+      "metrics": {
+        "condition": {
+          "logloss": 0.609863,
+          "brier": 0.210356
+        },
+        "history": {
+          "logloss": 0.555435,
+          "brier": 0.189522
+        },
+        "count": {
+          "logloss": 0.583057,
+          "brier": 0.201451
+        },
+        "history_count": {
+          "logloss": 0.5302,
+          "brier": 0.18096
+        },
+        "personal_count": {
+          "logloss": 0.507001,
+          "brier": 0.170338
+        }
+      },
+      "count_added_to_history": {
+        "paired_logloss_change": -0.025235,
+        "participant_bootstrap_95": [
+          -0.039675,
+          -0.010608
+        ]
+      },
+      "personal_count_added": {
+        "paired_logloss_change": -0.023199,
+        "participant_bootstrap_95": [
+          -0.033124,
+          -0.013289
+        ]
+      }
+    },
+    "by_condition": {
+      "atleastthree": {
+        "participants": 49,
+        "train_trials": 4116,
+        "test_trials": 588,
+        "mean_train_accuracy": 0.720117,
+        "mean_test_accuracy": 0.809524,
+        "unseen_count_test_trials": 0,
+        "metrics": {
+          "condition": {
+            "logloss": 0.490215,
+            "brier": 0.155218
+          },
+          "history": {
+            "logloss": 0.451583,
+            "brier": 0.144257
+          },
+          "count": {
+            "logloss": 0.406792,
+            "brier": 0.129831
+          },
+          "history_count": {
+            "logloss": 0.36115,
+            "brier": 0.114805
+          },
+          "personal_count": {
+            "logloss": 0.360722,
+            "brier": 0.112156
+          }
+        },
+        "count_added_to_history": {
+          "paired_logloss_change": -0.090433,
+          "participant_bootstrap_95": [
+            -0.124283,
+            -0.057179
+          ]
+        },
+        "personal_count_added": {
+          "paired_logloss_change": -0.000428,
+          "participant_bootstrap_95": [
+            -0.016256,
+            0.014361
+          ]
+        }
+      },
+      "atmosttwo": {
+        "participants": 44,
+        "train_trials": 3696,
+        "test_trials": 528,
+        "mean_train_accuracy": 0.643128,
+        "mean_test_accuracy": 0.666667,
+        "unseen_count_test_trials": 0,
+        "metrics": {
+          "condition": {
+            "logloss": 0.638278,
+            "brier": 0.223005
+          },
+          "history": {
+            "logloss": 0.557246,
+            "brier": 0.190915
+          },
+          "count": {
+            "logloss": 0.634451,
+            "brier": 0.22102
+          },
+          "history_count": {
+            "logloss": 0.554296,
+            "brier": 0.190677
+          },
+          "personal_count": {
+            "logloss": 0.521548,
+            "brier": 0.177093
+          }
+        },
+        "count_added_to_history": {
+          "paired_logloss_change": -0.00295,
+          "participant_bootstrap_95": [
+            -0.026555,
+            0.019176
+          ]
+        },
+        "personal_count_added": {
+          "paired_logloss_change": -0.032749,
+          "participant_bootstrap_95": [
+            -0.052525,
+            -0.013987
+          ]
+        }
+      },
+      "between3and6": {
+        "participants": 46,
+        "train_trials": 3864,
+        "test_trials": 552,
+        "mean_train_accuracy": 0.600932,
+        "mean_test_accuracy": 0.664855,
+        "unseen_count_test_trials": 0,
+        "metrics": {
+          "condition": {
+            "logloss": 0.638157,
+            "brier": 0.222998
+          },
+          "history": {
+            "logloss": 0.607429,
+            "brier": 0.210399
+          },
+          "count": {
+            "logloss": 0.619141,
+            "brier": 0.214324
+          },
+          "history_count": {
+            "logloss": 0.585213,
+            "brier": 0.200339
+          },
+          "personal_count": {
+            "logloss": 0.544421,
+            "brier": 0.183306
+          }
+        },
+        "count_added_to_history": {
+          "paired_logloss_change": -0.022217,
+          "participant_bootstrap_95": [
+            -0.049302,
+            0.004622
+          ]
+        },
+        "personal_count_added": {
+          "paired_logloss_change": -0.040791,
+          "participant_bootstrap_95": [
+            -0.068262,
+            -0.018619
+          ]
+        }
+      },
+      "even_quant": {
+        "participants": 46,
+        "train_trials": 3864,
+        "test_trials": 552,
+        "mean_train_accuracy": 0.537785,
+        "mean_test_accuracy": 0.581522,
+        "unseen_count_test_trials": 0,
+        "metrics": {
+          "condition": {
+            "logloss": 0.681842,
+            "brier": 0.244348
+          },
+          "history": {
+            "logloss": 0.612335,
+            "brier": 0.215529
+          },
+          "count": {
+            "logloss": 0.685573,
+            "brier": 0.24615
+          },
+          "history_count": {
+            "logloss": 0.632214,
+            "brier": 0.222756
+          },
+          "personal_count": {
+            "logloss": 0.611485,
+            "brier": 0.212885
+          }
+        },
+        "count_added_to_history": {
+          "paired_logloss_change": 0.019879,
+          "participant_bootstrap_95": [
+            0.002654,
+            0.036941
+          ]
+        },
+        "personal_count_added": {
+          "paired_logloss_change": -0.020729,
+          "participant_bootstrap_95": [
+            -0.039814,
+            -0.001866
+          ]
+        }
+      },
+      "notall": {
+        "participants": 44,
+        "train_trials": 3696,
+        "test_trials": 528,
+        "mean_train_accuracy": 0.598485,
+        "mean_test_accuracy": 0.666667,
+        "unseen_count_test_trials": 0,
+        "metrics": {
+          "condition": {
+            "logloss": 0.641636,
+            "brier": 0.224487
+          },
+          "history": {
+            "logloss": 0.531861,
+            "brier": 0.182087
+          },
+          "count": {
+            "logloss": 0.642976,
+            "brier": 0.225091
+          },
+          "history_count": {
+            "logloss": 0.54348,
+            "brier": 0.185439
+          },
+          "personal_count": {
+            "logloss": 0.540061,
+            "brier": 0.184094
+          }
+        },
+        "count_added_to_history": {
+          "paired_logloss_change": 0.011619,
+          "participant_bootstrap_95": [
+            0.003631,
+            0.01949
+          ]
+        },
+        "personal_count_added": {
+          "paired_logloss_change": -0.003419,
+          "participant_bootstrap_95": [
+            -0.020138,
+            0.013029
+          ]
+        }
+      },
+      "notonly": {
+        "participants": 37,
+        "train_trials": 3108,
+        "test_trials": 444,
+        "mean_train_accuracy": 0.51834,
+        "mean_test_accuracy": 0.524775,
+        "unseen_count_test_trials": 0,
+        "metrics": {
+          "condition": {
+            "logloss": 0.693864,
+            "brier": 0.250355
+          },
+          "history": {
+            "logloss": 0.695077,
+            "brier": 0.250962
+          },
+          "count": {
+            "logloss": 0.697434,
+            "brier": 0.25213
+          },
+          "history_count": {
+            "logloss": 0.697077,
+            "brier": 0.251923
+          },
+          "personal_count": {
+            "logloss": 0.686935,
+            "brier": 0.247226
+          }
+        },
+        "count_added_to_history": {
+          "paired_logloss_change": 0.002,
+          "participant_bootstrap_95": [
+            -0.003062,
+            0.006884
+          ]
+        },
+        "personal_count_added": {
+          "paired_logloss_change": -0.010142,
+          "participant_bootstrap_95": [
+            -0.037785,
+            0.009429
+          ]
+        }
+      },
+      "thefirstthree": {
+        "participants": 50,
+        "train_trials": 4200,
+        "test_trials": 600,
+        "mean_train_accuracy": 0.593571,
+        "mean_test_accuracy": 0.698333,
+        "unseen_count_test_trials": 0,
+        "metrics": {
+          "condition": {
+            "logloss": 0.613172,
+            "brier": 0.211044
+          },
+          "history": {
+            "logloss": 0.606746,
+            "brier": 0.208177
+          },
+          "count": {
+            "logloss": 0.586501,
+            "brier": 0.200416
+          },
+          "history_count": {
+            "logloss": 0.582874,
+            "brier": 0.198765
+          },
+          "personal_count": {
+            "logloss": 0.59075,
+            "brier": 0.203341
+          }
+        },
+        "count_added_to_history": {
+          "paired_logloss_change": -0.023872,
+          "participant_bootstrap_95": [
+            -0.042557,
+            -0.004371
+          ]
+        },
+        "personal_count_added": {
+          "paired_logloss_change": 0.007876,
+          "participant_bootstrap_95": [
+            -0.007389,
+            0.022474
+          ]
+        }
+      },
+      "thelastthree": {
+        "participants": 47,
+        "train_trials": 3948,
+        "test_trials": 564,
+        "mean_train_accuracy": 0.620567,
+        "mean_test_accuracy": 0.700355,
+        "unseen_count_test_trials": 0,
+        "metrics": {
+          "condition": {
+            "logloss": 0.613257,
+            "brier": 0.210995
+          },
+          "history": {
+            "logloss": 0.602154,
+            "brier": 0.206005
+          },
+          "count": {
+            "logloss": 0.57076,
+            "brier": 0.196662
+          },
+          "history_count": {
+            "logloss": 0.5651,
+            "brier": 0.192887
+          },
+          "personal_count": {
+            "logloss": 0.5683,
+            "brier": 0.195729
+          }
+        },
+        "count_added_to_history": {
+          "paired_logloss_change": -0.037054,
+          "participant_bootstrap_95": [
+            -0.050972,
+            -0.022584
+          ]
+        },
+        "personal_count_added": {
+          "paired_logloss_change": 0.0032,
+          "participant_bootstrap_95": [
+            -0.016666,
+            0.023046
+          ]
+        }
+      }
+    }
+  },
+  "allparticipants_sensitivity": {
+    "source_rows": 43448,
+    "participants_with_any_trials": 385,
+    "excluded_incomplete_subjects": 0,
+    "columns": [
+      "Subject",
+      "Gender",
+      "Age",
+      "Color_test_correct",
+      "Training_correct",
+      "Testing_correct",
+      "Typed_response",
+      "Gleeb",
+      "Block",
+      "Number_of_target"
+    ],
+    "methods": "5-fold participant-disjoint, stratified by condition; fixed empirical shrinkage; predictions on held-out final test only; lower logloss/Brier better; bootstrap conditional on fitted predictions",
+    "all": {
+      "participants": 385,
+      "train_trials": 32340,
+      "test_trials": 4620,
+      "mean_train_accuracy": 0.602226,
+      "mean_test_accuracy": 0.666234,
+      "unseen_count_test_trials": 0,
+      "metrics": {
+        "condition": {
+          "logloss": 0.629046,
+          "brier": 0.21905
+        },
+        "history": {
+          "logloss": 0.588885,
+          "brier": 0.203324
+        },
+        "count": {
+          "logloss": 0.607836,
+          "brier": 0.211798
+        },
+        "history_count": {
+          "logloss": 0.571432,
+          "brier": 0.197296
+        },
+        "personal_count": {
+          "logloss": 0.557076,
+          "brier": 0.19113
+        }
+      },
+      "count_added_to_history": {
+        "paired_logloss_change": -0.017454,
+        "participant_bootstrap_95": [
+          -0.025745,
+          -0.009637
+        ]
+      },
+      "personal_count_added": {
+        "paired_logloss_change": -0.014356,
+        "participant_bootstrap_95": [
+          -0.021681,
+          -0.007456
+        ]
+      }
+    },
+    "numeric": {
+      "participants": 196,
+      "train_trials": 16464,
+      "test_trials": 2352,
+      "mean_train_accuracy": 0.62172,
+      "mean_test_accuracy": 0.680697,
+      "unseen_count_test_trials": 0,
+      "metrics": {
+        "condition": {
+          "logloss": 0.617356,
+          "brier": 0.213836
+        },
+        "history": {
+          "logloss": 0.56821,
+          "brier": 0.194851
+        },
+        "count": {
+          "logloss": 0.592477,
+          "brier": 0.205515
+        },
+        "history_count": {
+          "logloss": 0.545813,
+          "brier": 0.187575
+        },
+        "personal_count": {
+          "logloss": 0.519554,
+          "brier": 0.175569
+        }
+      },
+      "count_added_to_history": {
+        "paired_logloss_change": -0.022397,
+        "participant_bootstrap_95": [
+          -0.036011,
+          -0.009146
+        ]
+      },
+      "personal_count_added": {
+        "paired_logloss_change": -0.026259,
+        "participant_bootstrap_95": [
+          -0.036948,
+          -0.015898
+        ]
+      }
+    },
+    "by_condition": {
+      "atleastthree": {
+        "participants": 49,
+        "train_trials": 4116,
+        "test_trials": 588,
+        "mean_train_accuracy": 0.720117,
+        "mean_test_accuracy": 0.809524,
+        "unseen_count_test_trials": 0,
+        "metrics": {
+          "condition": {
+            "logloss": 0.490215,
+            "brier": 0.155218
+          },
+          "history": {
+            "logloss": 0.451583,
+            "brier": 0.144257
+          },
+          "count": {
+            "logloss": 0.406792,
+            "brier": 0.129831
+          },
+          "history_count": {
+            "logloss": 0.36115,
+            "brier": 0.114805
+          },
+          "personal_count": {
+            "logloss": 0.360722,
+            "brier": 0.112156
+          }
+        },
+        "count_added_to_history": {
+          "paired_logloss_change": -0.090433,
+          "participant_bootstrap_95": [
+            -0.124283,
+            -0.057179
+          ]
+        },
+        "personal_count_added": {
+          "paired_logloss_change": -0.000428,
+          "participant_bootstrap_95": [
+            -0.016256,
+            0.014361
+          ]
+        }
+      },
+      "atmosttwo": {
+        "participants": 50,
+        "train_trials": 4200,
+        "test_trials": 600,
+        "mean_train_accuracy": 0.630952,
+        "mean_test_accuracy": 0.656667,
+        "unseen_count_test_trials": 0,
+        "metrics": {
+          "condition": {
+            "logloss": 0.651012,
+            "brier": 0.228962
+          },
+          "history": {
+            "logloss": 0.576163,
+            "brier": 0.199322
+          },
+          "count": {
+            "logloss": 0.652077,
+            "brier": 0.228904
+          },
+          "history_count": {
+            "logloss": 0.586681,
+            "brier": 0.204765
+          },
+          "personal_count": {
+            "logloss": 0.546827,
+            "brier": 0.187884
+          }
+        },
+        "count_added_to_history": {
+          "paired_logloss_change": 0.010518,
+          "participant_bootstrap_95": [
+            -0.008009,
+            0.027096
+          ]
+        },
+        "personal_count_added": {
+          "paired_logloss_change": -0.039854,
+          "participant_bootstrap_95": [
+            -0.060762,
+            -0.019052
+          ]
+        }
+      },
+      "between3and6": {
+        "participants": 48,
+        "train_trials": 4032,
+        "test_trials": 576,
+        "mean_train_accuracy": 0.598462,
+        "mean_test_accuracy": 0.657986,
+        "unseen_count_test_trials": 0,
+        "metrics": {
+          "condition": {
+            "logloss": 0.644319,
+            "brier": 0.225924
+          },
+          "history": {
+            "logloss": 0.63173,
+            "brier": 0.219994
+          },
+          "count": {
+            "logloss": 0.621579,
+            "brier": 0.215632
+          },
+          "history_count": {
+            "logloss": 0.600772,
+            "brier": 0.206826
+          },
+          "personal_count": {
+            "logloss": 0.5547,
+            "brier": 0.187197
+          }
+        },
+        "count_added_to_history": {
+          "paired_logloss_change": -0.030959,
+          "participant_bootstrap_95": [
+            -0.055801,
+            -0.006463
+          ]
+        },
+        "personal_count_added": {
+          "paired_logloss_change": -0.046072,
+          "participant_bootstrap_95": [
+            -0.072726,
+            -0.0243
+          ]
+        }
+      },
+      "even_quant": {
+        "participants": 49,
+        "train_trials": 4116,
+        "test_trials": 588,
+        "mean_train_accuracy": 0.536686,
+        "mean_test_accuracy": 0.598639,
+        "unseen_count_test_trials": 0,
+        "metrics": {
+          "condition": {
+            "logloss": 0.683742,
+            "brier": 0.245178
+          },
+          "history": {
+            "logloss": 0.614497,
+            "brier": 0.216255
+          },
+          "count": {
+            "logloss": 0.688837,
+            "brier": 0.247423
+          },
+          "history_count": {
+            "logloss": 0.634936,
+            "brier": 0.223947
+          },
+          "personal_count": {
+            "logloss": 0.616127,
+            "brier": 0.215024
+          }
+        },
+        "count_added_to_history": {
+          "paired_logloss_change": 0.020438,
+          "participant_bootstrap_95": [
+            0.00364,
+            0.037772
+          ]
+        },
+        "personal_count_added": {
+          "paired_logloss_change": -0.018808,
+          "participant_bootstrap_95": [
+            -0.038928,
+            -0.000139
+          ]
+        }
+      },
+      "notall": {
+        "participants": 49,
+        "train_trials": 4116,
+        "test_trials": 588,
+        "mean_train_accuracy": 0.588192,
+        "mean_test_accuracy": 0.659864,
+        "unseen_count_test_trials": 0,
+        "metrics": {
+          "condition": {
+            "logloss": 0.65207,
+            "brier": 0.229292
+          },
+          "history": {
+            "logloss": 0.551169,
+            "brier": 0.189128
+          },
+          "count": {
+            "logloss": 0.658851,
+            "brier": 0.232283
+          },
+          "history_count": {
+            "logloss": 0.570488,
+            "brier": 0.195788
+          },
+          "personal_count": {
+            "logloss": 0.556415,
+            "brier": 0.190704
+          }
+        },
+        "count_added_to_history": {
+          "paired_logloss_change": 0.01932,
+          "participant_bootstrap_95": [
+            0.011098,
+            0.027437
+          ]
+        },
+        "personal_count_added": {
+          "paired_logloss_change": -0.014074,
+          "participant_bootstrap_95": [
+            -0.034004,
+            0.00473
+          ]
+        }
+      },
+      "notonly": {
+        "participants": 40,
+        "train_trials": 3360,
+        "test_trials": 480,
+        "mean_train_accuracy": 0.514583,
+        "mean_test_accuracy": 0.527083,
+        "unseen_count_test_trials": 0,
+        "metrics": {
+          "condition": {
+            "logloss": 0.69205,
+            "brier": 0.249451
+          },
+          "history": {
+            "logloss": 0.693725,
+            "brier": 0.250286
+          },
+          "count": {
+            "logloss": 0.692837,
+            "brier": 0.249846
+          },
+          "history_count": {
+            "logloss": 0.693887,
+            "brier": 0.250373
+          },
+          "personal_count": {
+            "logloss": 0.685934,
+            "brier": 0.246695
+          }
+        },
+        "count_added_to_history": {
+          "paired_logloss_change": 0.000161,
+          "participant_bootstrap_95": [
+            -0.003909,
+            0.004387
+          ]
+        },
+        "personal_count_added": {
+          "paired_logloss_change": -0.007953,
+          "participant_bootstrap_95": [
+            -0.033252,
+            0.01042
+          ]
+        }
+      },
+      "thefirstthree": {
+        "participants": 50,
+        "train_trials": 4200,
+        "test_trials": 600,
+        "mean_train_accuracy": 0.593571,
+        "mean_test_accuracy": 0.698333,
+        "unseen_count_test_trials": 0,
+        "metrics": {
+          "condition": {
+            "logloss": 0.613172,
+            "brier": 0.211044
+          },
+          "history": {
+            "logloss": 0.606746,
+            "brier": 0.208177
+          },
+          "count": {
+            "logloss": 0.586501,
+            "brier": 0.200416
+          },
+          "history_count": {
+            "logloss": 0.582874,
+            "brier": 0.198765
+          },
+          "personal_count": {
+            "logloss": 0.59075,
+            "brier": 0.203341
+          }
+        },
+        "count_added_to_history": {
+          "paired_logloss_change": -0.023872,
+          "participant_bootstrap_95": [
+            -0.042557,
+            -0.004371
+          ]
+        },
+        "personal_count_added": {
+          "paired_logloss_change": 0.007876,
+          "participant_bootstrap_95": [
+            -0.007389,
+            0.022474
+          ]
+        }
+      },
+      "thelastthree": {
+        "participants": 50,
+        "train_trials": 4200,
+        "test_trials": 600,
+        "mean_train_accuracy": 0.618333,
+        "mean_test_accuracy": 0.695,
+        "unseen_count_test_trials": 0,
+        "metrics": {
+          "condition": {
+            "logloss": 0.617778,
+            "brier": 0.213136
+          },
+          "history": {
+            "logloss": 0.605164,
+            "brier": 0.208026
+          },
+          "count": {
+            "logloss": 0.571384,
+            "brier": 0.197295
+          },
+          "history_count": {
+            "logloss": 0.563379,
+            "brier": 0.192944
+          },
+          "personal_count": {
+            "logloss": 0.568052,
+            "brier": 0.195885
+          }
+        },
+        "count_added_to_history": {
+          "paired_logloss_change": -0.041785,
+          "participant_bootstrap_95": [
+            -0.056314,
+            -0.027425
+          ]
+        },
+        "personal_count_added": {
+          "paired_logloss_change": 0.004673,
+          "participant_bootstrap_95": [
+            -0.013604,
+            0.022803
+          ]
+        }
+      }
+    }
+  }
+}

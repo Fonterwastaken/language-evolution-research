@@ -1,0 +1,6 @@
+{
+  "patterns": 254,
+  "conditional_mean_checks": 1792,
+  "status": "pass",
+  "arithmetic": "integer"
+}
