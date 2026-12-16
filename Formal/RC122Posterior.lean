@@ -16,7 +16,7 @@ noncomputable def kernel {G H : Type*} [Fintype G] [Fintype H] [AddCommGroup G]
   ∑ y, w (y-A x)*w (y-A x')/normalizer A w y
 
 def shift {G : Type*} [AddCommGroup G] (g : G) : G ≃ G :=
-  ⟨fun x => x+g,fun x => x-g,by intro x; abel,by intro x; abel⟩
+  ⟨fun x => x+g,fun x => x-g,by intro x; exact add_sub_cancel_right x g,by intro x; exact sub_add_cancel x g⟩
 
 theorem normalizer_shift {G H : Type*} [Fintype G] [AddCommGroup G]
     [AddCommGroup H] (A : G →+ H) (w : H → ℝ) (y : H) (g : G) :

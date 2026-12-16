@@ -9,16 +9,9 @@ open RC102 RC109
 -- The score gaps are 1/3 and the third price is 2/3+d, 0<d ≤ 1/6.
 noncomputable def pos (d : ℝ) (t x : ℕ) : ℝ :=
   if t=1 then
-    match x with
-    | 1 => 1/6
-    | 2 => 1/2
-    | 3 => 5/3
-    | _ => 0
+    if x=1 then 1/6 else if x=2 then 1/2 else if x=3 then 5/3 else 0
   else if t=3 then
-    match x with
-    | 2 => 1/6
-    | 3 => 1
-    | _ => 0
+    if x=2 then 1/6 else if x=3 then 1 else 0
   else if x=3 then 2/3-2*d else 0
 
 noncomputable def neg (r d : ℝ) (t x : ℕ) : ℝ :=
