@@ -44,10 +44,14 @@ jobs:
           cat lake-manifest.json
           lake exe cache get
       - name: Build formal project
+        id: formal_build
         shell: bash
         run: |
           set -euo pipefail
           lake build 2>&1 | tee lean-build.log
+      - name: Audit successful modules after a failed aggregate build
+        if: failure() && steps.formal_build.outcome == 'failure'
+        run: python3 scripts/audit_partial_modules.py
       - name: Audit axiom dependencies
         shell: bash
         run: |
@@ -65,3 +69,4 @@ jobs:
             lean-build.log
             lake-manifest.json
             checkout-commit.log
+            partial-audit.json

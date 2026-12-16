@@ -46,3 +46,4 @@ import Formal.RC136Syndrome
 import Formal.RC139CountLaw
 import Formal.RC140ImageMultiplier
 import Formal.RC141RawCatalogue
+import Formal.RC145RawFeasible

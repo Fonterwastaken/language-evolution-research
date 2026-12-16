@@ -277,6 +277,10 @@ import Formal
 #print axioms RC140.actual_image_multiplier
 #print axioms RC141.raw_pairs_check
 #print axioms RC141.raw_partition_covered
+#print axioms RC145.reverse_inventory
+#print axioms RC145.raw_policy_covered
+#print axioms RC145.raw_feasible_iff
+#print axioms RC145.exact_raw_frontier
 #print axioms RC103.trueMass_order
 #print axioms RC103.complement_mass
 #print axioms RC103.labelledTV_nested
