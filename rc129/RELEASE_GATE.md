@@ -10,7 +10,7 @@ The three consolidated RC118 manuscripts and RC119/122/124/125 supplements are r
 | Paper 03 full all-budget frontier | RC119 analytic proof and 14,410 configuration integer regression; candidate RC122 IsLeast | exact-commit CI, general trace reduction |
 | Paper 03 balanced storage and seed equivalence | analytical proof, candidate RC118/125 Lean | actual build and recursive trace normalization/architecture proof |
 | OSF secondary analysis and model competition | corrected raw-byte replay confirmed, 372/395 participants | no causal channel identification; no claimed theory superiority |
-| Pilot | synthetic offline state-machine and QA only | institutional approval, participant interface, secure deployment, final block randomization analysis, human data |
+| Pilot | synthetic offline state-machine and QA only | institutional approval, participant interface, secure deployment, independent review of the blocked analysis, human data |
 
 The latest independently verified Lean checkpoint remains 49749245517 (263 main and 8 bridge declarations). RC118 build 49752988680 failed in RC118Storage (rewrite and parser). RC122 repairs committed; the subsequent and RC124/125 workflows were queued during this review. A queued job is not a successful proof. Do not increase the number of unverified declarations indefinitely. Verify exact build and audit logs, fix actual compiler errors, preserve SHA-256 integrity and no proof escapes.
 

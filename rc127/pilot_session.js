@@ -4,8 +4,8 @@ function createStudy(randomInt,makeId){
  function shuffle(xs){let a=xs.slice();for(let j=a.length-1;j>0;j--){let i=randomInt(j+1);[a[j],a[i]]=[a[i],a[j]]}return a;}
  // Complete blocks of eight target×order×arm assignments. A real study needs
  // concealed server-controlled enrollment and durable, transactional allocation.
- let block=[];
- function alloc(){if(!block.length)block=shuffle(Array.from({length:8},(_,i)=>({arm:i&1,target:(i>>1)&1,order:i>>2})));return block.pop()}
+ let block=[],blockId=0;
+ function alloc(){if(!block.length){blockId++;block=shuffle(Array.from({length:8},(_,i)=>({arm:i&1,target:(i>>1)&1,order:i>>2,block:blockId})));}return block.pop()}
  function draw(s){let k=1+randomInt(4),v=randomInt(16),z=0,Q=matrices[s.arm][k-1];while(v>=Q[z])v-=Q[z++];let cues=[z&1,z>>1];if(s.order)cues.reverse();return {k,cues,label:truth(s.target,k)};}
  function build(s){
   const familiarization=Array.from({length:24},()=>{let x=draw(s);return {phase:"familiarization",dots:shuffle(Array.from({length:5},(_,i)=>+(i<x.k))),cues:x.cues}});
@@ -36,7 +36,7 @@ function createStudy(randomInt,makeId){
  }
  function withdraw(id){let s=get(id);s.withdrawn=true;s.trials=[];s.observed=0;s.correct=0;return {id,done:true}}
  // Researcher-only function. Never expose this over a participant-facing endpoint.
- function aggregates(){return [...sessions.values()].map(({id,arm,target,order,observed,correct})=>({id,arm,target,order,observed,correct}))}
+ function aggregates(){return [...sessions.values()].map(({id,arm,target,order,block,observed,correct})=>({id,arm,target,order,block,observed,correct}))}
  return {start,next,view:id=>view(get(id)),withdraw,aggregates};
 }
 function qa(){
@@ -50,7 +50,7 @@ function qa(){
   assert(rejects(()=>study.next(sid,-1,null)),"stale request accepted");
   let phase=[0,0,0];
   while(!t.done){
-   assert(!["arm","target","order","truth","conflict","answer_key","trials","seed"].some(k=>k in t),"key leak");
+   assert(!["arm","target","order","truth","conflict","answer_key","trials","seed","block"].some(k=>k in t),"key leak");
    assert(Object.keys(t).sort().join(",")===(t.phase==="familiarization"?"cues,dots,id,index,phase":t.phase==="acquisition"?"cues,example_label,id,index,phase":"dots,id,index,phase"),"payload whitelist");
    let prev=t.index,p=t.phase;phase[["familiarization","acquisition","test"].indexOf(p)]++;
    let response=p==="test"?rand(2):null;t=study.next(sid,prev,response);

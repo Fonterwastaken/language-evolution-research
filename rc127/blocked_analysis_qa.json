@@ -1,0 +1,54 @@
+{
+  "status": "pass",
+  "tests": 4,
+  "strong": {
+    "status": "complete",
+    "blocks": 4,
+    "participants": 32,
+    "primary_estimate": 0.25,
+    "neyman_se": 0,
+    "normal_95": [
+      0.25,
+      0.25
+    ],
+    "randomization_p": 0.000030517578125,
+    "randomization": "conditional arm flips within block × target × order pairs",
+    "permutations": 65536,
+    "exact": true,
+    "missingness_bounds": {
+      "lower": 0.25,
+      "upper": 0.25
+    }
+  },
+  "null": {
+    "status": "complete",
+    "blocks": 4,
+    "participants": 32,
+    "primary_estimate": 0,
+    "neyman_se": 0,
+    "normal_95": [
+      0,
+      0
+    ],
+    "randomization_p": 1,
+    "randomization": "conditional arm flips within block × target × order pairs",
+    "permutations": 65536,
+    "exact": true,
+    "missingness_bounds": {
+      "lower": 0,
+      "upper": 0
+    }
+  },
+  "missing": {
+    "status": "incomplete_outcomes",
+    "blocks": 4,
+    "participants": 32,
+    "missingness_bounds": {
+      "lower": 0.21875,
+      "upper": 0.28125
+    },
+    "primary_estimate": null,
+    "randomization_p": null
+  },
+  "scope": "Synthetic exact permutation fixtures, no human data"
+}
