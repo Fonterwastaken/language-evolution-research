@@ -12,3 +12,5 @@ import Formal.Paradigm
 import Formal.Review
 
 import Formal.ReviewClosure
+
+import Formal.Coupling

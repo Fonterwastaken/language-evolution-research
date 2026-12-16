@@ -34,6 +34,14 @@ import Formal
 #print axioms LinguisticsRC97.clipping_bound
 #print axioms LinguisticsRC97.harmonic_crossing
 #print axioms LinguisticsRC97.pair_error_lower
+#print axioms RC105.joint_frechet
+#print axioms RC105.joint_mass_sum
+#print axioms RC105.joint_mass_marginals
+#print axioms RC105.interval_sum_iff
+#print axioms RC105.joint_posterior_iff
+#print axioms RC105.joint_prior_columns
+#print axioms RC105.bsc_interval
+#print axioms RC105.collision_coeff_order
 #print axioms RC102.legal_tree_mem
 #print axioms RC102.mem_legal_tree
 #print axioms RC102.legal_policy_stats

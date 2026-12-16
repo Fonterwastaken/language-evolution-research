@@ -1,0 +1,42 @@
+{
+  "feasible_BSC_fixtures": 2303,
+  "infeasible_BSC_fixtures": 4496,
+  "arbitrary_channel_fixtures": 400,
+  "example_ranges": [
+    {
+      "rho": "-1",
+      "d_range": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "rho": "-1/2",
+      "d_range": [
+        "1/2",
+        "1"
+      ]
+    },
+    {
+      "rho": "0",
+      "d_range": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "rho": "1/2",
+      "d_range": [
+        "0",
+        "1/2"
+      ]
+    },
+    {
+      "rho": "1",
+      "d_range": [
+        "0",
+        "0"
+      ]
+    }
+  ]
+}

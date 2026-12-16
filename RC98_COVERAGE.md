@@ -67,3 +67,7 @@ P1: exact finite product likelihood overlap for full deterministic truth-labelle
 
 ## RC104 observed compiler record
 137 declarations audited, 129 project + 8 RC101; see VERIFICATION_RC104.md. The RC104 encoded finite results above passed. The unmechanized general results and priority, independent review and empirical gates remain open.
+
+## RC105
+
+Two-label posterior coupling is reduced exactly to Fréchet bounds and a finite transportation LP; BSC interval and score envelope are proved in rc105/RESEARCH_RC105.md. Formal/Coupling.lean encodes joint mass feasibility and interval/column identities plus BSC algebra. General N dependent-label feasibility and full Walsh/coding proofs remain incomplete. The 1/12 extremality check covers all low-fee normalized four-scene policies and balanced pairs; enumeration bound is not yet mechanically proved.

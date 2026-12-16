@@ -179,3 +179,7 @@ The RC102 four-scene phase certificate remains valid for its specified finite no
 # RC104 — finite-law robustness and strict gap
 
 For a fixed loss in [0,B] and two finite laws P,Q of equal mass, the expectation discrepancy is at most B TV(P,Q), by centering at B/2. It is sharp. A uniform ε perturbation of all admissible policy costs preserves strict exclusion of an architecture whose reference gap exceeds 2ε. This is the formal finite-law component of the perturbation corollary; arbitrary price-law existence, repeated/noisy query policy classes and the linguistic interpretation remain separate. See [RC104](rc104/RESEARCH_RC104.md) §C.
+
+## RC105 independent finite audit
+
+[RC105 §C](rc105/RESEARCH_RC105.md) independently enumerates every normalized low-fee four-scene policy and all balanced label pairs, establishing the joint witness gap 1/12 as maximal in that class. It does not claim optimality across arbitrary scene/price laws or randomized latent policies.

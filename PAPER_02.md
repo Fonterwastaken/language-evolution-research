@@ -201,3 +201,7 @@ For two paradigm cells with known finite joint prior, noiseless observation, ind
 # RC104 — discovering versus using paradigm dependencies
 
 A fair hidden class H controls the correlation ±ρ of two individually fair binary forms. With joint inclusion c, posterior class transmission has nonconstant eigenvalue cρ² and t-step return [1+(cρ²)^t]/2. In contrast, with the dependence known, RC103's target-feature correlation is p+(q−c)ρ². The opposite overlap effects arise for different hidden states and estimands. These are separate experimental arms, not opposing predictions for the same learner. This responds to the need to distinguish evidence for a dependency from evidence about a form once the dependency is known. See [RC104](rc104/RESEARCH_RC104.md) §B. No new human data; the model uses familiar Bayesian calculations.
+
+## RC105 matched posterior coupling
+
+See [RC105 §B](rc105/RESEARCH_RC105.md) for the exact equal-strength two-label kernel eigenvalue θ²d and all-horizon return extrema under a fixed joint label law. This is a two-label result, not a general spectral theorem.

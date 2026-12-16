@@ -166,3 +166,7 @@ The one-trial nested-label invariance in RC103 does not extend to repeated trial
 ## Independent semantic diagnostic
 
 RC104 evaluates English CommitmentBank projection ratings on 733 complete items, holding out verb identities. Given factivity and embedding strongly predict ratings, and a context rating adds modest accuracy, with a negative leave-genre-out contrast on WSJ. This is not a Polish NLI replication or acquisition experiment. See [methods and results](rc104/EMPIRICAL_COMMITMENTBANK.md).
+
+## RC105 two-label sharp fixed-signal extension
+
+See [RC105 §§A–B](rc105/RESEARCH_RC105.md) for a necessary and sufficient common-channel posterior coupling criterion, attainable fixed-BSC score envelope (including unequal strengths) and exact equal-strength all-horizon Bayes risk. This follows from classical posterior splitting and Fréchet inequalities; no foundational priority claim.

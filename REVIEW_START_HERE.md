@@ -22,3 +22,7 @@ Read [RC104 proof supplement](rc104/RESEARCH_RC104.md) and [review decision matr
 The smallest self-contained joint result for review is [Matched task utility does not identify a meaning-learning experiment](rc104/JOINT_THEOREM_REVIEW.md). The [English speaker-commitment diagnostic](rc104/EMPIRICAL_COMMITMENTBANK.md) is exploratory and complete-case only.
 
 **Observed RC104 verification:** [137 audited declarations and five successful workflows](VERIFICATION_RC104.md). Run `python rc104/verify.py` for the new rational checks. The archived evidence supports the named finite results; it does not certify every general prose theorem.
+
+## RC105 technical extension
+
+[Sharp two-label envelope and independent extremality audit](rc105/RESEARCH_RC105.md): compare the conditional two-label theorem with classical splitting/Fréchet and information design results; do not infer worldwide priority.
