@@ -66,3 +66,7 @@ Start with [claim-level coverage](rc107/FORMAL_CLOSURE.md), [exact compiler evid
 ## RC110 general closure
 
 [RC109 certified base and RC110 proof supplement](rc110/THEOREMS_RC110.md), [rational regression](rc110/verify.py), and `Formal/ZRC110.lean`. RC109: 255 declarations (247 main + 8 bridge) audited at commit `9be62a707ff7a8232c4689db82b5aa39a5b5f527d918b1e4b26d821c29751f51`, [Lean run](https://github.com/Fonterwastaken/language-evolution-research/actions/runs/49733711629). RC110 adds visible-query hidden-seed robustness and sharp unequal-error retention ranges. Candidate formal statements require the new CI result. No independent review, worldwide priority or human validation claimed.
+
+## RC111–RC115 synthesis checkpoint
+
+[Actual Bayes kernel, zero-fee all-optima architecture, constructive continuous duality, duplicate-class learning floor and binary bridge](rc115/THEOREMS_RC111_115.md). [Exact independent regression](rc115/verify.py). `Formal/ZZRC115.lean` is a candidate pending exact CI; human evidence and independent priority remain open.

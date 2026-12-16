@@ -197,3 +197,8 @@ The [RC108 theorem](rc108/THEOREMS_RC108.md) identifies the minimal information 
 ## RC109 — exact fixed-dictionary feasible region
 
 The [new general variational result](rc109/THEOREMS_RC109.md) characterizes the achievable cost/semantic-TV region for each finite reusable Boolean dictionary with public independent tree randomization. The finite-price region is a weighted Minkowski sum of convex hulls; with bounded arbitrary price laws it is compact, and the exact constrained frontier is the supremum of the integrated finite-tree Lagrangian. Taking the best over fixed dictionaries need not preserve convexity. A four-scene example with p=(1,1,1,2)/5 and two meanings of common base rate 2/5 gives the exact discontinuous frontier V(B)=8/15−12B for B<1/90, and max(0,2/5−12B) thereafter. It is attained by mixtures within two explicit dictionaries; inventory mixtures are excluded. This resolves exact attainment/nonattainment in a nontrivial instance, not a closed-form frontier for all inventory sizes. The general simultaneous task/privacy cut-budget separation is proved for any number of positive-mass ordered scenes. Full measure-theoretic Lean integration and the earlier general all-optima architecture phase remain distinct obligations.
+
+
+## RC111–RC115 extension
+
+RC112–115: every zero-fee optimal inventory partitions scores into min(n,2^m) nonempty intervals under full adjacent-gap coverage; positive-budget fixed-inventory frontiers have a finite active-face classification, and continuous-price strong duality admits a constructive two-selector proof. Full proof, precise assumptions, remaining formal obligations: [RC111–RC115 supplement](rc115/THEOREMS_RC111_115.md). No independent priority or new human evidence.

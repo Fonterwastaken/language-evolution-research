@@ -184,3 +184,8 @@ The [new general theorem](rc108/THEOREMS_RC108.md) gives a sharp TV–gross-deci
 ## RC109 — bounded dictionary obstruction
 
 The unrestricted RC108 frontier need not be attainable with a fixed two-predicate inventory. The [weighted exact counterexample and general cut theorem](rc109/THEOREMS_RC109.md) show that the full visible transcript can contain strictly more information about a hidden meaning than the task's action; even the attainable TV/regret frontier can be discontinuous as the budget permits a different fixed dictionary. Simultaneous equality for every pair of meanings requires a root predicate for every nontrivial cut. The result requires public tree-choice randomization (or deterministic trees), independent price and positive scene masses; no statement about arbitrary hidden-randomness channels or human acquisition. The fixed-finite-hypothesis multiway error exponent follows from standard pairwise Chernoff theory; finite-sample error still depends on higher-order geometry.
+
+
+## RC111–RC115 extension
+
+RC114–115: identical-law hypothesis classes give an irreducible Bayes error 1−Σ_C max_{i∈C}π_i, with exponentially decaying excess. In the shared fair binary experiment, MAP error is (1−V)/2 and posterior-sampling retention is between V² and V. Full proof, precise assumptions, remaining formal obligations: [RC111–RC115 supplement](rc115/THEOREMS_RC111_115.md). No independent priority or new human evidence.

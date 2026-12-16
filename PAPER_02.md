@@ -221,3 +221,8 @@ The new [task-action frontier](rc108/THEOREMS_RC108.md) constrains the one-shot 
 ## RC109 — syndrome-conditioned noise spectrum
 
 For an arbitrary linear measurement map A over a finite field and independent additive noise with potentially correlated coordinates, the uniform-prior posterior kernel is a convolution. Modes outside row(A) vanish; for a mode Aᵀv the eigenvalue is the average, over noise cosets C modulo im(A), of the squared modulus of its conditional character moment. This corrects the unconditional product formula for dependent measurement rows. The [full derivation](rc109/THEOREMS_RC109.md) includes representative independence and exact tests of 784 matrices in GF(2) and GF(3). A repeated-bit example with identical 75% per-report accuracy gives eigenvalues 1/4, 2/5 and 1/2. For three or more suitably correlated reports even perfect recovery is possible; the parity construction is classical and is not a new coding theorem. No new human data. The full finite-field Bayes-to-spectrum bridge is analytic; inspect the RC109 Lean evidence for the precisely encoded Walsh and character results.
+
+
+## RC111–RC115 extension
+
+RC111–115: the actual uniform-prior Bayes kernel is translation invariant for arbitrary finite abelian group homomorphisms with independent additive noise. The syndrome-character formula extends beyond prime fields; the binary shared-experiment bridge bounds retention by TV squared and TV. Full proof, precise assumptions, remaining formal obligations: [RC111–RC115 supplement](rc115/THEOREMS_RC111_115.md). No independent priority or new human evidence.
