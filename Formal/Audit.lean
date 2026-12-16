@@ -180,6 +180,11 @@ import Formal
 #print axioms RC112.balanced_prevalence
 #print axioms RC112.balanced_label_range
 #print axioms RC112.prod_union_bound
+#print axioms RC115.normalized
+#print axioms RC115.fair_meanings
+#print axioms RC115.swap_involution
+#print axioms RC115.exact_matching
+#print axioms RC115.exact_distinguishability
 #print axioms RC103.trueMass_order
 #print axioms RC103.complement_mass
 #print axioms RC103.labelledTV_nested

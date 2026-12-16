@@ -1,0 +1,78 @@
+name: RC112–117 review readiness
+on:
+  push:
+    branches: [rc112-117-review-readiness]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  mathematics:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout exact commit (SHA-1 or SHA-256)
+        shell: bash
+        run: |
+          set -euo pipefail
+          case "${#GITHUB_SHA}" in
+            40) format=sha1 ;;
+            64) format=sha256 ;;
+            *) echo "Unsupported commit hash format" >&2; exit 1 ;;
+          esac
+          git init --object-format="$format" .
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          if ! git fetch --no-tags --depth=1 origin "$GITHUB_SHA"; then
+            git fetch --no-tags --depth=1 origin "$GITHUB_REF"
+          fi
+          git checkout --detach FETCH_HEAD
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          git rev-parse HEAD | tee checkout-commit.log
+          echo "Checked-out commit: $(git rev-parse HEAD)" >> "$GITHUB_STEP_SUMMARY"
+      - name: Check manifest
+        run: sha256sum -c SHA256SUMS.txt
+      - name: Exact combinatorial and quantifier design certificates
+        run: |
+          node rc112/geometry.js > /tmp/geometry.json
+          diff -u rc112/geometry_results.json /tmp/geometry.json
+          node rc112/quantifier_design.js > /tmp/quantifier_design.json
+          diff -u rc112/quantifier_design_results.json /tmp/quantifier_design.json
+          node rc112/stimulus_generator.js > /tmp/synthetic_stimuli.json
+          node rc111/verify_cut_realization.js > /tmp/cut_actual.json
+          diff -u rc111/cut_results.json /tmp/cut_actual.json
+          node rc111/verify_robust.js > /tmp/robust_actual.json
+          diff -u rc111/robust_results.json /tmp/robust_actual.json
+  empirical:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout exact commit (SHA-1 or SHA-256)
+        shell: bash
+        run: |
+          set -euo pipefail
+          case "${#GITHUB_SHA}" in
+            40) format=sha1 ;;
+            64) format=sha256 ;;
+            *) echo "Unsupported commit hash format" >&2; exit 1 ;;
+          esac
+          git init --object-format="$format" .
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          if ! git fetch --no-tags --depth=1 origin "$GITHUB_SHA"; then
+            git fetch --no-tags --depth=1 origin "$GITHUB_REF"
+          fi
+          git checkout --detach FETCH_HEAD
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          git rev-parse HEAD | tee checkout-commit.log
+          echo "Checked-out commit: $(git rev-parse HEAD)" >> "$GITHUB_STEP_SUMMARY"
+      - name: Raw-byte pinned OSF replay (corrected and competing models)
+        run: |
+          curl --fail --location --retry 2 --max-time 120 'https://osf.io/download/upjta/' -o /tmp/data.csv
+          curl --fail --location --retry 2 --max-time 120 'https://osf.io/download/wvjdc/' -o /tmp/data_allparticipants.csv
+          node rc112/quantifier_reanalysis_corrected.js /tmp/data.csv /tmp/data_allparticipants.csv > /tmp/corrected.json
+          diff -u rc112/quantifier_corrected_results.json /tmp/corrected.json
+          node rc112/competing_response_models.js /tmp/data.csv /tmp/data_allparticipants.csv > /tmp/competition.json
+          node -e 'const a=require("/tmp/competition.json"),b=require("./rc112/competition_results.json");function eq(x,y){if(typeof x==="number"&&typeof y==="number")return Math.abs(x-y)<1e-10;if(x===y)return true;if(!x||!y||typeof x!=="object"||typeof y!=="object")return false;return Object.keys(x).length===Object.keys(y).length&&Object.keys(x).every(k=>eq(x[k],y[k]));}if(!eq(a,b))throw Error("Raw-byte competitor replay differs");console.log("Pinned raw-byte reanalysis and competition reproduced");'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rc112-aggregate-results
+          path: |
+            /tmp/corrected.json
+            /tmp/competition.json

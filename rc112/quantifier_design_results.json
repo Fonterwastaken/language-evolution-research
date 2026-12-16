@@ -1,0 +1,136 @@
+{
+  "status": "pass",
+  "scenes": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "truth_tables": [
+    [
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      1,
+      0
+    ]
+  ],
+  "channel_denominator": 16,
+  "same_matrix": [
+    [
+      4,
+      4,
+      4,
+      4
+    ],
+    [
+      0,
+      8,
+      0,
+      8
+    ],
+    [
+      4,
+      4,
+      4,
+      4
+    ],
+    [
+      8,
+      0,
+      8,
+      0
+    ]
+  ],
+  "separated_matrix": [
+    [
+      3,
+      9,
+      1,
+      3
+    ],
+    [
+      1,
+      3,
+      3,
+      9
+    ],
+    [
+      3,
+      1,
+      9,
+      3
+    ],
+    [
+      9,
+      3,
+      3,
+      1
+    ]
+  ],
+  "joint_l1_denominator": 128,
+  "l1_numerators": [
+    0,
+    32
+  ],
+  "bayes_numerators": [
+    64,
+    80
+  ],
+  "benchmarks": [
+    {
+      "trials": 1,
+      "accuracy_numerator": "10",
+      "accuracy_denominator": "16",
+      "separated_accuracy": 0.625,
+      "same_accuracy": 0.5
+    },
+    {
+      "trials": 4,
+      "accuracy_numerator": "6256",
+      "accuracy_denominator": "8192",
+      "separated_accuracy": 0.763671875,
+      "same_accuracy": 0.5
+    },
+    {
+      "trials": 8,
+      "accuracy_numerator": "28505824",
+      "accuracy_denominator": "33554432",
+      "separated_accuracy": 0.8495397567749023,
+      "same_accuracy": 0.5
+    },
+    {
+      "trials": 12,
+      "accuracy_numerator": "123527372320",
+      "accuracy_denominator": "137438953472",
+      "separated_accuracy": 0.898779925191775,
+      "same_accuracy": 0.5
+    },
+    {
+      "trials": 16,
+      "accuracy_numerator": "523578120619456",
+      "accuracy_denominator": "562949953421312",
+      "separated_accuracy": 0.9300615755227,
+      "same_accuracy": 0.5
+    },
+    {
+      "trials": 24,
+      "accuracy_numerator": "9115296202409322350656",
+      "accuracy_denominator": "9444732965739290427392",
+      "separated_accuracy": 0.9651195259278375,
+      "same_accuracy": 0.5
+    },
+    {
+      "trials": 32,
+      "accuracy_numerator": "155605590090327178172334173056",
+      "accuracy_denominator": "158456325028528675187087900672",
+      "separated_accuracy": 0.9820093332488417,
+      "same_accuracy": 0.5
+    }
+  ]
+}
