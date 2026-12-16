@@ -68,3 +68,6 @@ Start with [claim-level coverage](rc107/FORMAL_CLOSURE.md), [exact compiler evid
 
 ## RC175–176 — independent review package
 [Claim scope](rc175/CLAIM_SCOPE.md), [three short mathematical review targets](rc175/REVIEW_BRIEFS.md), [one-page Polish research question](rc175/PROBLEM_GAP_SOLUTION_PL.md), and [bounded literature comparison](rc176/PRIORITY_COMPARISON.md). The 449+8 certificate is unchanged. No external review or preprint submission has been completed.
+
+## RC179 — response to external criticism
+[Mathematical corrections and counterexamples](rc179/RESPONSE_AND_PROOFS.md), [accessible Polish four-scene note](rc179/REVIEW_NOTE_PL.md), [two experiment designs](rc179/EXPERIMENTS.md). The 449+8 Lean library is unchanged. This checkpoint does not claim that linguistic universals are explained or that the reviewers endorse the work.

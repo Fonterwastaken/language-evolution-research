@@ -165,3 +165,6 @@ Fixed baseline RC161: [all 397 main and 8 bridge declarations audited](https://g
 **Frozen-library verification update (RC174):** the exact RC172 build passed all 449 main declarations and 8 RC101 bridges, including every RC166 actual-unit theorem. See [final certificate](rc174/FINAL_LEAN_CERTIFICATE.md). This certifies the encoded library, not the remaining analytical extensions, priority or empirical linguistic conclusions.
 
 **RC175 review scope:** see [claim-to-proof mapping and analytical bridges](rc175/CLAIM_SCOPE.md), [short review targets](rc175/REVIEW_BRIEFS.md), and [bounded literature comparison](rc176/PRIORITY_COMPARISON.md). The exact frozen Lean certificate remains unchanged. This draft is for independent critique, not an announcement of priority or a complete theory of language evolution.
+
+## RC179 — external criticism and narrowed interpretation
+See [response and proofs](rc179/RESPONSE_AND_PROOFS.md), [four-scene example in Polish](rc179/REVIEW_NOTE_PL.md), and [experimental designs](rc179/EXPERIMENTS.md). New exact computations and analytical arguments are separate from the frozen Lean certificate; neither novelty nor human explanation has been established. The quantifier acquisition and decision architecture claims must not be conflated.

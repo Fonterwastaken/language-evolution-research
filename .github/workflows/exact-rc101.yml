@@ -82,3 +82,5 @@ jobs:
           diff -u rc169/results.json rc169_actual.json
           node rc173/check_all_budgets.js > rc173_actual.json
           diff -u rc173/results.json rc173_actual.json
+          node rc179/check_response.js > rc179_actual.json
+          diff -u rc179/results.json rc179_actual.json
