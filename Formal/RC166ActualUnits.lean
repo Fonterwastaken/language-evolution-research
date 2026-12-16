@@ -37,6 +37,15 @@ theorem margins_unit (r d : ℝ) (t x : ℕ) (hd : 0≤d) (hd' : d≤1/6)
   constructor <;> rcases ht with h|h|h <;> subst t <;> interval_cases x <;>
     norm_num [positiveMargin,negativeMargin,sceneMass,sceneScore,price,pos,neg] <;>
     (try simp (disch := linarith) only [max_eq_left,max_eq_right]) <;> ring
+  · exact Or.inr (by linarith)
+  · linarith
+  · exact hd
+  · rw [max_eq_left (by linarith : 0 ≤ (1:ℝ)/3-d)]
+    ring
+  · exact Or.inl (by linarith)
+  · exact max_eq_left (by linarith)
+  · exact hd
+  · linarith
 
 theorem margins_scaled (q r d : ℝ) (t x : ℕ) (hd : 0≤d) (hd' : d≤1/6)
     (ht : t=1 ∨ t=3 ∨ t=5) (hx : x≤3) :
@@ -207,6 +216,6 @@ theorem exact_actual_frontier (q d g w1 w2 w3 B : ℝ)
     exact actual_feasible_iff q ((1-4*q)/q) d w1 w2 w3 B V hq (le_of_lt hd) hd'
   rw [he]
   exact RC163.physical_frontier ((1-4*q)/q) d g w1 w2 w3 B q hr hd hd' hg hge
-    hw1 hw2 hw3 hw13 hw23 hB
+    hw1 hw2 hw3 hw13 hw23 hB hq
 
 end RC166
