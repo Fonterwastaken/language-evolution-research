@@ -105,6 +105,8 @@ import Formal
 #print axioms RC108Feasibility.posterior_lp_iff
 #print axioms RC108Feasibility.perturb_feasible
 #print axioms RC108Feasibility.positive_signal
+#print axioms RC108Feasibility.centered_witnesses
+#print axioms RC108Feasibility.positive_feasibility_iff
 #print axioms RC107Horizon.overlap_scale
 #print axioms RC107Horizon.overlap_add
 #print axioms RC107Horizon.overlap_sum

@@ -62,3 +62,5 @@ jobs:
           diff -u rc106/blackwell_catalogue_results.json rc106_blackwell_actual.json
           python3 rc108/exact_frontier.py > rc108_frontier_actual.json
           diff -u rc108/exact_frontier_results.json rc108_frontier_actual.json
+          python3 rc108/amplification.py > rc108_amplification_actual.json
+          diff -u rc108/amplification_results.json rc108_amplification_actual.json

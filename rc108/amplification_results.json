@@ -1,0 +1,31 @@
+{
+  "exact_prior_noise_horizon_comparisons": 120,
+  "noiseless_n30_error_A": "931322574615478515625/442147839441466715799552",
+  "noiseless_n30_error_B": "536870912/205891132094649",
+  "independent_copy_illustration": [
+    {
+      "copies": 100,
+      "trials_per_copy": 30,
+      "A_all_correct": 0.809888932,
+      "B_all_correct": 0.999739279
+    },
+    {
+      "copies": 1000,
+      "trials_per_copy": 30,
+      "A_all_correct": 0.121410051,
+      "B_all_correct": 0.997395846
+    },
+    {
+      "copies": 10000,
+      "trials_per_copy": 30,
+      "A_all_correct": 1e-09,
+      "B_all_correct": 0.974261521
+    },
+    {
+      "copies": 100000,
+      "trials_per_copy": 30,
+      "A_all_correct": 0.0,
+      "B_all_correct": 0.77046959
+    }
+  ]
+}

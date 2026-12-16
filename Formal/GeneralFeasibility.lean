@@ -107,8 +107,8 @@ theorem positive_signal {X Y : Type*} [Fintype X] [Fintype Y] (k : Y → X → �
   have h1 : 0 < 1+M := by linarith
   refine ⟨1/(1+M),by positivity,?_⟩
   intro y x
-  have hx : |k y x| ≤ ∑ z, |k y z| := Finset.single_le_sum (fun _ _ => abs_nonneg _) (Finset.mem_univ x)
-  have hy : (∑ z, |k y z|) ≤ M := Finset.single_le_sum (fun _ _ => Finset.sum_nonneg (fun _ _ => abs_nonneg _)) (Finset.mem_univ y)
+  have hx : |k y x| ≤ ∑ z, |k y z| := Finset.single_le_sum (f:=fun z => |k y z|) (fun _ _ => abs_nonneg _) (Finset.mem_univ x)
+  have hy : (∑ z, |k y z|) ≤ M := Finset.single_le_sum (f:=fun z => ∑ x, |k z x|) (fun _ _ => Finset.sum_nonneg (fun _ _ => abs_nonneg _)) (Finset.mem_univ y)
   have hk := le_trans hx hy
   have hn := neg_abs_le (k y x)
   have hle : -(1+M) ≤ k y x := by linarith
@@ -118,5 +118,92 @@ theorem positive_signal {X Y : Type*} [Fintype X] [Fintype Y] (k : Y → X → �
   have he : 1/(1+M)*k y x=k y x/(1+M) := by ring
   rw [he]
   linarith
+
+-- Center arbitrary linear moment witnesses without changing the target moments.
+-- This is the linear-range criterion underlying Paper 01, expressed directly
+-- through finite expectation rather than assuming a Moore-Penrose inverse.
+theorem centered_witnesses {X Y I : Type*} [Fintype X] [Fintype Y]
+    (p : X → ℝ) (w : Y → ℝ) (f : X → I → ℝ) (v : Y → I → ℝ) (g : Y → X → ℝ)
+    (hp1 : ∑ x, p x=1) (hw1 : ∑ y, w y=1) (hf : ∀ i, ∑ x, p x*f x i=0)
+    (hv : ∀ i, ∑ y, w y*v y i=0) (hg : ∀ y i, ∑ x, p x*g y x*f x i=v y i) :
+    ∃ k : Y → X → ℝ, (∀ y, ∑ x, p x*k y x=0) ∧ (∀ x, ∑ y, w y*k y x=0) ∧
+      (∀ y i, ∑ x, p x*k y x*f x i=v y i) := by
+  let g' : Y → X → ℝ := fun y x => g y x-∑ z, p z*g y z
+  have hmean (y : Y) : ∑ x, p x*g' y x=0 := by
+    simp only [g',mul_sub,Finset.sum_sub_distrib,← Finset.sum_mul,hp1,one_mul,sub_self]
+  have hmoment (y : Y) (i : I) : ∑ x, p x*g' y x*f x i=v y i := by
+    calc
+      _ = ∑ x, (p x*g y x*f x i-(p x*f x i)*(∑ z, p z*g y z)) := by
+        apply Finset.sum_congr rfl
+        intro x _
+        unfold g'
+        ring
+      _ = _ := by rw [Finset.sum_sub_distrib,hg y i,← Finset.sum_mul,hf i,zero_mul,sub_zero]
+  let k : Y → X → ℝ := fun y x => g' y x-∑ z, w z*g' z x
+  refine ⟨k,?_,?_,?_⟩
+  · intro y
+    have he : (∑ x, p x*(∑ z, w z*g' z x)) = 0 := by
+      simp only [Finset.mul_sum]
+      rw [Finset.sum_comm]
+      calc
+        _ = ∑ z, w z*(∑ x, p x*g' z x) := by
+          rw [show (∑ z, w z*(∑ x, p x*g' z x)) = ∑ z, ∑ x, w z*(p x*g' z x) by simp only [Finset.mul_sum]]
+          apply Finset.sum_congr rfl
+          intro z _
+          apply Finset.sum_congr rfl
+          intro x _
+          ring
+        _ = 0 := by simp [hmean]
+    simp only [k,mul_sub,Finset.sum_sub_distrib,hmean y,he,sub_zero]
+  · intro x
+    simp only [k,mul_sub,Finset.sum_sub_distrib,← Finset.sum_mul,hw1,one_mul,sub_self]
+  · intro y i
+    calc
+      (∑ x, p x*k y x*f x i) = ∑ x, (p x*g' y x*f x i-p x*f x i*(∑ z,w z*g' z x)) := by
+        apply Finset.sum_congr rfl
+        intro x _
+        unfold k
+        ring
+      _ = v y i - ∑ z, w z*v z i := by
+        rw [Finset.sum_sub_distrib,hmoment y i]
+        congr 1
+        simp only [Finset.mul_sum]
+        rw [Finset.sum_comm]
+        apply Finset.sum_congr rfl
+        intro z _
+        rw [← hmoment z i,Finset.mul_sum]
+        apply Finset.sum_congr rfl
+        intro x _
+        ring
+      _ = _ := by rw [hv i,sub_zero]
+
+-- Exact small positive signal iff each specified posterior direction is in
+-- the range of the finite moment map; assumes mean-zero directions and fixed
+-- positive output weights. This avoids a pseudoinverse as a proof obligation.
+theorem positive_feasibility_iff {X Y I : Type*} [Fintype X] [Fintype Y]
+    (p : X → ℝ) (w : Y → ℝ) (f : X → I → ℝ) (v : Y → I → ℝ)
+    (hp1 : ∑ x, p x=1) (hw : ∀ y, 0 < w y) (hw1 : ∑ y, w y=1)
+    (hf : ∀ i, ∑ x, p x*f x i=0) (hv : ∀ i, ∑ y, w y*v y i=0) :
+    (∃ θ : ℝ, 0 < θ ∧ ∃ Q : X → Y → ℝ,
+      (∀ x y, 0 ≤ Q x y) ∧ (∀ x, ∑ y, Q x y=1) ∧
+      (∀ y, ∑ x, p x*Q x y=w y) ∧ (∀ y i, ∑ x, p x*Q x y*f x i=w y*(θ*v y i))) ↔
+    (∀ y, ∃ g : X → ℝ, ∀ i, ∑ x, p x*g x*f x i=v y i) := by
+  constructor
+  · rintro ⟨θ,hθ,Q,hQ,hrow,hm,hv'⟩ y
+    refine ⟨fun x => Q x y/(w y*θ),?_⟩
+    intro i
+    calc
+      _ = (∑ x, p x*Q x y*f x i)/(w y*θ) := by
+        rw [Finset.sum_div]
+        apply Finset.sum_congr rfl
+        intro x _
+        ring
+      _ = _ := by rw [hv' y i]; field_simp [ne_of_gt hθ,ne_of_gt (hw y)]
+  · intro h
+    classical
+    choose g hg using h
+    obtain ⟨k,hk1,hk2,hk3⟩ := centered_witnesses p w f v g hp1 hw1 hf hv hg
+    obtain ⟨θ,hθ,hn⟩ := positive_signal k
+    exact ⟨θ,hθ,perturb w k θ,perturb_feasible p w f v k θ hp1 (fun y => le_of_lt (hw y)) hw1 hf hk1 hk2 hk3 hn⟩
 
 end RC108Feasibility
