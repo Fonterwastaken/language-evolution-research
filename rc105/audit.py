@@ -48,7 +48,7 @@ def exact():
             ntrip+=1
             parts=tuple(r[0] for r in trip); paid=sum(r[1] for r in trip);reg=sum(gross(part,t) for part,t in zip(parts,(1,3,5)))
             assert 8*reg+paid>=4
-            assert 2*reg+paid>=2 # gamma=1/24: loss=(4? at fee 1/24 => denominator 288,4reg+paid); weaker unused
+            assert 2*reg+paid>=2 # gamma=1/12: loss denominator 144
             # Compare entire low/high optimal affine line by scaled stats; verify from all policies.
             if 8*reg+paid==4:assert (reg,paid)==(0,4);low.append((inv,parts))
             if 2*reg+paid==2:assert (reg,paid)==(1,0);high.append((inv,parts))

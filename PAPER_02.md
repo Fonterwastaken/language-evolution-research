@@ -205,3 +205,5 @@ A fair hidden class H controls the correlation ±ρ of two individually fair bin
 ## RC105 matched posterior coupling
 
 See [RC105 §B](rc105/RESEARCH_RC105.md) for the exact equal-strength two-label kernel eigenvalue θ²d and all-horizon return extrema under a fixed joint label law. This is a two-label result, not a general spectral theorem.
+
+RC105 additionally derives the closed sharp [unequal-marginal fixed-budget containment interval](rc105/UNEQUAL_EXPOSURE_RC105.md), yielding the exact operator diameter with arbitrary matched singleton frequencies; written proof and constructive exact tests, not yet full formalization.
