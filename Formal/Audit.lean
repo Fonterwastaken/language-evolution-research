@@ -1,5 +1,11 @@
 import Formal
 
+#print axioms RC107Architecture.all_margins
+#print axioms RC107Architecture.wrong_low_lower
+#print axioms RC107Architecture.wrong_high_lower
+#print axioms RC107Architecture.wrong_high_witnesses
+#print axioms RC107Architecture.architecture_low_stable
+#print axioms RC107Architecture.architecture_high_stable
 #print axioms RC98.posterior_collision_bounds
 #print axioms RC98.finite_jensen_square
 #print axioms RC98.acquisition_collision_bridge
@@ -149,6 +155,8 @@ import Formal
 #print axioms RC107.tagged_nonnegative
 #print axioms RC107.tagged_rows
 #print axioms RC107.tagged_dominance
+#print axioms RC107.aligned_likelihood_A
+#print axioms RC107.aligned_likelihood_B
 #print axioms RC107.decision_pullback
 #print axioms RC107.evidence_interior
 #print axioms RC107.bsc_collision_gap

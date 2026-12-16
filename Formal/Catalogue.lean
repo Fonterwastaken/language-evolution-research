@@ -64,7 +64,8 @@ theorem certificate_garbling (c : Certificate) (hc : c ∈ certificates) :
       (idx.map (fun i => (rowAt c.src i).2*matAt c i j)).sum = c.den*(rowAt c.dst j).2 := by
     intro j hj
     have hh := all_true_of_mem idx _ j hj hv.2
-    exact ⟨beq_iff_eq.mp (Bool.and_eq_true.mp hh).1,beq_iff_eq.mp (Bool.and_eq_true.mp hh).2⟩
+    simp only [Bool.and_eq_true] at hh
+    exact ⟨beq_iff_eq.mp hh.1,beq_iff_eq.mp hh.2⟩
   refine ⟨fun i j => div_nonneg (by positivity) (le_of_lt hd),?_,?_⟩
   · intro i
     have hi : i.val ∈ idx := by fin_cases i <;> decide
@@ -101,10 +102,12 @@ theorem all_catalogue_comparable : catalogue.all (fun p => catalogue.all (fun q 
 theorem comparable_garbling (u v : Counts) (h : comparable u v = true) :
     u = v ∨ ∃ c ∈ certificates, (u = c.src ∧ v = c.dst) ∨ (v = c.src ∧ u = c.dst) := by
   unfold comparable at h
-  rcases Bool.or_eq_true.mp h with hh | hh
+  simp only [Bool.or_eq_true] at h
+  rcases h with hh | hh
   · exact Or.inl (beq_iff_eq.mp hh)
   · right
-    obtain ⟨c,hc,he⟩ := List.any_eq_true.mp hh
+    simp only [List.any_eq_true] at hh
+    obtain ⟨c,hc,he⟩ := hh
     refine ⟨c,hc,?_⟩
     simpa only [Bool.or_eq_true,Bool.and_eq_true,beq_iff_eq] using he
 
