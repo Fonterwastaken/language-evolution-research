@@ -78,3 +78,5 @@ jobs:
           diff -u rc110/architecture_results.json rc110_architectures_actual.json
           node rc165/construct_endpoints.js > rc165_actual.json
           diff -u rc165/construct_endpoints_results.json rc165_actual.json
+          node rc169/check_random_inventory.js > rc169_actual.json
+          diff -u rc169/results.json rc169_actual.json

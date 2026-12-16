@@ -1,0 +1,7 @@
+{
+  "configs": 1242,
+  "policies": 3409290,
+  "nontrivialJumps": 1242,
+  "arithmetic": "exact safe integer comparisons",
+  "status": "pass"
+}

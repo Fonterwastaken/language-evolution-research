@@ -272,3 +272,7 @@ RC122 exact_full_frontier, RC145 exact_raw_frontier, RC150 two_mask_normalizatio
 See the [current review gate](rc166/CURRENT_REVIEW_GATE.md) and [bounded priority screen](rc164/VERIFICATION_AND_PRIORITY.md). Candidate declarations are not verified until exact compilation and axiom checks pass.
 
 Fixed baseline RC161: [all 397 main and 8 bridge declarations audited](https://github.com/Fonterwastaken/language-evolution-research/actions/runs/49775167951). All six exact-commit workflows passed. Extended mathematical claims must be assessed separately.
+
+## Architectural commitment sensitivity (RC169)
+
+Allowing an independent trial-specific choice of the inventory, instead of a fixed shared inventory, makes the frontier continuous. See [proof and exhaustive integer fixture replay](rc169/RANDOM_INVENTORY_BOUNDARY.md). This is a separate relaxation, not the original storage constraint.
