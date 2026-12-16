@@ -1,0 +1,237 @@
+{
+  "transmission": [
+    {
+      "noise": 0,
+      "generations": 1,
+      "mode": 0.5,
+      "expected_difference": 0.5,
+      "variance_per_chain": 0.4375,
+      "normal_n_per_arm": 28
+    },
+    {
+      "noise": 0,
+      "generations": 2,
+      "mode": 0.5,
+      "expected_difference": 0.25,
+      "variance_per_chain": 0.484375,
+      "normal_n_per_arm": 122
+    },
+    {
+      "noise": 0,
+      "generations": 3,
+      "mode": 0.5,
+      "expected_difference": 0.125,
+      "variance_per_chain": 0.49609375,
+      "normal_n_per_arm": 499
+    },
+    {
+      "noise": 0,
+      "generations": 4,
+      "mode": 0.5,
+      "expected_difference": 0.0625,
+      "variance_per_chain": 0.4990234375,
+      "normal_n_per_arm": 2006
+    },
+    {
+      "noise": 0.025,
+      "generations": 1,
+      "mode": 0.40725312499999994,
+      "expected_difference": 0.40725312499999994,
+      "variance_per_chain": 0.4585362230444336,
+      "normal_n_per_arm": 44
+    },
+    {
+      "noise": 0.025,
+      "generations": 2,
+      "mode": 0.40725312499999994,
+      "expected_difference": 0.16585510782226556,
+      "variance_per_chain": 0.4931230208023162,
+      "normal_n_per_arm": 282
+    },
+    {
+      "noise": 0.025,
+      "generations": 3,
+      "mode": 0.40725312499999994,
+      "expected_difference": 0.0675450109578296,
+      "variance_per_chain": 0.49885941787367666,
+      "normal_n_per_arm": 1717
+    },
+    {
+      "noise": 0.025,
+      "generations": 4,
+      "mode": 0.40725312499999994,
+      "expected_difference": 0.02750791679073534,
+      "variance_per_chain": 0.4998108286284585,
+      "normal_n_per_arm": 10369
+    },
+    {
+      "noise": 0.05,
+      "generations": 1,
+      "mode": 0.32805,
+      "expected_difference": 0.32805,
+      "variance_per_chain": 0.473095799375,
+      "normal_n_per_arm": 70
+    },
+    {
+      "noise": 0.05,
+      "generations": 2,
+      "mode": 0.32805,
+      "expected_difference": 0.10761680250000001,
+      "variance_per_chain": 0.497104655954919,
+      "normal_n_per_arm": 674
+    },
+    {
+      "noise": 0.05,
+      "generations": 3,
+      "mode": 0.32805,
+      "expected_difference": 0.035303692060125,
+      "variance_per_chain": 0.49968841233173095,
+      "normal_n_per_arm": 6294
+    },
+    {
+      "noise": 0.05,
+      "generations": 4,
+      "mode": 0.32805,
+      "expected_difference": 0.011581376180324007,
+      "variance_per_chain": 0.49996646793144245,
+      "normal_n_per_arm": 58514
+    },
+    {
+      "noise": 0.1,
+      "generations": 1,
+      "mode": 0.20480000000000004,
+      "expected_difference": 0.20480000000000004,
+      "variance_per_chain": 0.48951424,
+      "normal_n_per_arm": 184
+    },
+    {
+      "noise": 0.1,
+      "generations": 2,
+      "mode": 0.20480000000000004,
+      "expected_difference": 0.041943040000000015,
+      "variance_per_chain": 0.4995601953488896,
+      "normal_n_per_arm": 4458
+    },
+    {
+      "noise": 0.1,
+      "generations": 3,
+      "mode": 0.20480000000000004,
+      "expected_difference": 0.008589934592000005,
+      "variance_per_chain": 0.4999815532559263,
+      "normal_n_per_arm": 106369
+    },
+    {
+      "noise": 0.1,
+      "generations": 4,
+      "mode": 0.20480000000000004,
+      "expected_difference": 0.0017592186044416013,
+      "variance_per_chain": 0.49999922628747545,
+      "normal_n_per_arm": 2536106
+    },
+    {
+      "noise": 0.15,
+      "generations": 1,
+      "mode": 0.12004999999999998,
+      "expected_difference": 0.12004999999999998,
+      "variance_per_chain": 0.496396999375,
+      "normal_n_per_arm": 541
+    },
+    {
+      "noise": 0.15,
+      "generations": 2,
+      "mode": 0.12004999999999998,
+      "expected_difference": 0.014412002499999995,
+      "variance_per_chain": 0.499948073545985,
+      "normal_n_per_arm": 37785
+    },
+    {
+      "noise": 0.15,
+      "generations": 3,
+      "mode": 0.12004999999999998,
+      "expected_difference": 0.001730160900124999,
+      "variance_per_chain": 0.49999925163581493,
+      "normal_n_per_arm": 2622009
+    },
+    {
+      "noise": 0.15,
+      "generations": 4,
+      "mode": 0.12004999999999998,
+      "expected_difference": 0.0002077058160600061,
+      "variance_per_chain": 0.4999999892145735,
+      "normal_n_per_arm": 181932527
+    }
+  ],
+  "architecture": [
+    {
+      "fee": [
+        1,
+        48
+      ],
+      "cost_numerator": 24,
+      "cost_denominator": 3456,
+      "optimal_inventories": [
+        [
+          6,
+          12
+        ],
+        [
+          10,
+          12
+        ]
+      ]
+    },
+    {
+      "fee": [
+        1,
+        24
+      ],
+      "cost_numerator": 24,
+      "cost_denominator": 1728,
+      "optimal_inventories": [
+        [
+          6,
+          12
+        ],
+        [
+          8,
+          12
+        ],
+        [
+          8,
+          14
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          12,
+          14
+        ]
+      ]
+    },
+    {
+      "fee": [
+        1,
+        12
+      ],
+      "cost_numerator": 12,
+      "cost_denominator": 864,
+      "optimal_inventories": [
+        [
+          8,
+          12
+        ],
+        [
+          8,
+          14
+        ],
+        [
+          12,
+          14
+        ]
+      ]
+    }
+  ],
+  "notes": "Normal approximation planning under ideal posterior-resampling model, not human effect or finalized power. C exact enumerated fee objective, R=integer/72, H=integer/12."
+}

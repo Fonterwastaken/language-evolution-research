@@ -1,0 +1,7 @@
+{
+  "status": "pass",
+  "synthetic_sessions": 2048,
+  "training_records": 49152,
+  "test_records": 65536,
+  "scope": "deterministic QA only, no humans; no participant-facing answer-key export. Local demo is not secure against browser inspection."
+}

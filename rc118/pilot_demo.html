@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Quantifier study – offline QA</title><style>
+body{font-family:system-ui;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.55;color:#17233a;background:#fafafa} main{background:white;border:1px solid #d5dce7;border-radius:12px;padding:24px} button,input,select{font:inherit;margin:5px;padding:9px} button{cursor:pointer} .dot{display:inline-block;width:38px;height:38px;border:2px solid #333;border-radius:50%;margin:7px;vertical-align:middle}.blue{background:#1769ad}.white{background:white}.cue{display:inline-block;border:2px solid #333;padding:12px;margin:10px;font-weight:600}.note{font-size:.9rem;color:#555} #status{font-weight:bold} </style>
+<h1>Quantifier study: offline QA</h1><p class="note">Researcher demonstration only. Synthetic trials, no recruitment, no data saved or transmitted. Not approved for human research. Developer tools expose the answer key.</p><main>
+<div id="setup"><label>Seed <input id="seed" type="number" value="118" min="1"></label><label>Channel <select id="arm"><option value="0">Same</option><option value="1">Separated</option></select></label><label>Target <select id="target"><option value="0">Rule A</option><option value="1">Rule B</option></select></label><label>Cue order <select id="swap"><option value="0">Original</option><option value="1">Swapped</option></select></label><button id="start">Start demo</button></div><div id="status" aria-live="polite"></div><div id="stage"></div><div id="controls"></div></main>
+<script src="pilot_engine.js"></script><script>
+"use strict";
+let session,phase=0,i=0;const stage=document.getElementById("stage"),controls=document.getElementById("controls"),status=document.getElementById("status");
+function addButton(label,fn){let b=document.createElement("button");b.textContent=label;b.onclick=fn;controls.appendChild(b)}
+function line(t){let p=document.createElement("p");p.textContent=t;stage.appendChild(p)}
+function dots(a){let d=document.createElement("div");d.setAttribute("role","img");d.setAttribute("aria-label",a.length+" circles, "+a.filter(Boolean).length+" blue");for(let x of a){let s=document.createElement("span");s.className="dot "+(x?"blue":"white");d.appendChild(s)}stage.appendChild(d)}
+function cues(a){a.forEach((v,j)=>{let s=document.createElement("span");s.className="cue";s.textContent="Signal "+(j+1)+": "+(v?"ON":"OFF");stage.appendChild(s)})}
+function render(){stage.replaceChildren();controls.replaceChildren();let arr=[session.calibration,session.acquisition,session.tests][phase];if(!arr){status.textContent="Demo complete";line("No responses were saved. Restart to inspect another condition.");addButton("Restart",()=>location.reload());return}
+status.textContent=["Cue familiarization","Word examples","Full-scene test"][phase]+" "+(i+1)+"/"+arr.length;let x=arr[i];
+if(phase===0){line("Observe the circles and the two probabilistic signals.");dots(Array.from({length:5},(_,j)=>+(j<x.k)));cues(x.cues);addButton("Next",next)}
+else if(phase===1){line("The hidden scene is represented by two signals. Learn when the new sentence is true.");cues(x.cues);line("“Dax of the circles are blue.” — "+(x.example_label?"TRUE":"FALSE"));addButton("Next",next)}
+else{line("Dax of the circles are blue.");dots(x.dots);addButton("True",next);addButton("False",next)}
+}
+function next(){i++;if(i>=[session.calibration,session.acquisition,session.tests][phase].length){phase++;i=0}render()}
+document.getElementById("start").onclick=()=>{session=engine().session(+document.getElementById("seed").value,+document.getElementById("arm").value,+document.getElementById("target").value,+document.getElementById("swap").value);document.getElementById("setup").hidden=true;render()};
+</script></html>
