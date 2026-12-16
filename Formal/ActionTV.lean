@@ -58,7 +58,6 @@ theorem action_channel_identity {X : Type*} [Fintype X] (p b d q : X → ℝ) :
     simp [RC108.contrast,actionChannel,mul_sub,Finset.sum_sub_distrib]
   have h1 : RC108.contrast p (fun x => b x-d x) (fun x => actionChannel q x true) = RC108.contrast p (fun x => b x-d x) q := by simp [actionChannel]
   simp only [Fintype.sum_bool,h,h1,RC108.tvAction]
-  ring
 
 -- An actual observation channel that supports a common action decoder is subject to
 -- the quantitative regret bound (conditional on one fixed public price).
@@ -94,7 +93,7 @@ theorem common_noise_tv {X Y : Type*} [Fintype X] [Fintype Y]
 theorem suffix_variation (n : ℕ) (s : ℕ → ℝ) :
     (∑ i ∈ Finset.range n, |s i-s (i+1)|) ≤ |s 0|+|s n|+2*(∑ i ∈ Finset.range n, |s i|)-2*|s 0| := by
   induction n with
-  | zero => simp <;> ring_nf
+  | zero => simp <;> ring_nf <;> exact le_rfl
   | succ n ih =>
     rw [Finset.sum_range_succ,Finset.sum_range_succ]
     have h := abs_sub_le (s n) (0:ℝ) (s (n+1))

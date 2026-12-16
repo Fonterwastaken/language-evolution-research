@@ -198,7 +198,7 @@ theorem positive_feasibility_iff {X Y I : Type*} [Fintype X] [Fintype Y]
         apply Finset.sum_congr rfl
         intro x _
         ring
-      _ = _ := by rw [hv' y i]; field_simp [ne_of_gt hθ,ne_of_gt (hw y)]
+      _ = _ := by rw [hv' y i]; field_simp [ne_of_gt hθ,ne_of_gt (hw y)] <;> ring
   · intro h
     classical
     choose g hg using h
