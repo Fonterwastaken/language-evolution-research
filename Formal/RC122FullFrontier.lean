@@ -326,7 +326,7 @@ theorem frontier_attained (r d g w1 w2 w3 B : ℝ)
         · rw [rC',rC'']
           dsimp [θ]
           have he : (B-(w3*d+w2/6))/(w3*g)*(w3*g)=B-(w3*d+w2/6) := by
-            field_simp [ne_of_gt h23]
+            field_simp [ne_of_gt h23] <;> ring
           nlinarith only [he]
         · rw [vC',vC'']
           dsimp [θ]

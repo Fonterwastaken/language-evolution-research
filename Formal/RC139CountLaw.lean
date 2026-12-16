@@ -40,14 +40,14 @@ theorem uniform_pivot_even {I : Type*} [DecidableEq I] (s : Finset I) (m : ℕ)
     (hs : s.card=2*m) :
     (∑ t ∈ s.powerset,RC136Majority.pivot (2*(t.card:ℤ)-2*(m:ℤ)))=
       (Nat.choose (2*m) m:ℝ) := by
-  rw [subset_pivot_sum,hs]
+  rw [subset_pivot_sum s (fun k : ℕ => RC136Majority.pivot (2*(k:ℤ)-2*(m:ℤ))),hs]
   exact RC136Majority.binomial_even m
 
 theorem uniform_pivot_odd {I : Type*} [DecidableEq I] (s : Finset I) (m : ℕ)
     (hs : s.card=2*m+1) :
     (∑ t ∈ s.powerset,RC136Majority.pivot (2*(t.card:ℤ)-(2*(m:ℤ)+1)))=
       (Nat.choose (2*m+1) m:ℝ) := by
-  rw [subset_pivot_sum,hs]
+  rw [subset_pivot_sum s (fun k : ℕ => RC136Majority.pivot (2*(k:ℤ)-(2*(m:ℤ)+1))),hs]
   convert RC136Majority.binomial_odd m using 1 <;> omega
 
 end RC139
