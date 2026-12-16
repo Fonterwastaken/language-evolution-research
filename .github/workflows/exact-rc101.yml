@@ -94,3 +94,5 @@ jobs:
           diff -u rc183/results.json rc183_actual.json
           node rc185/check_binomial.js > rc185_actual.json
           diff -u rc185/results.json rc185_actual.json
+          node rc186/check_phases.js > rc186_actual.json
+          diff -u rc186/results.json rc186_actual.json

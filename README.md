@@ -85,3 +85,6 @@ Start with [claim-level coverage](rc107/FORMAL_CLOSURE.md), [exact compiler evid
 
 ## RC185 — binomial observation channel and publication gate
 [General high-noise theorem, exact two-student phase and low-noise obstruction](rc185/BINOMIAL_CHANNEL.md); [release gate and literature comparison](rc185/RELEASE_GATE.md). The frozen Lean library is unchanged. Breakthrough announcement remains blocked pending external review and, for linguistic claims, empirical testing.
+
+## RC186 — exact finite count-noise classification
+[Three/four-student phases, complete proof and formal scope](rc186/PHASES.md). 13 new Lean candidates require separate compiler evidence; the earlier certificate is unchanged.

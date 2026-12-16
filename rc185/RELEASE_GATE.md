@@ -35,3 +35,5 @@ Pilot must estimate count priors, the joint confusion matrix, and individual res
 
 Circulate short, concrete mathematical claims with assumptions and links, not a press release. Do not continue adding declarations merely to improve a progress number. Before announcing a new mathematical discovery, obtain proof-level criticism, a priority determination against the nearest theorems, and verify any claimed formalization. Before announcing a general linguistic explanation, additionally obtain independent human data and evidence against competing explanations. These are non-interchangeable gates.
 
+
+RC186 adds exact d=3,4 phases and 13 new Lean candidates, separate from the previous 449+8 certificate. See [proof and scope](../rc186/PHASES.md). No independent review or human evidence.
