@@ -67,3 +67,7 @@ New exact assumption tests and strengthened theorem proofs are in rc106/ROBUSTNE
 
 ## RC106 observed gate
 155 declarations audited and all five code workflows green at the commit in VERIFICATION_RC106.md. The all-480 Blackwell catalogue also passed exact CI; its complete classification uses rational garbling certificates, not human data. Recommend independent review of the precise constrained theorem and its assumption boundaries, not an announcement of a proven language-origin theory. The mathematical priority claim remains unconfirmed and author/reviewer verification, independent replication of learning mechanisms and participant ethics/calibration remain outstanding.
+
+## RC107 release decision
+
+The reviewable mathematical core is narrower than the three original manuscripts. Exact formal coverage and code certification are documented in rc107/FORMAL_CLOSURE.md and VERIFICATION_RC107.md. Specific recent and older prior art is recorded in rc107/PRIORITY_RC107.md. A narrowly scoped theoretical preprint may be prepared for external criticism after author verification, attribution/rights and venue policy checks; do not claim a fully mechanized general theory, global priority, peer review or empirical confirmation. General proofs, prospective human experiments and independent specialist criticism remain open. No new participant data, approval or license decision in this checkpoint.

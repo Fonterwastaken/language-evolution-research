@@ -173,3 +173,6 @@ See [RC105 §§A–B](rc105/RESEARCH_RC105.md) for a necessary and sufficient co
 
 ## RC106 robustness update
 The strongest task-optimal A/B witness actually has an unknown-meaning Blackwell ordering, with exact prior/noise gaps, not just scalar differences at fair priors. General noisy full-scene acquisition has a binomial-mixture formula; nesting implies TV invariance but not equal Bayes risk under skewed hypothesis priors. See [RC106](rc106/ROBUSTNESS_RC106.md), §§1–2.
+
+## RC107 formal verification update
+See [claim-level coverage](rc107/FORMAL_CLOSURE.md) and [exact CI evidence](VERIFICATION_RC107.md). The finite A/B cell construction, explicit stochastic degradation and arbitrary-prior decision comparison are separated from the general posterior-coupling theory. The recursive all-horizon inequality and canonical finite catalogue have specific encoded statements. The complete original feasibility, coding and asymptotic arguments remain broader than the formal library. See [specific prior art](rc107/PRIORITY_RC107.md); no verified worldwide priority or human-learning result is claimed.

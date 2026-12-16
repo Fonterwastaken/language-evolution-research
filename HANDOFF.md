@@ -27,3 +27,7 @@ Start at rc105/RESEARCH_RC105.md. Sharp two-label posterior coupling and BSC env
 
 ## RC106
 Resume with rc106/ROBUSTNESS_RC106.md and rc105/RESEARCH_RC105.md plus the exact CI record. New assumption attack: A/B Blackwell dominance survives arbitrary interior meaning prior and common symmetric training-label noise, with exact score gaps; correlated noise and informative selection refute unconstrained matched-exposure interpretation. Generalized spectral formulas and architecture margins give precise repair. No claim of external review or complete formalization.
+
+## RC107
+
+See rc107/FORMAL_CLOSURE.md, rc107/PRIORITY_RC107.md and VERIFICATION_RC107.md. Prioritize actual model-level theorem coverage over declaration counts, narrow the reviewable result, and do not infer empirical validity or novelty from compiler success. Retain all exact regressions and the explicit residual proof and publication obligations.

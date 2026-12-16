@@ -77,3 +77,7 @@ Written proofs and 4,145 exact checks for A/B arbitrary prior/noisy truth labels
 
 ## RC105–RC106 observed certificate
 155 declarations compiled and audited, including the RC105 aggregate joint posterior feasibility and normalized optimal-partition catalogue and sharp matched balanced-label bound, with verified conversion from integer scores to the rational metrics. See VERIFICATION_RC106.md. The new general arbitrary-prior/noisy-label dominance and spectral extensions, arbitrary-marginal schedule and all-480 Blackwell classification remain prose proofs/exact verification; no entire-theory formal certification. Original unmechanized general N feasibility, broader coding and arbitrary-n continuous-price models still need review.
+
+## RC107 claim-level update
+
+The new [model-level coverage ledger](rc107/FORMAL_CLOSURE.md) supersedes the older status for specific finite noisy A/B, all-horizon overlap, canonical Blackwell catalogue, Doeblin stationary existence/uniqueness, character-action, single-orbit and normalized architecture-margin lemmas. Only statements in the audited code commit in VERIFICATION_RC107.md are certified. The full general feasibility/coding/quotient/continuous-price proofs, along with raw-channel integration beyond the precise statements, are still not all formalized. See the ledger for the explicit residual obligations; the number of declarations is not a percent-complete metric for the manuscripts.

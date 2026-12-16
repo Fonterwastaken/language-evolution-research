@@ -210,3 +210,6 @@ RC105 additionally derives the closed sharp [unequal-marginal fixed-budget conta
 
 ## RC106 assumption boundaries
 For independent biased binary features with arbitrary independent coordinate channels the eigenvalues are weighted products of explained-variance factors. For fair signs and correlated noise replace these products by squared conditional noise parity moments. Informative masks invalidate the original exogenous-schedule formula even at identical full mask distributions. Quantified perturbation bounds for matched and approximate learners: [RC106](rc106/ROBUSTNESS_RC106.md), §§3–4.
+
+## RC107 formal verification update
+The compact-simplex stationary-law proof under positive common minorization, finite-group noise-character identities, and single-orbit denominator/sign results are distinguished from the full arbitrary-marginal schedule, quotient, Walsh basis and powered-symmetric-channel derivations. See [exact coverage](rc107/FORMAL_CLOSURE.md), [CI evidence](VERIFICATION_RC107.md) and [priority boundaries](rc107/PRIORITY_RC107.md). No new empirical observations.

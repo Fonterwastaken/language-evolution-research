@@ -33,3 +33,7 @@ Read [RC105 coupling and extremality](rc105/RESEARCH_RC105.md), [nested-label wi
 Additional independent exact catalogue: [RC106 Blackwell comparison](rc106/BLACKWELL_CATALOGUE.md) and its 14 rational certificates. Review the finite coverage, exact matrix reconstruction and strictness test. This is not a new general Blackwell theorem.
 
 Observed verification record: [RC106](VERIFICATION_RC106.md). For initial review focus on the exact constrained A/B experiment, its dominance/robustness and extremal bound, the all-prior catalogue, and only then the more general schedule and coupling results. This is an internally audited theoretical draft; the complete manuscript is not certified or peer-reviewed.
+
+## RC107 current entry point
+
+Start with [formal scope](rc107/FORMAL_CLOSURE.md), [verification evidence](VERIFICATION_RC107.md) and [specific prior art](rc107/PRIORITY_RC107.md). Review the finite constrained task-optimal counterexample rather than a general language-origins claim. Distinguish the exact finite catalogue, canonical formal certificates, general written results and actual human evidence. No independent review or new data in RC107.

@@ -186,3 +186,6 @@ For a fixed loss in [0,B] and two finite laws P,Q of equal mass, the expectation
 
 ## RC106 exact architecture margins
 The low-fee gap against noninjective inventories is 1/72−γ/3; the high-fee gap against non-two-cut inventories is min(γ/3−1/72,1/72). The original conclusion survives common uniform policy perturbations ε with 2ε below the relevant margin, not arbitrary noise or changes in the policy class. [Proof and exact tests](rc106/ROBUSTNESS_RC106.md), §5.
+
+## RC107 formal verification update
+The formal architecture margin arguments concern the normalized four-scene bounded-depth model and common uniform perturbations of its policy costs, not arbitrary price measures or inventory families. See [claim-level coverage](rc107/FORMAL_CLOSURE.md) and [CI evidence](VERIFICATION_RC107.md). The general n/continuous-price model and the human interpretation remain separate, as do the [priority boundaries](rc107/PRIORITY_RC107.md).

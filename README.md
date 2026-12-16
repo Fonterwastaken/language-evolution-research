@@ -47,3 +47,7 @@ Start with [reviewer entry point](REVIEW_START_HERE.md), [English technical brie
 [Robustness and counterexamples](rc106/ROBUSTNESS_RC106.md) prove the A/B Blackwell ordering under arbitrary interior meaning priors and symmetric label noise, exact noisy acquisition bounds, generalized spectral formulas, failure of informative mask / independent-error shortcuts, and exact architecture margins. [Exact tests](rc106/robustness.py), [results](rc106/results.json): 4,145 synthetic assertions. No independent human review or claim of global priority.
 
 **Observed RC105–106 CI:** [155 audited declarations, five workflows passed](VERIFICATION_RC106.md) at the certified code commit. The separate complete [Blackwell catalogue](rc106/BLACKWELL_CATALOGUE.md) has passed the exact regression as well. No claim of full manuscript formalization or independent priority.
+
+## RC107 — model-level formal closure checkpoint
+
+Start with [claim-level coverage](rc107/FORMAL_CLOSURE.md), [exact compiler evidence](VERIFICATION_RC107.md) and [priority and release boundaries](rc107/PRIORITY_RC107.md). Full certification of the encoded library is distinct from full mechanization of the three manuscripts. The narrow finite joint theorem is the review target; broader theory, external review, global priority and human evidence remain separate.
