@@ -1,0 +1,13 @@
+{
+  "parameter_configurations": 10780,
+  "inventory_classifications": 312620,
+  "optimal_before_jump": [
+    "6,12",
+    "10,12"
+  ],
+  "optimal_at_jump": [
+    "2,14",
+    "12,14"
+  ],
+  "status": "pass"
+}
