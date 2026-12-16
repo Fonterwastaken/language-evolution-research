@@ -96,3 +96,5 @@ jobs:
           diff -u rc185/results.json rc185_actual.json
           node rc186/check_phases.js > rc186_actual.json
           diff -u rc186/results.json rc186_actual.json
+          node rc187/check_physical_polynomial.js > rc187_actual.json
+          diff -u rc187/results.json rc187_actual.json

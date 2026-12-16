@@ -37,3 +37,5 @@ Circulate short, concrete mathematical claims with assumptions and links, not a 
 
 
 RC186 adds exact d=3,4 phases and 13 new Lean candidates, separate from the previous 449+8 certificate. See [proof and scope](../rc186/PHASES.md). No independent review or human evidence.
+
+RC187: all five RC185 workflows passed. Direct physical polynomial check RC187 passed locally in exact integer arithmetic. RC186's 13 Lean candidates remain awaiting compiler verification; no expansion of their scope. [Review boundary](../rc187/PHYSICAL_AUDIT.md).

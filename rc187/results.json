@@ -1,0 +1,132 @@
+{
+  "method": "symbolic integer polynomials in rho; direct bit-flip probabilities vs independent Fourier coefficient formula",
+  "dimensions": [
+    {
+      "d": 2,
+      "rules": 8,
+      "coefficientEqualities": 40,
+      "evenPolynomialChecks": 8,
+      "optimalAtNoiselessEndpoint": [
+        2,
+        5
+      ],
+      "maximumAtOne": {
+        "numerator": "16",
+        "denominator": "64"
+      }
+    },
+    {
+      "d": 3,
+      "rules": 16,
+      "coefficientEqualities": 112,
+      "evenPolynomialChecks": 16,
+      "optimalAtNoiselessEndpoint": [
+        3,
+        5,
+        10,
+        12
+      ],
+      "maximumAtOne": {
+        "numerator": "128",
+        "denominator": "512"
+      }
+    },
+    {
+      "d": 4,
+      "rules": 32,
+      "coefficientEqualities": 288,
+      "evenPolynomialChecks": 32,
+      "optimalAtNoiselessEndpoint": [
+        10,
+        21
+      ],
+      "maximumAtOne": {
+        "numerator": "1024",
+        "denominator": "4096"
+      }
+    },
+    {
+      "d": 5,
+      "rules": 64,
+      "coefficientEqualities": 704,
+      "evenPolynomialChecks": 64,
+      "optimalAtNoiselessEndpoint": [
+        7,
+        11,
+        21,
+        25,
+        38,
+        42,
+        52,
+        56
+      ],
+      "maximumAtOne": {
+        "numerator": "8192",
+        "denominator": "32768"
+      }
+    },
+    {
+      "d": 6,
+      "rules": 128,
+      "coefficientEqualities": 1664,
+      "evenPolynomialChecks": 128,
+      "optimalAtNoiselessEndpoint": [
+        42,
+        85
+      ],
+      "maximumAtOne": {
+        "numerator": "65536",
+        "denominator": "262144"
+      }
+    },
+    {
+      "d": 7,
+      "rules": 256,
+      "coefficientEqualities": 3840,
+      "evenPolynomialChecks": 256,
+      "optimalAtNoiselessEndpoint": [
+        15,
+        23,
+        43,
+        51,
+        77,
+        85,
+        105,
+        113,
+        142,
+        150,
+        170,
+        178,
+        204,
+        212,
+        232,
+        240
+      ],
+      "maximumAtOne": {
+        "numerator": "524288",
+        "denominator": "2097152"
+      }
+    },
+    {
+      "d": 8,
+      "rules": 512,
+      "coefficientEqualities": 8704,
+      "evenPolynomialChecks": 512,
+      "optimalAtNoiselessEndpoint": [
+        170,
+        206,
+        230,
+        281,
+        305,
+        341
+      ],
+      "maximumAtOne": {
+        "numerator": "4194304",
+        "denominator": "16777216"
+      }
+    }
+  ],
+  "totalCoefficientEqualities": 15352,
+  "totalRules": 1016,
+  "status": "pass"
+}

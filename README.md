@@ -88,3 +88,6 @@ Start with [claim-level coverage](rc107/FORMAL_CLOSURE.md), [exact compiler evid
 
 ## RC186 — exact finite count-noise classification
 [Three/four-student phases, complete proof and formal scope](rc186/PHASES.md). 13 new Lean candidates require separate compiler evidence; the earlier certificate is unchanged.
+
+## RC187 — direct probability verification
+[Physical polynomial audit, endpoints and independent review checklist](rc187/PHYSICAL_AUDIT.md). 15,352 coefficient equalities, no discrepancies. The 462 main-declaration target is unchanged; the last confirmed full certificate remains 449+8.
