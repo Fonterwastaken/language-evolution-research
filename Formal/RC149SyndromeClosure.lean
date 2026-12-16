@@ -145,8 +145,36 @@ theorem actual_syndrome_multiplier {G H : Type*} [Fintype G] [Fintype H]
       (w y:ℂ)*(∑ h,if ∃ x,A x=h then (w (y-h):ℂ)*imageChar A χ h else 0)/
         ((∑ h,if ∃ x,A x=h then w (y-h) else 0:ℝ):ℂ)=F y := by
     unfold F mass
-    rw [image_to_coset A y (fun e h => (w e:ℂ)*imageChar A χ h),
-      image_to_coset A y (fun e _ => w e)]
+    have hnum :
+        (∑ h : H,if ∃ x,A x=h then (w (y-h):ℂ)*imageChar A χ h else 0)=
+          ∑ e ∈ coset A y,(w e:ℂ)*imageChar A χ (y-e) := by
+      calc
+        _ = ∑ e : H,if ∃ x,A x=y-e then
+            (w (y-(y-e)):ℂ)*imageChar A χ (y-e) else 0 := by
+          exact ((reflectEquiv H y).sum_comp (fun h : H =>
+            if ∃ x,A x=h then (w (y-h):ℂ)*imageChar A χ h else 0)).symm
+        _ = _ := by
+          rw [coset,Finset.sum_filter]
+          apply Finset.sum_congr rfl
+          intro e _
+          by_cases h : ∃ x,A x=y-e
+          · simp [related,h,sub_sub_cancel]
+          · simp [related,h]
+    have hden :
+        (∑ h : H,if ∃ x,A x=h then w (y-h) else 0)=
+          ∑ e ∈ coset A y,w e := by
+      calc
+        _ = ∑ e : H,if ∃ x,A x=y-e then w (y-(y-e)) else 0 := by
+          exact ((reflectEquiv H y).sum_comp (fun h : H =>
+            if ∃ x,A x=h then w (y-h) else 0)).symm
+        _ = _ := by
+          rw [coset,Finset.sum_filter]
+          apply Finset.sum_congr rfl
+          intro e _
+          by_cases h : ∃ x,A x=y-e
+          · simp [related,h,sub_sub_cancel]
+          · simp [related,h]
+    rw [hnum,hden]
   simp only [he]
   rw [group_sum (coset A) F]
   apply Finset.sum_congr rfl
@@ -161,7 +189,10 @@ theorem actual_syndrome_multiplier {G H : Type*} [Fintype G] [Fintype H]
         have hfilter : Finset.univ.filter (fun y : H => coset A y=C)=C := by
           ext y
           simp [hmem y]
-        rw [← hfilter,Finset.sum_filter]
+        calc
+          _ = ∑ y ∈ Finset.univ.filter (fun y : H => coset A y=C),F y := by
+            rw [Finset.sum_filter]
+          _ = _ := by rw [hfilter]
       _ = ∑ y ∈ C,((w y:ℂ)*imageChar A χ (y-representative C))*
           backward A w χ C/(mass w C:ℂ) := by
         apply Finset.sum_congr rfl
@@ -172,8 +203,7 @@ theorem actual_syndrome_multiplier {G H : Type*} [Fintype G] [Fintype H]
         rw [hcy,coset_moment_factor A w χ hm hk C y hcy]
         ring
       _ = _ := by
-        unfold forward
-        rw [Finset.sum_mul,Finset.sum_div]
+        simp only [forward,div_eq_mul_inv,Finset.sum_mul]
   · rw [if_neg hc]
     have hn (y : H) : coset A y≠C := fun h => hc ⟨y,h⟩
     simp [hn]
