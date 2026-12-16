@@ -247,3 +247,11 @@ import Formal
 #print axioms RC109Walsh.walsh_parseval
 #print axioms RC109Walsh.character_cancel
 #print axioms RC109Walsh.syndrome_square
+#print axioms RC110.root_gap
+#print axioms RC110.root_positive_gap
+#print axioms RC110.binary_root_classify
+#print axioms RC110.map_star
+#print axioms RC110.map_pair_lower
+#print axioms RC110.convolution_character
+#print axioms RC110.complex_syndrome_factor
+#print axioms RC110.unequal_endpoint_order
