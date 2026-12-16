@@ -2,6 +2,10 @@ name: Exact RC96–RC110 enumeration
 on: [push, pull_request, workflow_dispatch]
 permissions:
   contents: read
+# Complete a running check; keep only the newest pending run per ref.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: false
 jobs:
   exact:
     runs-on: ubuntu-latest

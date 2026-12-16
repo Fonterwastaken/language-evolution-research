@@ -2,6 +2,10 @@ name: RC104 independent speaker-commitment diagnostic
 on: [push, pull_request, workflow_dispatch]
 permissions:
   contents: read
+# Complete a running check; keep only the newest pending run per ref.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: false
 jobs:
   commitmentbank:
     runs-on: ubuntu-latest

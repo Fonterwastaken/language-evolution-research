@@ -45,17 +45,28 @@ theorem hidden_mixture_tv {X Y I : Type*} [Fintype X] [Fintype Y] [Fintype I]
     intro x _
     rw [h]
     ring
-  simp only [he,ht]
   have hp (y : Y) : 0≤∑ i,w i*a i y :=
     Finset.sum_nonneg (fun i _ => mul_nonneg (hw i) (ha i y))
-  simp only [abs_mul,abs_of_nonneg (ha _ _),abs_of_nonneg (hp _),
-    Finset.mul_sum,Finset.sum_mul]
-  rw [Finset.sum_comm]
-  apply Finset.sum_congr rfl
-  intro i _
-  apply Finset.sum_congr rfl
-  intro y _
-  ring
+  calc
+    _ = ∑ y,(∑ i,w i*a i y)*|L y| := by
+      apply Finset.sum_congr rfl
+      intro y _
+      rw [he,abs_mul,abs_of_nonneg (hp y)]
+    _ = ∑ y,∑ i,w i*(a i y*|L y|) := by
+      apply Finset.sum_congr rfl
+      intro y _
+      rw [Finset.sum_mul]
+      apply Finset.sum_congr rfl
+      intro i _
+      ring
+    _ = ∑ i,∑ y,w i*(a i y*|L y|) := Finset.sum_comm
+    _ = _ := by
+      apply Finset.sum_congr rfl
+      intro i _
+      rw [Finset.mul_sum]
+      apply Finset.sum_congr rfl
+      intro y _
+      rw [ht,abs_mul,abs_of_nonneg (ha i y)]
 
 -- Recovery coefficient when the trace has positive total seed weight.
 -- A zero total coefficient is an impossible trace for all scenes.

@@ -145,10 +145,16 @@ theorem randomized_storage_lower {X Y T I S : Type*}
   have hD (i : S) : 0≤D i :=
     sub_nonneg.mpr (perfect_action_tv_lower p b d (f t i) (decode t i) (a t) (hperf t i))
   have havg : ∑ i,w t i*D i=0 := by
-    unfold D
-    simp only [mul_sub,Finset.sum_sub_distrib,← Finset.sum_mul,hs t,one_mul]
-    rw [he t b d hr hb hd]
-    simp [V]
+    calc
+      _ = ∑ i,(w t i*RC103.labelledTV p (det (f t i)) b d-w t i*V) := by
+        apply Finset.sum_congr rfl
+        intro i _
+        dsimp [D]
+        ring
+      _ = (∑ i,w t i*RC103.labelledTV p (det (f t i)) b d)-
+          (∑ i,w t i)*V := by
+        rw [Finset.sum_sub_distrib,Finset.sum_mul]
+      _ = 0 := by rw [he t b d hr hb hd,hs t,one_mul]; simp [V]
   have hz := nonnegative_component_zero (w t) D (hw t) hD havg (sel t) (hsel t)
   exact sub_eq_zero.mp hz
 

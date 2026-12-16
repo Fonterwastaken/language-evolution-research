@@ -2,6 +2,10 @@ name: Lean candidate verification
 on: [push, pull_request, workflow_dispatch]
 permissions:
   contents: read
+# Complete a running check; keep only the newest pending run per ref.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: false
 jobs:
   lean:
     runs-on: ubuntu-latest

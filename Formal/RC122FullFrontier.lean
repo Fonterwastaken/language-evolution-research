@@ -159,6 +159,7 @@ theorem full_lower (r d g w1 w2 w3 B V : ℝ)
           simpa [R,cost] using hh
         have hh := average_affine w R W (w3*d) 0 1 hw hs hmin
         norm_num at hh
+        exfalso
         linarith
     have hlow (i : Fin n) : 2*d*(w1+w2+2*w3)≤d*W i+2*R i :=
       (family_affine_bounds r d w1 w2 w3 inv (P i).1 (P i).2.1 (P i).2.2
@@ -166,7 +167,7 @@ theorem full_lower (r d g w1 w2 w3 B V : ℝ)
     have hh := average_affine w R W _ d 2 hw hs hlow
     rw [hV] at hh
     simp only [frontier,if_pos hB]
-    apply (mul_le_mul_right hd).mp
+    apply (mul_le_mul_right₀ hd).mp
     have he : (2*(w1+w2+2*w3)-2*B/d)*d=2*d*(w1+w2+2*w3)-2*B := by
       field_simp [ne_of_gt hd] <;> ring
     rw [he]
@@ -226,7 +227,9 @@ theorem endpoint_values (r d g w1 w2 w3 : ℝ)
   have v2 : tvNum c0=4 := by decide
   have v3 : tvNum a1=0 := by decide
   have v4 : tvNum b1=2 := by decide
-  simp [cost,info,A0,A1,C0,C1,C2,weightedR,weightedV,h1,h2,h3,h4,h5,h6,h7,h8,h9,v0,v1,v2,v3,v4] <;> ring
+  refine ⟨⟨?_,?_⟩,⟨?_,?_⟩,⟨?_,?_⟩,⟨?_,?_⟩,⟨?_,?_⟩⟩ <;>
+    simp only [cost,info,A0,A1,C0,C1,C2,weightedR,weightedV,
+      h1,h2,h3,h4,h5,h6,h7,h8,h9,v0,v1,v2,v3,v4] <;> push_cast <;> ring
 
 theorem feasible_mix (r d w1 w2 w3 B V θ : ℝ) (inv : List ℕ) (P Q : Policy)
     (hi : inv ∈ inventories) (hp : legal inv P) (hq : legal inv Q)
@@ -263,7 +266,7 @@ theorem frontier_attained (r d g w1 w2 w3 B : ℝ)
     · rw [rA,rA']
       dsimp [θ]
       have he : (B/(w3*d))*(w3*d)=B := by field_simp [ne_of_gt h0]
-      linarith
+      nlinarith only [he]
     · rw [vA,vA']
       dsimp [θ]
       field_simp [ne_of_gt hd,ne_of_gt hw3] <;> ring
@@ -292,7 +295,7 @@ theorem frontier_attained (r d g w1 w2 w3 B : ℝ)
       rw [max_eq_right (by simpa using hh)]
       by_cases hend : B≤w3*d+w2/6+w3*g
       · have hv : 0≤2*w3-2*(B-(w3*d+w2/6))/g := by
-          apply (mul_le_mul_right hg0).mp
+          apply (mul_le_mul_right₀ hg0).mp
           have he : (2*w3-2*(B-(w3*d+w2/6))/g)*g=2*w3*g-2*(B-(w3*d+w2/6)) := by
             field_simp [ne_of_gt hg0] <;> ring
           rw [he]
@@ -311,7 +314,7 @@ theorem frontier_attained (r d g w1 w2 w3 B : ℝ)
           dsimp [θ]
           field_simp [ne_of_gt hw3,ne_of_gt hg0] <;> ring
       · have hneg : 2*w3-2*(B-(w3*d+w2/6))/g≤0 := by
-          apply (mul_le_mul_right hg0).mp
+          apply (mul_le_mul_right₀ hg0).mp
           have he : (2*w3-2*(B-(w3*d+w2/6))/g)*g=2*w3*g-2*(B-(w3*d+w2/6)) := by
             field_simp [ne_of_gt hg0] <;> ring
           rw [he]

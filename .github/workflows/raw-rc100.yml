@@ -2,6 +2,10 @@ name: RC100 pinned raw-data replay
 on: [push, pull_request, workflow_dispatch]
 permissions:
   contents: read
+# Complete a running check; keep only the newest pending run per ref.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: false
 jobs:
   replay:
     runs-on: ubuntu-latest

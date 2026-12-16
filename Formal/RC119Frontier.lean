@@ -24,14 +24,15 @@ theorem upper_supports (q w2 w3 d g R V B : ℝ)
       (2*q*w3-2*(B-(q*w3*d+q*w2/6))/g))≤V := by
   apply max_le hv
   apply max_le
-  · linarith only [hm,hR]
+  · nlinarith only [hm,hR]
   · have h : (2*q*w3-2*(B-(q*w3*d+q*w2/6))/g)*g≤V*g := by
       have he : (2*q*w3-2*(B-(q*w3*d+q*w2/6))/g)*g=
           2*q*w3*g-2*(B-(q*w3*d+q*w2/6)) := by
         field_simp [ne_of_gt hg] <;> ring
       rw [he]
       nlinarith only [hl,hR]
-    exact (mul_le_mul_right hg).mp h
+    by_contra hn
+    exact (not_lt_of_ge h) (mul_lt_mul_of_pos_right (lt_of_not_ge hn) hg)
 
 -- The two upper affine lines meet at the middle budget; which is dominant
 -- is determined only by the slope ordering 1/6 ≤ g.
