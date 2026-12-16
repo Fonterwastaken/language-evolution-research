@@ -1,0 +1,16 @@
+# RC183 — impossibility of distribution-free universals from matched exposure
+
+This supplies a negative theorem, not an unconditional positive explanation. It connects the three papers: the amount of exposure to an individual scene does not determine the joint information structure, which may change the optimal lexical partition.
+
+Let X be uniform on an even number N=2m of detailed scenes. Choose ANY balanced truth rule R:X->{0,1}, including a nonmonotone, nonconservative or identity-dependent one if the scene space permits it. Let B_R be the stochastic matrix that, given X, draws uniformly among scenes with the same R value. Let U draw uniformly from all scenes. For 0<tau<1 define K_R=(1-tau)B_R+tau U. Every such channel has uniform input/output marginals, identical diagonal (2-tau)/N, and symmetric transition probabilities. Only the pattern of confusion differs across choices of R. The decoder sees Z from this channel. All Boolean Q are allowed.
+
+Let a=Pr(Q(X)=1|R=0), b=Pr(Q(X)=1|R=1). Given Z, the posterior mean of Q depends only on R(Z), and the difference of the two means is (1-tau)(a-b). Therefore J(Q)=(1-tau)^2(a-b)^2/4 <= (1-tau)^2/4. Equality holds iff (a,b)=(0,1) or (1,0), i.e. Q=R or its complement, exactly.
+
+For Shannon information, Q(X) -> R(X) -> R(Z) -> Z is a Markov chain, where the middle transition is BSC(tau/2) and the extra position within the Z block is conditionally independent. Thus I(Q;Z)<=I(R(X);R(Z))=1-h2(tau/2). Equality is possible only if I(R(X);R(Z)|Q)=0. If a positive-mass Q class mixes the two R values, the two distinct BSC output laws imply strictly positive conditional mutual information. Hence equality iff Q determines R; binary nonconstant full-support Q then equals R or its complement.
+
+Consequently any balanced truth pattern can be made the unique optimal predicate up to polarity, despite exactly matched scene and cue marginals and correct-observation rates. Even the optimal value is invariant across these channels. No universal monotonicity/quantity/conservativity inference from those matched quantities alone is logically valid. The channel structure and its ecological/cognitive justification are indispensable. This does not refute hypotheses about specific measured observation processes. The class of channels here is arbitrary; some choices of R violate exchangeability of individual identities. RC181's independently exchangeable full bit-noise no-go separately shows that exchangeability alone does not force invariant optimum.
+
+Exact integer audit at tau=1/3: for N=4,6,8,10 enumerate every balanced partition up to complement and every Boolean truth table. 138672 comparisons; every maximum exactly 1/9, with precisely the selected partition and complement. The general proof is analytical; no new Lean declaration.
+
+The theorem makes the remaining boundary explicit: positive results conditional on observation/selection assumptions plus negative results proving their necessity at the level of model class. Natural-language empirical validity, model priority and external proof review cannot follow from these mathematical facts. This is a ready-for-criticism research hypothesis, not a closed explanation of semantic universals.
+

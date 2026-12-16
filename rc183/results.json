@@ -1,0 +1,54 @@
+[
+  {
+    "n": 4,
+    "balancedPartitions": 3,
+    "hypothesisChecks": 48,
+    "exactMaximum": [
+      1,
+      9
+    ],
+    "diagonal": [
+      5,
+      12
+    ]
+  },
+  {
+    "n": 6,
+    "balancedPartitions": 10,
+    "hypothesisChecks": 640,
+    "exactMaximum": [
+      1,
+      9
+    ],
+    "diagonal": [
+      5,
+      18
+    ]
+  },
+  {
+    "n": 8,
+    "balancedPartitions": 35,
+    "hypothesisChecks": 8960,
+    "exactMaximum": [
+      1,
+      9
+    ],
+    "diagonal": [
+      5,
+      24
+    ]
+  },
+  {
+    "n": 10,
+    "balancedPartitions": 126,
+    "hypothesisChecks": 129024,
+    "exactMaximum": [
+      1,
+      9
+    ],
+    "diagonal": [
+      5,
+      30
+    ]
+  }
+]

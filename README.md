@@ -78,3 +78,5 @@ Start with [claim-level coverage](rc107/FORMAL_CLOSURE.md), [exact compiler evid
 [New conditional theorems, counterexamples and exact identity-leak boundaries](rc181/THEOREMS.md); [Polish review note](rc181/REVIEW_NOTE_PL.md); [falsification protocol](rc181/FALSIFICATION_PROTOCOL.md). No independent review, empirical validation or new Lean certificate claimed.
 
 [RC182 — outside-restrictor exact separation and intermediate classification](rc182/OUTSIDE_RESTRICTOR.md).
+
+[RC183 — distribution-free impossibility boundary](rc183/NO_GO.md). Same exposure and per-scene accuracy can support any balanced optimum; the empirical channel assumptions are indispensable.
