@@ -40,3 +40,6 @@ import Formal.RC124SpectralEnergy
 import Formal.RC125HiddenSeed
 import Formal.RC131CutGeometry
 import Formal.RC132TraceCapacity
+import Formal.RC136Majority
+import Formal.RC136Pruning
+import Formal.RC136Syndrome

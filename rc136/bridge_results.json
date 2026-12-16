@@ -1,0 +1,11 @@
+{
+  "status": "pass",
+  "majority_exact_binomial_equalities": 512,
+  "majority_exhaustive_cube_coordinate_checks": 78,
+  "pruning_tree_fixtures": 2400,
+  "pruning_pair_partition_checks": 141254,
+  "maximum_original_depth": 9,
+  "maximum_pruned_depth": 5,
+  "arithmetic": "BigInt for all majority equalities; exact Boolean comparisons for pruning",
+  "scope": "Internal regression, not Lean compilation or independent review."
+}
