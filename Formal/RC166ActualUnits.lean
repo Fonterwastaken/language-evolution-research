@@ -35,8 +35,8 @@ theorem margins_unit (r d : ℝ) (t x : ℕ) (hd : 0≤d) (hd' : d≤1/6)
     positiveMargin 1 r d t x=pos d t x ∧
       negativeMargin 1 r d t x=neg r d t x := by
   constructor <;> rcases ht with h|h|h <;> subst t <;> interval_cases x <;>
-    norm_num [positiveMargin,negativeMargin,sceneMass,sceneScore,price,pos,neg,max_def] <;>
-    (try split_ifs) <;> (try ring) <;> nlinarith
+    norm_num [positiveMargin,negativeMargin,sceneMass,sceneScore,price,pos,neg] <;>
+    (try simp (disch := linarith) only [max_eq_left,max_eq_right]) <;> ring
 
 theorem margins_scaled (q r d : ℝ) (t x : ℕ) (hd : 0≤d) (hd' : d≤1/6)
     (ht : t=1 ∨ t=3 ∨ t=5) (hx : x≤3) :
@@ -148,5 +148,65 @@ theorem actual_info_scaled (q r w1 w2 w3 : ℝ) (P : RC122.Policy) (hq : 0≤q) 
   unfold actualInfo RC122.info weightedV
   rw [actual_tv_scaled q r _ hq,actual_tv_scaled q r _ hq,actual_tv_scaled q r _ hq]
   ring
+
+-- The feasible set is defined by the actual mass-weighted Bayes costs and
+-- label contrasts, independently of the earlier normalized frontier.
+def ActualFeasible (q r d w1 w2 w3 B V : ℝ) : Prop :=
+  ∃ a b : Fin 16, ∃ n : ℕ, ∃ (P : Fin n → RC122.Policy) (w : Fin n → ℝ),
+    (∀ i,0≤w i) ∧ (∑ i,w i=1) ∧
+    (∀ i,RC150.usesOnly [a.val,b.val] (P i).1 ∧
+      RC150.usesOnly [a.val,b.val] (P i).2.1 ∧
+      RC150.usesOnly [a.val,b.val] (P i).2.2) ∧
+    (∑ i,w i*actualCost q r d w1 w2 w3 (P i))≤B ∧
+    (∑ i,w i*actualInfo q r w1 w2 w3 (P i))=V
+
+theorem actual_feasible_iff (q r d w1 w2 w3 B V : ℝ)
+    (hq : 0<q) (hd : 0≤d) (hd' : d≤1/6) :
+    ActualFeasible q r d w1 w2 w3 B V ↔ RC163.PhysicalFeasible r d w1 w2 w3 B q V := by
+  classical
+  have hc (n : ℕ) (P : Fin n → RC122.Policy) (w : Fin n → ℝ) :
+      (∑ i,w i*actualCost q r d w1 w2 w3 (P i))=
+        q*(∑ i,w i*RC122.cost r d w1 w2 w3 (P i)) := by
+    rw [Finset.mul_sum]
+    apply Finset.sum_congr rfl
+    intro i _
+    rw [actual_cost_scaled q r d w1 w2 w3 (P i) (le_of_lt hq) hd hd']
+    ring
+  have hv (n : ℕ) (P : Fin n → RC122.Policy) (w : Fin n → ℝ) :
+      (∑ i,w i*actualInfo q r w1 w2 w3 (P i))=
+        q*(∑ i,w i*RC122.info w1 w2 w3 (P i)) := by
+    rw [Finset.mul_sum]
+    apply Finset.sum_congr rfl
+    intro i _
+    rw [actual_info_scaled q r w1 w2 w3 (P i) (le_of_lt hq)]
+    ring
+  constructor
+  · rintro ⟨a,b,n,P,w,hw,hs,hP,hR,hV⟩
+    rw [hc n P w] at hR
+    rw [hv n P w] at hV
+    refine ⟨_,⟨a,b,n,P,w,hw,hs,hP,?_,rfl⟩,hV.symm⟩
+    apply (le_div_iff₀ hq).mpr
+    simpa only [mul_comm] using hR
+  · rintro ⟨v,⟨a,b,n,P,w,hw,hs,hP,hR,hV⟩,hEq⟩
+    refine ⟨a,b,n,P,w,hw,hs,hP,?_,?_⟩
+    · rw [hc n P w,mul_comm]
+      exact (le_div_iff₀ hq).mp hR
+    · rw [hv n P w,hV,← hEq]
+
+theorem exact_actual_frontier (q d g w1 w2 w3 B : ℝ)
+    (hq : 0<q) (hq' : q≤1/5) (hd : 0<d) (hd' : d≤1/6)
+    (hg : 1/6≤g) (hge : g+d=min (1/3+2*d) (2/3-2*d))
+    (hw1 : 0<w1) (hw2 : 0<w2) (hw3 : 0<w3)
+    (hw13 : w3*d≤w1/6) (hw23 : w3*d≤w2/6) (hB : 0≤B) :
+    IsLeast {V : ℝ | ActualFeasible q ((1-4*q)/q) d w1 w2 w3 B V}
+      (q*RC122.frontier d g w1 w2 w3 (B/q)) := by
+  have hr : 1≤(1-4*q)/q := (le_div_iff₀ hq).mpr (by linarith)
+  have he : {V : ℝ | ActualFeasible q ((1-4*q)/q) d w1 w2 w3 B V}=
+      {V : ℝ | RC163.PhysicalFeasible ((1-4*q)/q) d w1 w2 w3 B q V} := by
+    ext V
+    exact actual_feasible_iff q ((1-4*q)/q) d w1 w2 w3 B V hq (le_of_lt hd) hd'
+  rw [he]
+  exact RC163.physical_frontier ((1-4*q)/q) d g w1 w2 w3 B q hr hd hd' hg hge
+    hw1 hw2 hw3 hw13 hw23 hB
 
 end RC166

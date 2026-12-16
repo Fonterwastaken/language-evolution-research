@@ -365,6 +365,8 @@ import Formal
 #print axioms RC166.actual_tv_scaled
 #print axioms RC166.actual_cost_scaled
 #print axioms RC166.actual_info_scaled
+#print axioms RC166.actual_feasible_iff
+#print axioms RC166.exact_actual_frontier
 #print axioms RC168.countable_trace_average
 #print axioms RC168.finite_pushforward
 #print axioms RC168.finite_pushforward_mass

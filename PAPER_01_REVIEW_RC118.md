@@ -156,7 +156,7 @@ Posterior splitting, cut metrics, the majority inequality and Chernoff exponents
 
 ## Formal verification status — RC167
 
-RC147 majority construction and its combinatorial count law passed individual Lean axiom audits. RC156 contains the actual zero-profile necessity and labelled-TV bridge; the prior build had two local numeral goals, repaired in RC164 but awaiting exact-commit confirmation. The general attaining cut laws and Bayes multiway formula are analytical. The corrected public-data replay passed at RC160; human intervention and independent review remain open.
+RC147 majority construction and its combinatorial count law passed individual Lean axiom audits. All seven RC156 declarations (including zero-profile necessity and labelled-TV) passed the individual axiom audit in run 49776743096. The finite common-observation channel necessity and attainment are now supported by audited modules; the full Blackwell equivalence and multiway attainment bridges are analytical. The general attaining cut laws and Bayes multiway formula are analytical. The corrected public-data replay passed at RC160; human intervention and independent review remain open.
 
 See the [current review gate](rc166/CURRENT_REVIEW_GATE.md) and [bounded priority screen](rc164/VERIFICATION_AND_PRIORITY.md). Candidate declarations are not verified until exact compilation and axiom checks pass.
 

@@ -267,7 +267,7 @@ The former restriction to B below or equal to the entry budget has been removed.
 
 ## Formal verification status — RC167
 
-RC122 exact_full_frontier, RC145 exact_raw_frontier, RC150 two_mask_normalization and all five RC159 arbitrary-tree frontier statements have positive individual Lean axiom audits. The [general measurable independent-seed reduction](rc159/CLOSURE_AND_GENERAL_POLICY.md) is analytical, not yet kernel-verified. RC163 hidden-regret and positive-scale IsLeast bridges passed individual axiom audits; RC166 actual-unit identities await verification. The general all-optima architecture theorem remains analytical. Neither mathematical certification nor a human lexical interpretation is fully complete.
+RC122 exact_full_frontier, RC145 exact_raw_frontier, RC150 two_mask_normalization and all five RC159 arbitrary-tree frontier statements have positive individual Lean axiom audits. The [general measurable independent-seed reduction](rc159/CLOSURE_AND_GENERAL_POLICY.md) is analytical, not yet kernel-verified. RC163 hidden-regret and positive-scale IsLeast bridges passed individual axiom audits; RC166 actual-unit identities and the end-to-end actual feasible-set theorem are candidates; RC170 corrects the reported margin proof failures. RC168 adds a candidate measure-theoretic averaging bridge. The general all-optima architecture theorem remains analytical. Neither mathematical certification nor a human lexical interpretation is fully complete.
 
 See the [current review gate](rc166/CURRENT_REVIEW_GATE.md) and [bounded priority screen](rc164/VERIFICATION_AND_PRIORITY.md). Candidate declarations are not verified until exact compilation and axiom checks pass.
 
