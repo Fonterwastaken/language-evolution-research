@@ -53,3 +53,5 @@ import Formal.RC150DirectNormalization
 
 import Formal.RC156MajorityNecessity
 import Formal.RC157BinaryCharacters
+
+import Formal.RC159ArbitraryFrontier

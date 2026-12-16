@@ -331,6 +331,11 @@ import Formal
 #print axioms RC157.zsign_ne_zero
 #print axioms RC157.character_ne_zero
 #print axioms RC157.actual_binary_eigen
+#print axioms RC159.usesOnly_mono
+#print axioms RC159.legal_usesOnly
+#print axioms RC159.arbitrary_policy_covered
+#print axioms RC159.arbitrary_feasible_iff
+#print axioms RC159.exact_arbitrary_frontier
 #print axioms RC103.trueMass_order
 #print axioms RC103.complement_mass
 #print axioms RC103.labelledTV_nested
