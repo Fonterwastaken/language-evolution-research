@@ -150,7 +150,7 @@ theorem posterior_tv {X Y I : Type*} [Fintype X] [Fintype Y]
   intro y _
   rw [h]
   rcases hs y i with hi|hi <;> rcases hs y j with hj|hj <;>
-    simp [hi,hj,abs_mul,abs_div,abs_of_nonneg (hw y),abs_of_nonneg hθ] <;> ring
+    norm_num [hi,hj,abs_mul,abs_div,abs_of_nonneg (hw y),abs_of_nonneg hθ] <;> ring
 
 -- Zero labelled-TV for every pair forces a common posterior sign on each
 -- output of positive mass. Impossible outputs require no sign agreement.

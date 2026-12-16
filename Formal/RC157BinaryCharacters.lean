@@ -10,7 +10,7 @@ noncomputable def zsign (a b : ZMod 2) : ℂ := if a*b=0 then 1 else -1
 
 theorem zsign_add (a b c : ZMod 2) :
     zsign a (b+c)=zsign a b*zsign a c := by
-  fin_cases a <;> fin_cases b <;> fin_cases c <;> norm_num [zsign]
+  fin_cases a <;> fin_cases b <;> fin_cases c <;> norm_num [zsign] <;> decide
 
 noncomputable def character {I : Type*} [Fintype I] [DecidableEq I] (s x : I → ZMod 2) : ℂ :=
   ∏ i,zsign (s i) (x i)
