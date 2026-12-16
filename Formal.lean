@@ -50,3 +50,6 @@ import Formal.RC145RawFeasible
 import Formal.RC147MajorityChannel
 import Formal.RC149SyndromeClosure
 import Formal.RC150DirectNormalization
+
+import Formal.RC156MajorityNecessity
+import Formal.RC157BinaryCharacters
