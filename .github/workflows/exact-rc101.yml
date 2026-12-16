@@ -1,4 +1,4 @@
-name: Exact RC96–RC108 enumeration
+name: Exact RC96–RC109 enumeration
 on: [push, pull_request, workflow_dispatch]
 permissions:
   contents: read
@@ -64,3 +64,5 @@ jobs:
           diff -u rc108/exact_frontier_results.json rc108_frontier_actual.json
           python3 rc108/amplification.py > rc108_amplification_actual.json
           diff -u rc108/amplification_results.json rc108_amplification_actual.json
+          python3 rc109/constrained.py > rc109_constrained_actual.json
+          diff -u rc109/constrained_results.json rc109_constrained_actual.json

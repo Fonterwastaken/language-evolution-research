@@ -25,3 +25,4 @@ import Formal.Frontier
 import Formal.GeneralFeasibility
 import Formal.GeneralDecision
 import Formal.ActionTV
+import Formal.InventoryFrontier
