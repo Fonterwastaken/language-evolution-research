@@ -32,18 +32,20 @@ theorem hidden_mixture_tv {X Y I : Type*} [Fintype X] [Fintype Y] [Fintype I]
   let L : Y → ℝ := fun y => RC108.contrast p (fun x => b x-d x) (fun x => c x y)
   have he (y : Y) : RC108.contrast p (fun x => b x-d x) (fun x => hidden w Q x y)=
       (∑ i,w i*a i y)*L y := by
-    unfold RC108.contrast L
+    change (∑ x,p x*(b x-d x)*hidden w Q x y)=
+      (∑ i,w i*a i y)*(∑ x,p x*(b x-d x)*c x y)
     rw [Finset.mul_sum]
     apply Finset.sum_congr rfl
     intro x _
     rw [factored_hidden w Q a c h]
     ring
   have ht (i : I) (y : Y) : RC108.contrast p (fun x => b x-d x) (fun x => Q i x y)=a i y*L y := by
-    unfold RC108.contrast L
+    change (∑ x,p x*(b x-d x)*Q i x y)=
+      a i y*(∑ x,p x*(b x-d x)*c x y)
     rw [Finset.mul_sum]
     apply Finset.sum_congr rfl
     intro x _
-    rw [h]
+    rw [h i x y]
     ring
   have hp (y : Y) : 0≤∑ i,w i*a i y :=
     Finset.sum_nonneg (fun i _ => mul_nonneg (hw i) (ha i y))
