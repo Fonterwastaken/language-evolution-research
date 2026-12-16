@@ -1,4 +1,4 @@
-name: Exact RC96–RC109 enumeration
+name: Exact RC96–RC110 enumeration
 on: [push, pull_request, workflow_dispatch]
 permissions:
   contents: read
@@ -68,3 +68,4 @@ jobs:
           diff -u rc109/constrained_results.json rc109_constrained_actual.json
           python3 rc109/syndrome.py > rc109_syndrome_actual.json
           diff -u rc109/syndrome_results.json rc109_syndrome_actual.json
+          python3 rc110/verify.py

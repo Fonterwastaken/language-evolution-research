@@ -255,3 +255,8 @@ import Formal
 #print axioms RC110.convolution_character
 #print axioms RC110.complex_syndrome_factor
 #print axioms RC110.unequal_endpoint_order
+#print axioms RC110.visible_root_compatible
+#print axioms RC110.orient_cut
+#print axioms RC110.cut_capacity_mod_complement
+#print axioms RC110.map_ordered_upper
+#print axioms RC110.integrated_pair_lower

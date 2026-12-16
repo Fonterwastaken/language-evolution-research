@@ -122,4 +122,59 @@ theorem unequal_endpoint_order (a b : ℝ) (ha : 0≤a) (hb : b≤1/2)
   linarith only [hh, show 4*a*(b/(a+b))=4*a*b/(a+b) by ring,
     show 4*a*((1-b)/(a+1-b))=4*a*(1-b)/(a+1-b) by ring]
 
+-- The visible root is a garbling of the actual full observation channel.
+-- Universal singleton equality therefore excludes every positive-probability
+-- root that splits a single action class.
+theorem visible_root_compatible {X I Y : Type*} [Fintype X] [Fintype I] [Fintype Y]
+    (p : X → ℝ) (a : X → Bool) (q : I → X → Bool) (w : I → ℝ)
+    (Q : X → Y → ℝ) (G : Y → I × Bool → ℝ)
+    (hp : ∀ x,0<p x) (hw : ∀ i,0≤w i) (hs : ∑ i,w i=1)
+    (hG : ∀ y z,0≤G y z) (hr : ∀ y,∑ z,G y z=1)
+    (hproj : RC102.garble Q G=RC109Info.tagged w (fun i => RC109Info.det (q i)))
+    (hprivacy : ∀ u v,RC103.labelledTV p Q (RC109Info.oneLabel u) (RC109Info.oneLabel v)=
+      RC103.labelledTV p (RC109Info.det a) (RC109Info.oneLabel u) (RC109Info.oneLabel v))
+    (j : I) (hj : 0<w j) (u v : X) (ha : a u=a v) :
+    q j u=q j v := by
+  by_contra hd
+  have h1 := root_positive_gap p q w u v j (hp u) (hp v) hw hs hj hd
+  have h2 := RC108TV.labelledTV_garble p Q G (RC109Info.oneLabel u) (RC109Info.oneLabel v) hG hr
+  rw [hproj,hprivacy u v,RC109Info.singleton_tv_same p a u v ha] at h2
+  exact (not_lt_of_ge h2) h1
+
+def orient {X : Type*} (x0 : X) (q : X → Bool) : X → Bool :=
+  fun x => if q x0 then !q x else q x
+
+theorem orient_cut {X : Type*} (x0 : X) (q cut : X → Bool)
+    (h0 : cut x0=false) (h : q=cut ∨ q=(fun x => !cut x)) :
+    orient x0 q=cut := by
+  rcases h with h|h
+  · rw [h]
+    funext x
+    simp [orient,h0]
+  · rw [h]
+    funext x
+    simp [orient,h0]
+
+-- Canonicalize up to complement; no artificial cost for storing a negated cut.
+theorem cut_capacity_mod_complement {X P I : Type*} [Fintype P] [Fintype I]
+    (x0 : X) (cut : P → X → Bool) (pred : I → X → Bool) (root : P → I)
+    (h0 : ∀ t,cut t x0=false) (hc : Function.Injective cut)
+    (hr : ∀ t,pred (root t)=cut t ∨ pred (root t)=(fun x => !cut t x)) :
+    Fintype.card P≤Fintype.card I := by
+  exact RC109.cut_budget cut (fun j => orient x0 (pred j)) root hc
+    (fun t => orient_cut x0 (pred (root t)) (cut t) (h0 t) (hr t))
+
+-- Integrated finite-observation lower bound, and an ordered-pair upper bound
+-- (the latter is intentionally not claimed as the sharp unordered bound).
+theorem map_ordered_upper {I : Type*} [Fintype I] [DecidableEq I] (L : I → ℝ)
+    (k : I) (hp : ∀ i,0≤L i) (hk : ∀ i,L i≤L k) :
+    (∑ i,L i)-L k ≤ ∑ j,∑ i ∈ Finset.univ.erase j,min (L i) (L j) := by
+  rw [← map_star L k hk]
+  exact Finset.single_le_sum (fun j _ => Finset.sum_nonneg (fun i _ => le_min (hp i) (hp j))) (Finset.mem_univ k)
+
+theorem integrated_pair_lower {I Y : Type*} [Fintype I] [DecidableEq I] [Fintype Y]
+    (L : Y → I → ℝ) (k : Y → I) (i j : I) (hij : i≠j) (hp : ∀ y i,0≤L y i) :
+    (∑ y,min (L y i) (L y j))≤∑ y,((∑ h,L y h)-L y (k y)) := by
+  exact Finset.sum_le_sum (fun y _ => map_pair_lower (L y) (k y) i j hij (hp y))
+
 end RC110

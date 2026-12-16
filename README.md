@@ -62,3 +62,7 @@ Start with [claim-level coverage](rc107/FORMAL_CLOSURE.md), [exact compiler evid
 ## RC109 additions
 
 [New theory and independent exact tests](rc109/THEOREMS_RC109.md): fixed-inventory information frontier, exact discontinuity, universal cut storage threshold, general correlated-noise syndrome spectrum. See the exact workflow result and coverage ledger before treating candidate formal statements as certified. The unrestricted RC108 frontier is not generally attained by constrained dictionaries. No new participant data, independent review or priority clearance.
+
+## RC110 general closure
+
+[RC109 certified base and RC110 proof supplement](rc110/THEOREMS_RC110.md), [rational regression](rc110/verify.py), and `Formal/ZRC110.lean`. RC109: 255 declarations (247 main + 8 bridge) audited at commit `9be62a707ff7a8232c4689db82b5aa39a5b5f527d918b1e4b26d821c29751f51`, [Lean run](https://github.com/Fonterwastaken/language-evolution-research/actions/runs/49733711629). RC110 adds visible-query hidden-seed robustness and sharp unequal-error retention ranges. Candidate formal statements require the new CI result. No independent review, worldwide priority or human validation claimed.
