@@ -170,6 +170,11 @@ import Formal
 #print axioms RC102.semantic_values
 #print axioms RC102.matched_utility_semantic_gap
 #print axioms RC102.scene_semantic_rank_reversal
+#print axioms RC107Spectral.noise_character
+#print axioms RC107Spectral.mask_character
+#print axioms RC107Spectral.eigen_iterate
+#print axioms RC107Spectral.orbit_interior
+#print axioms RC107Spectral.orbit_sign_unconditional
 #print axioms RC107Stationary.step_simplex
 #print axioms RC107Stationary.residual_contraction
 #print axioms RC107Stationary.stationary_exists

@@ -42,7 +42,9 @@ theorem stationary_exists {H : Type*} [Fintype H] (K : H → H → ℝ) (r : H �
   have hcont : Continuous (residual K) := by
     unfold residual step
     fun_prop
-  obtain ⟨p,hp,hmin⟩ := (isCompact_stdSimplex (𝕜 := ℝ) (ι := H)).exists_isMinOn ⟨r,hr⟩ hcont.continuousOn
+  have hcompact : IsCompact (stdSimplex ℝ H) := by
+    first | exact isCompact_stdSimplex | exact isCompact_stdSimplex H | exact isCompact_stdSimplex ℝ H
+  obtain ⟨p,hp,hmin⟩ := hcompact.exists_isMinOn ⟨r,hr⟩ hcont.continuousOn
   have hstep := step_simplex K p hK hrows hp
   have hle : residual K p ≤ residual K (step K p) := hmin hstep
   have hp1 : ∑ i, p i = 1 := hp.2

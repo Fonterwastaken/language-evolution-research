@@ -20,3 +20,4 @@ import Formal.Catalogue
 import Formal.Horizon
 import Formal.Stationary
 import Formal.Architecture
+import Formal.Spectral
