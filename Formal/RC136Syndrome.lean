@@ -1,7 +1,7 @@
 import Formal.RC122Posterior
 
 set_option autoImplicit false
-open scoped BigOperators
+open scoped BigOperators Classical
 namespace RC136Syndrome
 open RC122Posterior
 

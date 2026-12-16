@@ -22,12 +22,14 @@ theorem pivot_formula (s : ℤ) :
   by_cases hs : 0<s
   · have h1 : 0<s+1 := by omega
     have h2 : 0<s-1 := by omega
-    simp [pivot,majority,h0,hp,hn,h1,h2]
+    have hgt : 1 < s := by omega
+    norm_num [pivot,majority,h0,hp,hn,h1,h2,hgt]
   · have h1 : s+1<0 := by omega
     have h2 : s-1<0 := by omega
     have h3 : ¬0<s+1 := by omega
     have h4 : ¬0<s-1 := by omega
-    norm_num [pivot,majority,h0,hp,hn,h1,h2,h3,h4]
+    have hnot : ¬1 < s := by omega
+    norm_num [pivot,majority,h0,hp,hn,h1,h2,h3,h4,hnot]
 
 theorem even_pivot (m k : ℕ) :
     pivot (2*(k:ℤ)-2*(m:ℤ))=if k=m then 1 else 0 := by
@@ -52,7 +54,8 @@ theorem odd_pivot (m k : ℕ) :
     · subst k
       have he : 2*((m+1:ℕ):ℤ)-(2*(m:ℤ)+1)=1 := by push_cast; ring
       have hne : m+1≠m := by omega
-      simp [he,hne]
+      rw [he]
+      norm_num [hne]
     · have hp : 2*(k:ℤ)-(2*(m:ℤ)+1)≠1 := by omega
       have hn : 2*(k:ℤ)-(2*(m:ℤ)+1)≠ -1 := by omega
       simp [hz,hp,hn,h,h']
