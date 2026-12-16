@@ -56,9 +56,13 @@ theorem interval_sum_iff {Y : Type*} [Fintype Y] (l u : Y → ℝ) (J : ℝ)
       refine ⟨fun y => l y+α*(u y-l y), ?_, ?_⟩
       · intro y
         constructor
-        · linarith [mul_nonneg ha0 (sub_nonneg.mpr (hlu y))]
-        · have hh := mul_le_mul_of_nonneg_right ha1 (sub_nonneg.mpr (hlu y))
-          linarith
+        · change l y ≤ l y+α*(u y-l y)
+          exact le_add_of_nonneg_right (mul_nonneg ha0 (sub_nonneg.mpr (hlu y)))
+        · change l y+α*(u y-l y) ≤ u y
+          have hh := mul_le_mul_of_nonneg_right ha1 (sub_nonneg.mpr (hlu y))
+          calc
+            _ ≤ l y+1*(u y-l y) := add_le_add_left hh _
+            _ = u y := by ring
       · simp only [Finset.sum_add_distrib, ← Finset.mul_sum, Finset.sum_sub_distrib]
         dsimp [α]
         field_simp [ne_of_gt hpos] <;> ring
