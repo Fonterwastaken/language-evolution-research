@@ -1,0 +1,7 @@
+# RC149 — final coset grouping candidate
+
+The new module groups the actual Bayes multiplier, not an arbitrary expression assumed equal to it. A coset is its finite subset of H, namely {e : ∃x,A x=y-e}. Equality of these subsets is proved equivalent to membership, using symmetry and transitivity of the image relation. Every realized coset has a representative in it. The change of variable h=y-e is an involution, replacing a sum over im(A) with a sum over the actual coset.
+
+For χ trivial on ker A, the descended character multiplies on the image. Factor ψ(y-e)=ψ(y-r)ψ(r-e) within the coset and group the entire finite multiplier by the map y↦coset(y). Each realized coset is counted once; all other finite subsets contribute zero. For unitary χ, the backward moment is the complex conjugate of the forward moment. actual_unitary_syndrome states the resulting exact sum of complex squared magnitudes divided by coset mass, directly for the kernel from RC122Posterior. Zero mass uses Lean's totalized division; for normalized nonnegative noise this is exactly omission of impossible cosets. No character extension needed.
+
+This is a candidate proof script, not a verified theorem. The full finite-field Fourier basis/row-space identification and explicit nonnegative-real norm corollary can be separately attached to this character theorem; the actual eigenfunction and invisible-character results already passed the partial axiom audit. No independent review or human result implied.

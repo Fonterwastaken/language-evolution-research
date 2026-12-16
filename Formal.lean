@@ -48,3 +48,4 @@ import Formal.RC140ImageMultiplier
 import Formal.RC141RawCatalogue
 import Formal.RC145RawFeasible
 import Formal.RC147MajorityChannel
+import Formal.RC149SyndromeClosure
