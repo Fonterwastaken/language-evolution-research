@@ -1,0 +1,10 @@
+{
+  "status": "pass",
+  "raw_ordered_inventory_pairs": 256,
+  "canonical_inventory_classes": 29,
+  "raw_tree_instances": 1136,
+  "canonical_tree_instances": 1108,
+  "inventory_partition_comparisons": 940,
+  "distinct_scene_partitions": 15,
+  "scope": "Exact finite catalogue equivalence; does not compile Lean or establish arbitrary-policy normalization."
+}

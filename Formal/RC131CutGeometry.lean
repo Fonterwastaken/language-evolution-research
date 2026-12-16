@@ -19,7 +19,7 @@ theorem cut_upper_even (m k : ℕ) :
 
 theorem cut_upper_odd (m k : ℕ) :
     (k:ℝ)*(2*(m:ℝ)+1-(k:ℝ)) ≤ (m:ℝ)*((m:ℝ)+1) := by
-  by_cases h : k≤m
+  by_cases h : k ≤ m
   · have hh : (k:ℝ)≤(m:ℝ) := by exact_mod_cast h
     have H := mul_nonneg (show 0≤(m:ℝ)-(k:ℝ) by linarith)
       (show 0≤(m:ℝ)+1-(k:ℝ) by linarith)

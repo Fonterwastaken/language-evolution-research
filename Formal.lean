@@ -43,3 +43,6 @@ import Formal.RC132TraceCapacity
 import Formal.RC136Majority
 import Formal.RC136Pruning
 import Formal.RC136Syndrome
+import Formal.RC139CountLaw
+import Formal.RC140ImageMultiplier
+import Formal.RC141RawCatalogue
