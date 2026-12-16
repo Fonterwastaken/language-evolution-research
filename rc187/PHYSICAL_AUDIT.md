@@ -31,3 +31,5 @@ At rho=0 observation is independent of the scene, so every detailed Boolean rule
 
 RC185 at commit e0a080716ee831e0446f86a9e8aab910270cc4f9c40e8af42af8483d156ce5df passed all five workflows, including aggregate 449+8 axiom audit (run 49923807311) and exact replay (49923807275). RC186 has 13 added theorem declarations, making 462 the expanded candidate target, not a verified count. RC187 does not modify Lean declarations, hypotheses or audit policy. New independent human experiments, specialist review and proof-level priority determination have not been performed. Existing results may be shared for criticism. A breakthrough announcement remains blocked; no preprint submission or outreach occurred in this checkpoint.
 
+
+RC188 repairs all compiler-reported defects from RC186; see [repair ledger](../rc188/COMPILER_REPAIR.md). Full certification pending.

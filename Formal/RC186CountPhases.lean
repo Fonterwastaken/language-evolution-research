@@ -5,7 +5,7 @@ namespace RC186
 
 def bit (a : Bool) : ℝ := if a then 1 else 0
 
-def gain2 (r : ℝ) (a b c : Bool) : ℝ :=
+noncomputable def gain2 (r : ℝ) (a b c : Bool) : ℝ :=
   let u := (1+r)/2
   let v := (1-r)/2
   let m := (bit a+2*bit b+bit c)/4
@@ -17,7 +17,7 @@ def gain2 (r : ℝ) (a b c : Bool) : ℝ :=
 def reduced2 (t : ℝ) (a b c : Bool) : ℝ :=
   8*(bit a-bit c)^2+4*(bit a-2*bit b+bit c)^2*t
 
-def gain3 (r : ℝ) (a b c d : Bool) : ℝ :=
+noncomputable def gain3 (r : ℝ) (a b c d : Bool) : ℝ :=
   let u := (1+r)/2
   let v := (1-r)/2
   let m := (bit a+3*bit b+3*bit c+bit d)/8
@@ -55,7 +55,7 @@ theorem two_classes (t : ℝ) (a b c : Bool) :
     norm_num [reduced2,bit] <;> ring_nf <;> simp
 
 theorem two_optimum (t : ℝ) (ht : 0<t) (a b c : Bool) :
-    reduced2 t a b c≤max (8+4*t) (16*t) := by
+    reduced2 t a b c≤ max (8+4*t) (16*t) := by
   rcases two_classes t a b c with h|h|h <;> rw [h]
   · exact le_trans (by linarith : 0≤8+4*t) (le_max_left _ _)
   · exact le_max_left _ _
@@ -106,7 +106,7 @@ theorem four_mixture (t : ℝ) :
   ring
 
 theorem four_upper (t : ℝ) (ht : 0<t) (ht1 : t<1) (a b c d e : Bool) :
-    reduced4 t a b c d e≤max (T t) (max (M t) (P t)) := by
+    reduced4 t a b c d e≤ max (T t) (max (M t) (P t)) := by
   have h2 : t^2<1 := by nlinarith [mul_pos (sub_pos.mpr ht1) (show 0<1+t by linarith)]
   have h3 : t^3<1 := by nlinarith [mul_pos (sub_pos.mpr ht1) (show 0<1+t+t^2 by positivity)]
   have hn2 : 0≤t^2 := sq_nonneg t
@@ -115,10 +115,10 @@ theorem four_upper (t : ℝ) (ht : 0<t) (ht1 : t<1) (a b c d e : Bool) :
     unfold M
     have H := mul_pos (sub_pos.mpr ht1) (show 0<1+t+2*t^2 by positivity)
     nlinarith
-  have hT : T t≤max (T t) (max (M t) (P t)) := le_max_left _ _
-  have hM : M t≤max (T t) (max (M t) (P t)) :=
+  have hT : T t≤ max (T t) (max (M t) (P t)) := le_max_left _ _
+  have hM : M t≤ max (T t) (max (M t) (P t)) :=
     le_trans (le_max_left _ _) (le_max_right _ _)
-  have hP : P t≤max (T t) (max (M t) (P t)) :=
+  have hP : P t≤ max (T t) (max (M t) (P t)) :=
     le_trans (le_max_right _ _) (le_max_right _ _)
   rcases four_classes t a b c d e with h|h|h|h|h|h|h|h|h|h <;> rw [h]
   · exact le_trans (by unfold T; linarith) hT
