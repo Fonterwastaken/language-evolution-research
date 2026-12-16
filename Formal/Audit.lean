@@ -4,6 +4,11 @@ import Formal
 #print axioms RC98.finite_jensen_square
 #print axioms RC98.acquisition_collision_bridge
 #print axioms RC98.recovery_closed_form
+#print axioms RC107Catalogue.all_certificates_valid
+#print axioms RC107Catalogue.certificate_garbling
+#print axioms RC107Catalogue.all_catalogue_comparable
+#print axioms RC107Catalogue.comparable_garbling
+#print axioms RC107Catalogue.optimal_canonical_comparable
 #print axioms RC102.bayes_factorization
 #print axioms RC102.posterior_normalized
 #print axioms RC102.posterior_nonnegative

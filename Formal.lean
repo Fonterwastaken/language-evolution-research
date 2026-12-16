@@ -16,3 +16,4 @@ import Formal.ReviewClosure
 import Formal.Coupling
 import Formal.Extremality
 import Formal.Robustness
+import Formal.Catalogue
