@@ -121,7 +121,7 @@ theorem character_cancel {G : Type*} [Group G] [Fintype G] (χ : G → ℝ) (g :
     (hm : ∀ a b,χ (a*b)=χ a*χ b) (hg : χ g = -1) : ∑ x,χ x=0 := by
   have h := Equiv.sum_comp (Equiv.mulLeft g) χ
   change (∑ x,χ (g*x))=∑ x,χ x at h
-  simp only [hm,← Finset.mul_sum,hg,neg_one_mul] at h
+  simp only [hm,hg,neg_one_mul,Finset.sum_neg_distrib] at h
   linarith
 
 -- Syndrome-conditioned independent forward/posterior noise draws yield the
