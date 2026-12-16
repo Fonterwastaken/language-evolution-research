@@ -1,0 +1,762 @@
+{
+  "status": "pass",
+  "rows": [
+    {
+      "cue_flip": 0,
+      "label_flip": 0,
+      "trials": 8,
+      "effective_theta": 0.5,
+      "known_label_accuracy": 0.75,
+      "ambiguous": 0.5,
+      "separated": 0.8495397567749023
+    },
+    {
+      "cue_flip": 0,
+      "label_flip": 0,
+      "trials": 12,
+      "effective_theta": 0.5,
+      "known_label_accuracy": 0.75,
+      "ambiguous": 0.5,
+      "separated": 0.898779925191775
+    },
+    {
+      "cue_flip": 0,
+      "label_flip": 0,
+      "trials": 24,
+      "effective_theta": 0.5,
+      "known_label_accuracy": 0.75,
+      "ambiguous": 0.5,
+      "separated": 0.9651195259278378
+    },
+    {
+      "cue_flip": 0,
+      "label_flip": 0,
+      "trials": 32,
+      "effective_theta": 0.5,
+      "known_label_accuracy": 0.75,
+      "ambiguous": 0.5,
+      "separated": 0.9820093332488418
+    },
+    {
+      "cue_flip": 0,
+      "label_flip": 0.05,
+      "trials": 8,
+      "effective_theta": 0.45,
+      "known_label_accuracy": 0.725,
+      "ambiguous": 0.5,
+      "separated": 0.8216212491221428
+    },
+    {
+      "cue_flip": 0,
+      "label_flip": 0.05,
+      "trials": 12,
+      "effective_theta": 0.45,
+      "known_label_accuracy": 0.725,
+      "ambiguous": 0.5,
+      "separated": 0.8718765127115823
+    },
+    {
+      "cue_flip": 0,
+      "label_flip": 0.05,
+      "trials": 24,
+      "effective_theta": 0.45,
+      "known_label_accuracy": 0.725,
+      "ambiguous": 0.5,
+      "separated": 0.9468395778852473
+    },
+    {
+      "cue_flip": 0,
+      "label_flip": 0.05,
+      "trials": 32,
+      "effective_theta": 0.45,
+      "known_label_accuracy": 0.725,
+      "ambiguous": 0.5,
+      "separated": 0.9690840630769602
+    },
+    {
+      "cue_flip": 0,
+      "label_flip": 0.1,
+      "trials": 8,
+      "effective_theta": 0.4,
+      "known_label_accuracy": 0.7,
+      "ambiguous": 0.5,
+      "separated": 0.7916052968749998
+    },
+    {
+      "cue_flip": 0,
+      "label_flip": 0.1,
+      "trials": 12,
+      "effective_theta": 0.4,
+      "known_label_accuracy": 0.7,
+      "ambiguous": 0.5,
+      "separated": 0.8413892062884567
+    },
+    {
+      "cue_flip": 0,
+      "label_flip": 0.1,
+      "trials": 24,
+      "effective_theta": 0.4,
+      "known_label_accuracy": 0.7,
+      "ambiguous": 0.5,
+      "separated": 0.9225644180323449
+    },
+    {
+      "cue_flip": 0,
+      "label_flip": 0.1,
+      "trials": 32,
+      "effective_theta": 0.4,
+      "known_label_accuracy": 0.7,
+      "ambiguous": 0.5,
+      "separated": 0.9500080499086305
+    },
+    {
+      "cue_flip": 0.05,
+      "label_flip": 0,
+      "trials": 8,
+      "effective_theta": 0.45,
+      "known_label_accuracy": 0.725,
+      "ambiguous": 0.5,
+      "separated": 0.8216212491221428
+    },
+    {
+      "cue_flip": 0.05,
+      "label_flip": 0,
+      "trials": 12,
+      "effective_theta": 0.45,
+      "known_label_accuracy": 0.725,
+      "ambiguous": 0.5,
+      "separated": 0.8718765127115823
+    },
+    {
+      "cue_flip": 0.05,
+      "label_flip": 0,
+      "trials": 24,
+      "effective_theta": 0.45,
+      "known_label_accuracy": 0.725,
+      "ambiguous": 0.5,
+      "separated": 0.9468395778852473
+    },
+    {
+      "cue_flip": 0.05,
+      "label_flip": 0,
+      "trials": 32,
+      "effective_theta": 0.45,
+      "known_label_accuracy": 0.725,
+      "ambiguous": 0.5,
+      "separated": 0.9690840630769602
+    },
+    {
+      "cue_flip": 0.05,
+      "label_flip": 0.05,
+      "trials": 8,
+      "effective_theta": 0.405,
+      "known_label_accuracy": 0.7025,
+      "ambiguous": 0.5,
+      "separated": 0.7946967743981863
+    },
+    {
+      "cue_flip": 0.05,
+      "label_flip": 0.05,
+      "trials": 12,
+      "effective_theta": 0.405,
+      "known_label_accuracy": 0.7025,
+      "ambiguous": 0.5,
+      "separated": 0.844596307981528
+    },
+    {
+      "cue_flip": 0.05,
+      "label_flip": 0.05,
+      "trials": 24,
+      "effective_theta": 0.405,
+      "known_label_accuracy": 0.7025,
+      "ambiguous": 0.5,
+      "separated": 0.9252831980196072
+    },
+    {
+      "cue_flip": 0.05,
+      "label_flip": 0.05,
+      "trials": 32,
+      "effective_theta": 0.405,
+      "known_label_accuracy": 0.7025,
+      "ambiguous": 0.5,
+      "separated": 0.9522336708687722
+    },
+    {
+      "cue_flip": 0.05,
+      "label_flip": 0.1,
+      "trials": 8,
+      "effective_theta": 0.36000000000000004,
+      "known_label_accuracy": 0.68,
+      "ambiguous": 0.5,
+      "separated": 0.7661922697904002
+    },
+    {
+      "cue_flip": 0.05,
+      "label_flip": 0.1,
+      "trials": 12,
+      "effective_theta": 0.36000000000000004,
+      "known_label_accuracy": 0.68,
+      "ambiguous": 0.5,
+      "separated": 0.8145006076475849
+    },
+    {
+      "cue_flip": 0.05,
+      "label_flip": 0.1,
+      "trials": 24,
+      "effective_theta": 0.36000000000000004,
+      "known_label_accuracy": 0.68,
+      "ambiguous": 0.5,
+      "separated": 0.8983569313573664
+    },
+    {
+      "cue_flip": 0.05,
+      "label_flip": 0.1,
+      "trials": 32,
+      "effective_theta": 0.36000000000000004,
+      "known_label_accuracy": 0.68,
+      "ambiguous": 0.5,
+      "separated": 0.9293693905312262
+    },
+    {
+      "cue_flip": 0.1,
+      "label_flip": 0,
+      "trials": 8,
+      "effective_theta": 0.4,
+      "known_label_accuracy": 0.7,
+      "ambiguous": 0.5,
+      "separated": 0.7916052968749998
+    },
+    {
+      "cue_flip": 0.1,
+      "label_flip": 0,
+      "trials": 12,
+      "effective_theta": 0.4,
+      "known_label_accuracy": 0.7,
+      "ambiguous": 0.5,
+      "separated": 0.8413892062884567
+    },
+    {
+      "cue_flip": 0.1,
+      "label_flip": 0,
+      "trials": 24,
+      "effective_theta": 0.4,
+      "known_label_accuracy": 0.7,
+      "ambiguous": 0.5,
+      "separated": 0.9225644180323449
+    },
+    {
+      "cue_flip": 0.1,
+      "label_flip": 0,
+      "trials": 32,
+      "effective_theta": 0.4,
+      "known_label_accuracy": 0.7,
+      "ambiguous": 0.5,
+      "separated": 0.9500080499086305
+    },
+    {
+      "cue_flip": 0.1,
+      "label_flip": 0.05,
+      "trials": 8,
+      "effective_theta": 0.36000000000000004,
+      "known_label_accuracy": 0.68,
+      "ambiguous": 0.5,
+      "separated": 0.7661922697904002
+    },
+    {
+      "cue_flip": 0.1,
+      "label_flip": 0.05,
+      "trials": 12,
+      "effective_theta": 0.36000000000000004,
+      "known_label_accuracy": 0.68,
+      "ambiguous": 0.5,
+      "separated": 0.8145006076475849
+    },
+    {
+      "cue_flip": 0.1,
+      "label_flip": 0.05,
+      "trials": 24,
+      "effective_theta": 0.36000000000000004,
+      "known_label_accuracy": 0.68,
+      "ambiguous": 0.5,
+      "separated": 0.8983569313573664
+    },
+    {
+      "cue_flip": 0.1,
+      "label_flip": 0.05,
+      "trials": 32,
+      "effective_theta": 0.36000000000000004,
+      "known_label_accuracy": 0.68,
+      "ambiguous": 0.5,
+      "separated": 0.9293693905312262
+    },
+    {
+      "cue_flip": 0.1,
+      "label_flip": 0.1,
+      "trials": 8,
+      "effective_theta": 0.32000000000000006,
+      "known_label_accuracy": 0.66,
+      "ambiguous": 0.5,
+      "separated": 0.7396371528632001
+    },
+    {
+      "cue_flip": 0.1,
+      "label_flip": 0.1,
+      "trials": 12,
+      "effective_theta": 0.32000000000000006,
+      "known_label_accuracy": 0.66,
+      "ambiguous": 0.5,
+      "separated": 0.7855013006849024
+    },
+    {
+      "cue_flip": 0.1,
+      "label_flip": 0.1,
+      "trials": 24,
+      "effective_theta": 0.32000000000000006,
+      "known_label_accuracy": 0.66,
+      "ambiguous": 0.5,
+      "separated": 0.86963774126694
+    },
+    {
+      "cue_flip": 0.1,
+      "label_flip": 0.1,
+      "trials": 32,
+      "effective_theta": 0.32000000000000006,
+      "known_label_accuracy": 0.66,
+      "ambiguous": 0.5,
+      "separated": 0.9032771636000727
+    },
+    {
+      "cue_flip": 0.2,
+      "label_flip": 0,
+      "trials": 8,
+      "effective_theta": 0.3,
+      "known_label_accuracy": 0.65,
+      "ambiguous": 0.5,
+      "separated": 0.725963519104004
+    },
+    {
+      "cue_flip": 0.2,
+      "label_flip": 0,
+      "trials": 12,
+      "effective_theta": 0.3,
+      "known_label_accuracy": 0.65,
+      "ambiguous": 0.5,
+      "separated": 0.7702519624725538
+    },
+    {
+      "cue_flip": 0.2,
+      "label_flip": 0,
+      "trials": 24,
+      "effective_theta": 0.3,
+      "known_label_accuracy": 0.65,
+      "ambiguous": 0.5,
+      "separated": 0.8535517728503913
+    },
+    {
+      "cue_flip": 0.2,
+      "label_flip": 0,
+      "trials": 32,
+      "effective_theta": 0.3,
+      "known_label_accuracy": 0.65,
+      "ambiguous": 0.5,
+      "separated": 0.8880377414456873
+    },
+    {
+      "cue_flip": 0.2,
+      "label_flip": 0.05,
+      "trials": 8,
+      "effective_theta": 0.27,
+      "known_label_accuracy": 0.635,
+      "ambiguous": 0.5,
+      "separated": 0.7049965360224804
+    },
+    {
+      "cue_flip": 0.2,
+      "label_flip": 0.05,
+      "trials": 12,
+      "effective_theta": 0.27,
+      "known_label_accuracy": 0.635,
+      "ambiguous": 0.5,
+      "separated": 0.746497169552459
+    },
+    {
+      "cue_flip": 0.2,
+      "label_flip": 0.05,
+      "trials": 24,
+      "effective_theta": 0.27,
+      "known_label_accuracy": 0.635,
+      "ambiguous": 0.5,
+      "separated": 0.8272697534854397
+    },
+    {
+      "cue_flip": 0.2,
+      "label_flip": 0.05,
+      "trials": 32,
+      "effective_theta": 0.27,
+      "known_label_accuracy": 0.635,
+      "ambiguous": 0.5,
+      "separated": 0.8623313288767144
+    },
+    {
+      "cue_flip": 0.2,
+      "label_flip": 0.1,
+      "trials": 8,
+      "effective_theta": 0.24,
+      "known_label_accuracy": 0.62,
+      "ambiguous": 0.5,
+      "separated": 0.6835249357826
+    },
+    {
+      "cue_flip": 0.2,
+      "label_flip": 0.1,
+      "trials": 12,
+      "effective_theta": 0.24,
+      "known_label_accuracy": 0.62,
+      "ambiguous": 0.5,
+      "separated": 0.7217540929973908
+    },
+    {
+      "cue_flip": 0.2,
+      "label_flip": 0.1,
+      "trials": 24,
+      "effective_theta": 0.24,
+      "known_label_accuracy": 0.62,
+      "ambiguous": 0.5,
+      "separated": 0.7984553884254499
+    },
+    {
+      "cue_flip": 0.2,
+      "label_flip": 0.1,
+      "trials": 32,
+      "effective_theta": 0.24,
+      "known_label_accuracy": 0.62,
+      "ambiguous": 0.5,
+      "separated": 0.8331679048869404
+    },
+    {
+      "cue_flip": 0.3,
+      "label_flip": 0,
+      "trials": 8,
+      "effective_theta": 0.2,
+      "known_label_accuracy": 0.6,
+      "ambiguous": 0.5,
+      "separated": 0.6541988749999998
+    },
+    {
+      "cue_flip": 0.3,
+      "label_flip": 0,
+      "trials": 12,
+      "effective_theta": 0.2,
+      "known_label_accuracy": 0.6,
+      "ambiguous": 0.5,
+      "separated": 0.6873749451275001
+    },
+    {
+      "cue_flip": 0.3,
+      "label_flip": 0,
+      "trials": 24,
+      "effective_theta": 0.2,
+      "known_label_accuracy": 0.6,
+      "ambiguous": 0.5,
+      "separated": 0.7562892647898556
+    },
+    {
+      "cue_flip": 0.3,
+      "label_flip": 0,
+      "trials": 32,
+      "effective_theta": 0.2,
+      "known_label_accuracy": 0.6,
+      "ambiguous": 0.5,
+      "separated": 0.7889861197347331
+    },
+    {
+      "cue_flip": 0.3,
+      "label_flip": 0.05,
+      "trials": 8,
+      "effective_theta": 0.18000000000000002,
+      "known_label_accuracy": 0.59,
+      "ambiguous": 0.5,
+      "separated": 0.6392721161576397
+    },
+    {
+      "cue_flip": 0.3,
+      "label_flip": 0.05,
+      "trials": 12,
+      "effective_theta": 0.18000000000000002,
+      "known_label_accuracy": 0.59,
+      "ambiguous": 0.5,
+      "separated": 0.6696532849616541
+    },
+    {
+      "cue_flip": 0.3,
+      "label_flip": 0.05,
+      "trials": 24,
+      "effective_theta": 0.18000000000000002,
+      "known_label_accuracy": 0.59,
+      "ambiguous": 0.5,
+      "separated": 0.7337100257825995
+    },
+    {
+      "cue_flip": 0.3,
+      "label_flip": 0.05,
+      "trials": 32,
+      "effective_theta": 0.18000000000000002,
+      "known_label_accuracy": 0.59,
+      "ambiguous": 0.5,
+      "separated": 0.7647209007512582
+    },
+    {
+      "cue_flip": 0.3,
+      "label_flip": 0.1,
+      "trials": 8,
+      "effective_theta": 0.16000000000000003,
+      "known_label_accuracy": 0.5800000000000001,
+      "ambiguous": 0.5,
+      "separated": 0.6241909494044002
+    },
+    {
+      "cue_flip": 0.3,
+      "label_flip": 0.1,
+      "trials": 12,
+      "effective_theta": 0.16000000000000003,
+      "known_label_accuracy": 0.5800000000000001,
+      "ambiguous": 0.5,
+      "separated": 0.6516168871816092
+    },
+    {
+      "cue_flip": 0.3,
+      "label_flip": 0.1,
+      "trials": 24,
+      "effective_theta": 0.16000000000000003,
+      "known_label_accuracy": 0.5800000000000001,
+      "ambiguous": 0.5,
+      "separated": 0.7102170228182629
+    },
+    {
+      "cue_flip": 0.3,
+      "label_flip": 0.1,
+      "trials": 32,
+      "effective_theta": 0.16000000000000003,
+      "known_label_accuracy": 0.5800000000000001,
+      "ambiguous": 0.5,
+      "separated": 0.7390989621725141
+    },
+    {
+      "cue_flip": 0.4,
+      "label_flip": 0,
+      "trials": 8,
+      "effective_theta": 0.09999999999999998,
+      "known_label_accuracy": 0.55,
+      "ambiguous": 0.5,
+      "separated": 0.5781865143432618
+    },
+    {
+      "cue_flip": 0.4,
+      "label_flip": 0,
+      "trials": 12,
+      "effective_theta": 0.09999999999999998,
+      "known_label_accuracy": 0.55,
+      "ambiguous": 0.5,
+      "separated": 0.5959412465887151
+    },
+    {
+      "cue_flip": 0.4,
+      "label_flip": 0,
+      "trials": 24,
+      "effective_theta": 0.09999999999999998,
+      "known_label_accuracy": 0.55,
+      "ambiguous": 0.5,
+      "separated": 0.6350471778773245
+    },
+    {
+      "cue_flip": 0.4,
+      "label_flip": 0,
+      "trials": 32,
+      "effective_theta": 0.09999999999999998,
+      "known_label_accuracy": 0.55,
+      "ambiguous": 0.5,
+      "separated": 0.655121005935917
+    },
+    {
+      "cue_flip": 0.4,
+      "label_flip": 0.05,
+      "trials": 8,
+      "effective_theta": 0.08999999999999998,
+      "known_label_accuracy": 0.545,
+      "ambiguous": 0.5,
+      "separated": 0.5704302860038287
+    },
+    {
+      "cue_flip": 0.4,
+      "label_flip": 0.05,
+      "trials": 12,
+      "effective_theta": 0.08999999999999998,
+      "known_label_accuracy": 0.545,
+      "ambiguous": 0.5,
+      "separated": 0.5864777167109039
+    },
+    {
+      "cue_flip": 0.4,
+      "label_flip": 0.05,
+      "trials": 24,
+      "effective_theta": 0.08999999999999998,
+      "known_label_accuracy": 0.545,
+      "ambiguous": 0.5,
+      "separated": 0.6219537367517917
+    },
+    {
+      "cue_flip": 0.4,
+      "label_flip": 0.05,
+      "trials": 32,
+      "effective_theta": 0.08999999999999998,
+      "known_label_accuracy": 0.545,
+      "ambiguous": 0.5,
+      "separated": 0.6402539427017993
+    },
+    {
+      "cue_flip": 0.4,
+      "label_flip": 0.1,
+      "trials": 8,
+      "effective_theta": 0.07999999999999999,
+      "known_label_accuracy": 0.54,
+      "ambiguous": 0.5,
+      "separated": 0.5626543864598001
+    },
+    {
+      "cue_flip": 0.4,
+      "label_flip": 0.1,
+      "trials": 12,
+      "effective_theta": 0.07999999999999999,
+      "known_label_accuracy": 0.54,
+      "ambiguous": 0.5,
+      "separated": 0.5769731392255177
+    },
+    {
+      "cue_flip": 0.4,
+      "label_flip": 0.1,
+      "trials": 24,
+      "effective_theta": 0.07999999999999999,
+      "known_label_accuracy": 0.54,
+      "ambiguous": 0.5,
+      "separated": 0.6087320708435883
+    },
+    {
+      "cue_flip": 0.4,
+      "label_flip": 0.1,
+      "trials": 32,
+      "effective_theta": 0.07999999999999999,
+      "known_label_accuracy": 0.54,
+      "ambiguous": 0.5,
+      "separated": 0.6251868761656298
+    },
+    {
+      "cue_flip": 0.5,
+      "label_flip": 0,
+      "trials": 8,
+      "effective_theta": 0,
+      "known_label_accuracy": 0.5,
+      "ambiguous": 0.5,
+      "separated": 0.5
+    },
+    {
+      "cue_flip": 0.5,
+      "label_flip": 0,
+      "trials": 12,
+      "effective_theta": 0,
+      "known_label_accuracy": 0.5,
+      "ambiguous": 0.5,
+      "separated": 0.5
+    },
+    {
+      "cue_flip": 0.5,
+      "label_flip": 0,
+      "trials": 24,
+      "effective_theta": 0,
+      "known_label_accuracy": 0.5,
+      "ambiguous": 0.5,
+      "separated": 0.5
+    },
+    {
+      "cue_flip": 0.5,
+      "label_flip": 0,
+      "trials": 32,
+      "effective_theta": 0,
+      "known_label_accuracy": 0.5,
+      "ambiguous": 0.5,
+      "separated": 0.4999999999999999
+    },
+    {
+      "cue_flip": 0.5,
+      "label_flip": 0.05,
+      "trials": 8,
+      "effective_theta": 0,
+      "known_label_accuracy": 0.5,
+      "ambiguous": 0.5,
+      "separated": 0.5
+    },
+    {
+      "cue_flip": 0.5,
+      "label_flip": 0.05,
+      "trials": 12,
+      "effective_theta": 0,
+      "known_label_accuracy": 0.5,
+      "ambiguous": 0.5,
+      "separated": 0.5
+    },
+    {
+      "cue_flip": 0.5,
+      "label_flip": 0.05,
+      "trials": 24,
+      "effective_theta": 0,
+      "known_label_accuracy": 0.5,
+      "ambiguous": 0.5,
+      "separated": 0.5
+    },
+    {
+      "cue_flip": 0.5,
+      "label_flip": 0.05,
+      "trials": 32,
+      "effective_theta": 0,
+      "known_label_accuracy": 0.5,
+      "ambiguous": 0.5,
+      "separated": 0.4999999999999999
+    },
+    {
+      "cue_flip": 0.5,
+      "label_flip": 0.1,
+      "trials": 8,
+      "effective_theta": 0,
+      "known_label_accuracy": 0.5,
+      "ambiguous": 0.5,
+      "separated": 0.5
+    },
+    {
+      "cue_flip": 0.5,
+      "label_flip": 0.1,
+      "trials": 12,
+      "effective_theta": 0,
+      "known_label_accuracy": 0.5,
+      "ambiguous": 0.5,
+      "separated": 0.5
+    },
+    {
+      "cue_flip": 0.5,
+      "label_flip": 0.1,
+      "trials": 24,
+      "effective_theta": 0,
+      "known_label_accuracy": 0.5,
+      "ambiguous": 0.5,
+      "separated": 0.5
+    },
+    {
+      "cue_flip": 0.5,
+      "label_flip": 0.1,
+      "trials": 32,
+      "effective_theta": 0,
+      "known_label_accuracy": 0.5,
+      "ambiguous": 0.5,
+      "separated": 0.4999999999999999
+    }
+  ],
+  "scope": "Sensitivity of the ideal two-candidate model under common independent symmetric extra cue and label flips. Not empirical human effects."
+}

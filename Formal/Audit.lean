@@ -205,6 +205,9 @@ import Formal
 #print axioms RC118.balanced_no_extra_split
 #print axioms RC118.root_partition
 #print axioms RC118.balanced_storage_lower
+#print axioms RC119.segment_attainment
+#print axioms RC119.upper_supports
+#print axioms RC119.upper_line_order
 #print axioms RC103.trueMass_order
 #print axioms RC103.complement_mass
 #print axioms RC103.labelledTV_nested
