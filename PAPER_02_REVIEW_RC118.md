@@ -46,7 +46,7 @@ For a fixed reference with inclusion profile $h_s$ depending only on size, the w
 
 $$\max_{s\ge2}a^{st}\max(U_s^t-h_s^t,h_s^t-L_s^t).$$
 
-Independent Bernoulli inclusions give $h_s=p^s$ (random budget); uniform fixed-size sampling gives $h_s=\binom bs/\binom ns$ (zero for $s>b$). With unequal coordinate marginals or restricted permissible subsets, minimize and maximize $\Pr(S\subseteq O)$ by linear programming on schedule probabilities for each $S$. The same norm argument proves exactness; a closed formula is not claimed in that generality.
+Independent Bernoulli inclusions give $h_s=p^s$ (random budget); uniform fixed-size sampling gives $h_s=\binom bs/\binom ns$ (zero for $s>b$). With unequal coordinate marginals or restricted permissible subsets, minimize and maximize $\Pr(S\subseteq O)$ by linear programming on schedule probabilities for each $S$. The same norm argument proves exactness; Section 7 supplies a closed formula for arbitrary unequal marginals under a fixed budget and otherwise unrestricted masks; for arbitrary restricted permissible subsets the LP formulation remains the claim.
 
 # 3. Total variation and sharp matched-proper-marginal bounds
 
@@ -154,7 +154,7 @@ Take the maximizing S and choose endpoint-attaining laws at each round. The cons
 
 Independent check: 852 seeded fixtures, 1704 SciPy HiGHS optimizations over actual schedule weights, n=2..7, including degenerate marginal vectors; max absolute numerical discrepancy 3.3306690738754696e-16. Formula evaluated with exact rational arithmetic; LP cross-check floating point. The proof is analytical, not yet mechanized. General correlated linear-observation noise uses the RC109 syndrome formula; the product-mask theorem here does not extend to arbitrary correlated noise without further constraints.
 
-Prior work: Rafferty, Griffiths & Klein (2014), DOI 10.1111/cogs.12112, already analyze convergence under parameter dropping, including nonuniform dropping in section 5.1.4 and Appendix A.4. Our comparison fixes individual marginals and varies their joint law; it targets transient operator differences, not a new convergence theory. Griffiths & Kalish (2007) establish posterior-sampling invariant-prior dynamics. Rafferty, Griffiths & Ettlinger (2013), DOI to be checked before use, warn that learnability alone does not establish a cultural universal. No claim of independent first priority.
+Prior work: Rafferty, Griffiths & Klein (2014), DOI 10.1111/cogs.12112, already analyze convergence under parameter dropping, including nonuniform dropping in section 5.1.4 and Appendix A.4. Our comparison fixes individual marginals and varies their joint law; it targets transient operator differences, not a new convergence theory. Griffiths & Kalish (2007) establish posterior-sampling invariant-prior dynamics. Rafferty, Griffiths & Ettlinger (2013), DOI 10.1016/j.cognition.2013.05.003, warn that learnability alone does not establish a cultural universal. No claim of independent first priority.
 
 # 8. Exogenous temporal coupling
 
@@ -209,3 +209,5 @@ See the [current review gate](rc166/CURRENT_REVIEW_GATE.md) and [bounded priorit
 Fixed baseline RC161: [all 397 main and 8 bridge declarations audited](https://github.com/Fonterwastaken/language-evolution-research/actions/runs/49775167951). All six exact-commit workflows passed. Extended mathematical claims must be assessed separately.
 
 **Frozen-library verification update (RC174):** the exact RC172 build passed all 449 main declarations and 8 RC101 bridges, including every RC166 actual-unit theorem. See [final certificate](rc174/FINAL_LEAN_CERTIFICATE.md). This certifies the encoded library, not the remaining analytical extensions, priority or empirical linguistic conclusions.
+
+**RC175 review scope:** see [claim-to-proof mapping and analytical bridges](rc175/CLAIM_SCOPE.md), [short review targets](rc175/REVIEW_BRIEFS.md), and [bounded literature comparison](rc176/PRIORITY_COMPARISON.md). The exact frozen Lean certificate remains unchanged. This draft is for independent critique, not an announcement of priority or a complete theory of language evolution.

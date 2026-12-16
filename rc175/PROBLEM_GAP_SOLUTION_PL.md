@@ -1,0 +1,11 @@
+# Problem – luka – rozwiązanie (wersja do konsultacji językoznawczej)
+
+**Problem.** Dlaczego niektóre znaczenia i struktury językowe są łatwiejsze do nauczenia i trwalsze w przekazie? Chcę zbadać jeden mechanizm, a nie od razu wyjaśnić całą ewolucję języka: czy oprócz tego, ile informacji otrzymuje uczący się, ważne jest również to, które informacje otrzymuje razem.
+
+**Luka.** Badania nad uczeniem języka uwzględniają zarówno właściwości znaczeń, jak i dostępność przykładów. Trudno jednak oddzielić te czynniki: dwie sytuacje mogą równie dobrze pozwalać przewidywać prawdziwość każdego znanego zdania, a mimo to inaczej pomagać w odkrywaniu, które znaczenie ma nowe słowo. Nie twierdzę, że nikt wcześniej nie badał tego problemu. Chcę sprawdzić, czy można dokładnie kontrolować tę różnicę w eksperymencie.
+
+**Rozwiązanie.** Proponuję nauczyć uczestników nowego wyrażenia odnoszącego się do liczby elementów w określonym zbiorze. W obu grupach kandydackie znaczenia, rozkład scen i indywidualna informatywność wskazówek są te same, ale wskazówki inaczej współwystępują. Matematyczny idealny obserwator ma wówczas inną możliwość rozróżnienia konkurencyjnych znaczeń. Uczestnikom nie podaję reguł; po nauce testuję ich interpretacje na nowych, w pełni widocznych scenach, bez premii za działanie. Przykład: „dokładnie dwóch studentów zdało” i „co najmniej dwóch studentów zdało” są związane wynikaniem, więc nie wolno traktować ich jak dowolnych symetrycznych alternatyw. Konstrukcja eksperymentu musi uwzględniać tę różnicę. Podobny kontrast dotyczy form fleksyjnych: współwystępowanie może być pomocne w odkrywaniu wzorca, a zbędne, jeśli wzorzec jest już znany.
+
+Część matematyczna daje warunkowe twierdzenia o identyfikacji, transmisji i koszcie dostępu do informacji; biblioteka Lean ma 449 zweryfikowanych deklaracji oraz 8 dodatkowych pomostów. To nie jest dowód, że mechanizm wyjaśnia naturalne języki. Projekt rozwijam z dużą pomocą AI. Nie przeprowadziłem jeszcze badań z uczestnikami.
+
+**Pytanie do językoznawców:** czy taki eksperyment faktycznie pozwala badać nabywanie znaczenia, a nie tylko uczenie się rozpoznawania wskazówek? Jakie przykłady, kontrasty i kontrola kontekstu byłyby najbardziej wiarygodne?

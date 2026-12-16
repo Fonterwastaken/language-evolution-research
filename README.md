@@ -65,3 +65,6 @@ Start with [claim-level coverage](rc107/FORMAL_CLOSURE.md), [exact compiler evid
 
 ## RC174 — frozen formal library complete
 [Final certificate](rc174/FINAL_LEAN_CERTIFICATE.md): 449/449 main declarations and 8/8 RC101 bridges, full aggregate Lean build and axiom audit at RC172. This is the current formal status; preceding checkpoint figures are historical. The three manuscripts are still research drafts, with analytical scope and independent review gates distinct from the verified library.
+
+## RC175–176 — independent review package
+[Claim scope](rc175/CLAIM_SCOPE.md), [three short mathematical review targets](rc175/REVIEW_BRIEFS.md), [one-page Polish research question](rc175/PROBLEM_GAP_SOLUTION_PL.md), and [bounded literature comparison](rc176/PRIORITY_COMPARISON.md). The 449+8 certificate is unchanged. No external review or preprint submission has been completed.

@@ -280,3 +280,5 @@ Allowing an independent trial-specific choice of the inventory, instead of a fix
 [RC173 exhaustive boundary audit](rc173/BOUNDARY_AUDIT.md) verifies the whole budget axis for 772 rational parameter fixtures, separately from formal proof.
 
 **Frozen-library verification update (RC174):** the exact RC172 build passed all 449 main declarations and 8 RC101 bridges, including every RC166 actual-unit theorem. See [final certificate](rc174/FINAL_LEAN_CERTIFICATE.md). This certifies the encoded library, not the remaining analytical extensions, priority or empirical linguistic conclusions.
+
+**RC175 review scope:** see [claim-to-proof mapping and analytical bridges](rc175/CLAIM_SCOPE.md), [short review targets](rc175/REVIEW_BRIEFS.md), and [bounded literature comparison](rc176/PRIORITY_COMPARISON.md). The exact frozen Lean certificate remains unchanged. This draft is for independent critique, not an announcement of priority or a complete theory of language evolution.
