@@ -31,3 +31,7 @@ Resume with rc106/ROBUSTNESS_RC106.md and rc105/RESEARCH_RC105.md plus the exact
 ## RC107
 
 See rc107/FORMAL_CLOSURE.md, rc107/PRIORITY_RC107.md and VERIFICATION_RC107.md. Prioritize actual model-level theorem coverage over declaration counts, narrow the reviewable result, and do not infer empirical validity or novelty from compiler success. Retain all exact regressions and the explicit residual proof and publication obligations.
+
+## RC108 handoff
+
+New theorem, exact tests and proof boundaries: `rc108/THEOREMS_RC108.md` and `rc108/FORMAL_SCOPE_RC108.md`. 900 independent numerical LP comparisons, 5,500 exact primal–dual reconstruction checks, and 120 exact product-risk comparisons. Preserve the difference between unrestricted action channels and constrained optimal dictionaries. Candidate Lean modules: Frontier, ActionTV, GeneralFeasibility, GeneralDecision; exact compiler status is determined by the recorded Actions run. Prior RC107 audited base had 200 declarations including RC101. Do not interpret source declarations as certified. Further remaining work is listed in the formal ledger.

@@ -189,3 +189,7 @@ The low-fee gap against noninjective inventories is 1/72−γ/3; the high-fee ga
 
 ## RC107 formal verification update
 The formal architecture margin arguments concern the normalized four-scene bounded-depth model and common uniform perturbations of its policy costs, not arbitrary price measures or inventory families. See [claim-level coverage](rc107/FORMAL_CLOSURE.md) and [CI evidence](VERIFICATION_RC107.md). The general n/continuous-price model and the human interpretation remain separate, as do the [priority boundaries](rc107/PRIORITY_RC107.md).
+
+## RC108 — sharp regret/semantic-identification frontier
+
+The [RC108 theorem](rc108/THEOREMS_RC108.md) identifies the minimal information about a hidden meaning compatible with a budget of gross action regret in arbitrary finite scene laws, including a continuous price extension. It provides a lower bound for adaptive task transcripts but is sharp in an unrestricted stochastic action-channel class, not automatically in the bounded dictionary class. The finite perfect-information value bound is also encoded as a candidate general conditional-law theorem. See [formal scope](rc108/FORMAL_SCOPE_RC108.md).

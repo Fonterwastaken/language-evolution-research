@@ -71,3 +71,7 @@ New exact assumption tests and strengthened theorem proofs are in rc106/ROBUSTNE
 ## RC107 release decision
 
 The reviewable mathematical core is narrower than the three original manuscripts. Exact formal coverage and code certification are documented in rc107/FORMAL_CLOSURE.md and VERIFICATION_RC107.md. Specific recent and older prior art is recorded in rc107/PRIORITY_RC107.md. A narrowly scoped theoretical preprint may be prepared for external criticism after author verification, attribution/rights and venue policy checks; do not claim a fully mechanized general theory, global priority, peer review or empirical confirmation. General proofs, prospective human experiments and independent specialist criticism remain open. No new participant data, approval or license decision in this checkpoint.
+
+## RC108 additional candidate theorem
+
+The exact task/semantic TV frontier and price-bin obstruction are a potentially useful stand-alone theoretical extension, but the wider privacy–utility tradeoff literature is close. Compare Rassouli & Gündüz arXiv:1801.02505 / IEEE TIFS and the large-sample Blackwell/Rényi literature before asserting novelty. The unrestricted action channel is not the fixed-inventory architecture model; do not silently transfer attainment. No independent review or human evidence was obtained in RC108. Freeze exact assumptions and proof obligations, including full Lean integration, before a broad announcement.

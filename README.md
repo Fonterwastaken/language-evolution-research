@@ -51,3 +51,10 @@ Start with [reviewer entry point](REVIEW_START_HERE.md), [English technical brie
 ## RC107 — model-level formal closure checkpoint
 
 Start with [claim-level coverage](rc107/FORMAL_CLOSURE.md), [exact compiler evidence](VERIFICATION_RC107.md) and [priority and release boundaries](rc107/PRIORITY_RC107.md). Full certification of the encoded library is distinct from full mechanization of the three manuscripts. The narrow finite joint theorem is the review target; broader theory, external review, global priority and human evidence remain separate.
+
+## RC108 research extension
+
+- [New exact TV–decision-regret frontier, structural obstruction and product amplification](rc108/THEOREMS_RC108.md)
+- [Claim-level formal scope and residual obligations](rc108/FORMAL_SCOPE_RC108.md)
+- Exact rational tests: `python3 rc108/exact_frontier.py`; independent numerical LP: `python3 rc108/frontier.py` (requires NumPy/SciPy); independent-copy likelihood calculation: `python3 rc108/amplification.py`.
+- RC108 compiler status must be tied to the exact GitHub Actions run. No claim of independent specialist review, human validation, or world priority.

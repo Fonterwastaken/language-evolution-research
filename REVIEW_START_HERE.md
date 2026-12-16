@@ -37,3 +37,5 @@ Observed verification record: [RC106](VERIFICATION_RC106.md). For initial review
 ## RC107 current entry point
 
 Start with [formal scope](rc107/FORMAL_CLOSURE.md), [verification evidence](VERIFICATION_RC107.md) and [specific prior art](rc107/PRIORITY_RC107.md). Review the finite constrained task-optimal counterexample rather than a general language-origins claim. Distinguish the exact finite catalogue, canonical formal certificates, general written results and actual human evidence. No independent review or new data in RC107.
+
+RC108 review addition: [TV–gross-decision-regret frontier](rc108/THEOREMS_RC108.md), with sharp construction in the unrestricted action-channel class, structural bin obstruction and continuous-price proof. Review this separately from the constrained-inventory A/B witness. Check [formal scope](rc108/FORMAL_SCOPE_RC108.md), and do not claim independent priority confirmation.

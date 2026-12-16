@@ -213,3 +213,7 @@ For independent biased binary features with arbitrary independent coordinate cha
 
 ## RC107 formal verification update
 The compact-simplex stationary-law proof under positive common minorization, finite-group noise-character identities, and single-orbit denominator/sign results are distinguished from the full arbitrary-marginal schedule, quotient, Walsh basis and powered-symmetric-channel derivations. See [exact coverage](rc107/FORMAL_CLOSURE.md), [CI evidence](VERIFICATION_RC107.md) and [priority boundaries](rc107/PRIORITY_RC107.md). No new empirical observations.
+
+## RC108 — link to task-induced identifiability
+
+The new [task-action frontier](rc108/THEOREMS_RC108.md) constrains the one-shot experiment that feeds posterior-sampling transmission. The information floor is a TV statement, not an equality for arbitrary posterior kernel eigenvalues; it does not replace the spectral theory. The independent-copy amplification is a MAP acquisition statement and must not be interpreted as a human iterated-learning result. See the [formal scope](rc108/FORMAL_SCOPE_RC108.md) for residual general spectral and coding obligations.

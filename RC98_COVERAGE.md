@@ -81,3 +81,7 @@ Written proofs and 4,145 exact checks for A/B arbitrary prior/noisy truth labels
 ## RC107 claim-level update
 
 The new [model-level coverage ledger](rc107/FORMAL_CLOSURE.md) supersedes the older status for specific finite noisy A/B, all-horizon overlap, canonical Blackwell catalogue, Doeblin stationary existence/uniqueness, character-action, single-orbit and normalized architecture-margin lemmas. Only statements in the audited code commit in VERIFICATION_RC107.md are certified. The full general feasibility/coding/quotient/continuous-price proofs, along with raw-channel integration beyond the precise statements, are still not all formalized. See the ledger for the explicit residual obligations; the number of declarations is not a percent-complete metric for the manuscripts.
+
+## RC108 candidate update
+
+The [RC108 formal ledger](rc108/FORMAL_SCOPE_RC108.md) tracks new arbitrary finite posterior LP, moment-range feasibility, labelled TV–regret and conditional full-information bound. The sharp finite and continuous frontier and product Chernoff separation are analytical proofs with exact tests; their complete model-level mechanization remains incomplete. Earlier RC107 residual obligations retain their status unless explicitly superseded by a verified declaration. A source gate or test result is not compiler evidence.
