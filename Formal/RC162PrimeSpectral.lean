@@ -69,7 +69,7 @@ theorem annihilator_iff_row {p : ℕ} [Fact p.Prime]
   constructor
   · intro h
     have hm : dot s ∈ (LinearMap.ker A).dualAnnihilator := by
-      apply (Submodule.mem_dualAnnihilator _ _).mpr
+      apply (Submodule.mem_dualAnnihilator (dot s)).mpr
       intro x hx
       exact (character_one_iff s x).mp (h x (LinearMap.mem_ker.mp hx))
     rw [← LinearMap.range_dualMap_eq_dualAnnihilator_ker] at hm

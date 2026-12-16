@@ -21,6 +21,7 @@ theorem actual_prior (q : ℝ) (hq : 0<q) (hq' : q≤1/5) :
     (scenes.map (sceneMass q r)).sum=1 := by
   dsimp
   have hr : 1≤(1-4*q)/q := (le_div_iff₀ hq).mpr (by linarith)
+  have hrp : 0<(1-4*q)/q := lt_of_lt_of_le (by norm_num) hr
   refine ⟨hr,?_,?_⟩
   · intro x hx
     unfold sceneMass

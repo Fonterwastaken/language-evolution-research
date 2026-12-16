@@ -265,8 +265,10 @@ The original normalized four-scene exact frontier has a verified Lean IsLeast th
 
 The former restriction to B below or equal to the entry budget has been removed. See [the full theorem and proof](rc119/FULL_PARAMETRIC_FRONTIER.md), which gives all four segments, all attainable budgets and two new per-price affine supports, using a single fixed inventory throughout the upper segments. Independent exact-integer regression results are in [full_frontier_results.json](rc119/full_frontier_results.json). The normalized real-parameter theorem and raw-inventory equivalence now have successful individual Lean compilation and axiom audits (RC151 run 49769492213); the general-policy and physical-scaling bridges retain the separate analytical scope described in [RC152 compiler evidence](rc152/COMPILER_CLOSURE.md).
 
-## Formal verification status — RC166
+## Formal verification status — RC167
 
-RC122 exact_full_frontier, RC145 exact_raw_frontier, RC150 two_mask_normalization and all five RC159 arbitrary-tree frontier statements have positive individual Lean axiom audits. The [general measurable independent-seed reduction](rc159/CLOSURE_AND_GENERAL_POLICY.md) is analytical, not yet kernel-verified. RC163 and RC166 contain candidate physical-unit and hidden-regret bridges. The general all-optima architecture theorem remains analytical. Neither mathematical certification nor a human lexical interpretation is fully complete.
+RC122 exact_full_frontier, RC145 exact_raw_frontier, RC150 two_mask_normalization and all five RC159 arbitrary-tree frontier statements have positive individual Lean axiom audits. The [general measurable independent-seed reduction](rc159/CLOSURE_AND_GENERAL_POLICY.md) is analytical, not yet kernel-verified. RC163 hidden-regret and positive-scale IsLeast bridges passed individual axiom audits; RC166 actual-unit identities await verification. The general all-optima architecture theorem remains analytical. Neither mathematical certification nor a human lexical interpretation is fully complete.
 
 See the [current review gate](rc166/CURRENT_REVIEW_GATE.md) and [bounded priority screen](rc164/VERIFICATION_AND_PRIORITY.md). Candidate declarations are not verified until exact compilation and axiom checks pass.
+
+Fixed baseline RC161: [all 397 main and 8 bridge declarations audited](https://github.com/Fonterwastaken/language-evolution-research/actions/runs/49775167951). All six exact-commit workflows passed. Extended mathematical claims must be assessed separately.
