@@ -1,4 +1,4 @@
-name: Exact RC96–RC105 enumeration
+name: Exact RC96–RC106 enumeration
 on: [push, pull_request, workflow_dispatch]
 permissions:
   contents: read
@@ -56,3 +56,5 @@ jobs:
           diff -u rc105/entailment_results.json rc105_entailment_actual.json
           python3 rc105/unequal_schedule.py > rc105_unequal_actual.json
           diff -u rc105/unequal_schedule_results.json rc105_unequal_actual.json
+          python3 rc106/robustness.py > rc106_actual.json
+          diff -u rc106/results.json rc106_actual.json

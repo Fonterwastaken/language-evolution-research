@@ -71,3 +71,6 @@ P1: exact finite product likelihood overlap for full deterministic truth-labelle
 ## RC105
 
 Two-label posterior coupling is reduced exactly to Fréchet bounds and a finite transportation LP; BSC interval and score envelope are proved in rc105/RESEARCH_RC105.md. Formal/Coupling.lean encodes joint mass feasibility and interval/column identities plus BSC algebra. General N dependent-label feasibility and full Walsh/coding proofs remain incomplete. The 1/12 extremality check covers all low-fee normalized four-scene policies and balanced pairs; an additional candidate `Formal/Extremality.lean` links the finite optimum to a seven-partition catalogue and the exact matched-label bound. Check CI before certification.
+
+## RC106 assumption extensions
+Written proofs and 4,145 exact checks for A/B arbitrary prior/noisy truth labels, arbitrary deterministic noisy acquisition, biased independent features, correlated sign noise, informative mask counterexample, joint-law/approximate learner stability, and architecture margins. These particular extensions are not yet fully mechanized.

@@ -61,3 +61,6 @@ Observed RC104 code certificate: 137 audited declarations, five successful CI wo
 ## RC105
 
 Internal independent-method audit sharpens the two-label BSC case, and the finite joint witness is maximal within its normalized low-fee class. No new human data. Explicit priority boundaries in rc105/RESEARCH_RC105.md; the splitting lemma and Fréchet bounds are classical. External review and original broad formalization gates unchanged.
+
+## RC106 adversarial review gate
+New exact assumption tests and strengthened theorem proofs are in rc106/ROBUSTNESS_RC106.md. Matched task-optimal A/B Blackwell order and exact noisy-prior gap, informative mask and correlated error counterexamples, corrected spectral formulas, finite architecture margins. Internal mathematical checks only. Global priority, model-level formalization, independent proof review, ethics, calibrated participant study and actual human evidence remain separate open gates.

@@ -41,3 +41,7 @@ Start with [reviewer entry point](REVIEW_START_HERE.md), [English technical brie
 [Entailment extension](rc105/ENTAILMENT_RC105.md): matched known-label experiments and equal one-trial MAP can still produce different multi-trial learning and posterior recovery.
 
 [Unequal-exposure extension](rc105/UNEQUAL_EXPOSURE_RC105.md): exact containment interval and operator diameter for arbitrary matched singleton frequencies under a fixed budget.
+
+## RC106 — adversarial assumption audit
+
+[Robustness and counterexamples](rc106/ROBUSTNESS_RC106.md) prove the A/B Blackwell ordering under arbitrary interior meaning priors and symmetric label noise, exact noisy acquisition bounds, generalized spectral formulas, failure of informative mask / independent-error shortcuts, and exact architecture margins. [Exact tests](rc106/robustness.py), [results](rc106/results.json): 4,145 synthetic assertions. No independent human review or claim of global priority.

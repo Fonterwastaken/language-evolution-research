@@ -24,3 +24,6 @@ Observed RC104: VERIFICATION_RC104.md, 137 declarations, five green workflows at
 ## RC105 continuation
 
 Start at rc105/RESEARCH_RC105.md. Sharp two-label posterior coupling and BSC envelope, independent enumeration and exact tests. General N/continuous price and formal coverage remain open.
+
+## RC106
+Resume with rc106/ROBUSTNESS_RC106.md and rc105/RESEARCH_RC105.md plus the exact CI record. New assumption attack: A/B Blackwell dominance survives arbitrary interior meaning prior and common symmetric training-label noise, with exact score gaps; correlated noise and informative selection refute unconstrained matched-exposure interpretation. Generalized spectral formulas and architecture margins give precise repair. No claim of external review or complete formalization.

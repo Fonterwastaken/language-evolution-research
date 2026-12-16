@@ -183,3 +183,6 @@ For a fixed loss in [0,B] and two finite laws P,Q of equal mass, the expectation
 ## RC105 independent finite audit
 
 [RC105 §C](rc105/RESEARCH_RC105.md) independently enumerates every normalized low-fee four-scene policy and all balanced label pairs, establishing the joint witness gap 1/12 as maximal in that class. It does not claim optimality across arbitrary scene/price laws or randomized latent policies.
+
+## RC106 exact architecture margins
+The low-fee gap against noninjective inventories is 1/72−γ/3; the high-fee gap against non-two-cut inventories is min(γ/3−1/72,1/72). The original conclusion survives common uniform policy perturbations ε with 2ε below the relevant margin, not arbitrary noise or changes in the policy class. [Proof and exact tests](rc106/ROBUSTNESS_RC106.md), §5.

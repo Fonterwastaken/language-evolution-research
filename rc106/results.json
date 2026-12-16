@@ -1,0 +1,85 @@
+{
+  "checks": {
+    "noisy_witness_MAP": 819,
+    "noisy_witness_return": 819,
+    "noisy_witness_strict": 819,
+    "noisy_full_exact": 250,
+    "noisy_garbling_bounds": 250,
+    "correlated_noise_eigenvector": 588,
+    "biased_product_eigenvector": 280,
+    "correlated_noise_endpoints": 10,
+    "correlated_noise_feasible": 10,
+    "exogenous_mask": 1,
+    "endogenous_mask": 1,
+    "same_mask_marginals": 1,
+    "posterior_joint_stability": 200,
+    "architecture_frontier": 2,
+    "architecture_margin": 95
+  },
+  "total_checks": 4145,
+  "noise_pair_eigenvalue_ranges": {
+    "1/2": [
+      "0",
+      "1"
+    ],
+    "3/5": [
+      "0",
+      "1"
+    ],
+    "3/4": [
+      "0",
+      "1"
+    ],
+    "9/10": [
+      "9/25",
+      "1"
+    ],
+    "1": [
+      "1",
+      "1"
+    ]
+  },
+  "architecture_pareto_frontiers": {
+    "injective": [
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "noninjective": [
+      [
+        1,
+        0
+      ]
+    ],
+    "cuts": [
+      [
+        1,
+        0
+      ]
+    ],
+    "noncuts": [
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        0
+      ]
+    ]
+  },
+  "scope": "exact synthetic finite tests, not empirical observations"
+}

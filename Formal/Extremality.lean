@@ -65,7 +65,7 @@ theorem map_num_eq (rows : Counts) : mapSuccess rows = (mapNum rows : ℚ)/24 :=
   | cons p ps ih =>
     simp only [mapSuccess,mapNum,List.map_cons,List.sum_cons,Nat.cast_add] at ih ⊢
     rw [ih]
-    have hmax : max (p.1:ℚ) (p.2:ℚ) = (max p.1 p.2:ℚ) := by
+    have hmax : max (p.1:ℚ) (p.2:ℚ) = ((max p.1 p.2 : ℕ) : ℚ) := by
       rcases le_total p.1 p.2 with h | h
       · have hh : (p.1:ℚ) ≤ (p.2:ℚ) := by exact_mod_cast h
         rw [max_eq_right hh,max_eq_right h]

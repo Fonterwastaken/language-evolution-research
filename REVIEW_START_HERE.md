@@ -26,3 +26,6 @@ The smallest self-contained joint result for review is [Matched task utility doe
 ## RC105 technical extension
 
 [Sharp two-label envelope and independent extremality audit](rc105/RESEARCH_RC105.md): compare the conditional two-label theorem with classical splitting/Fréchet and information design results; do not infer worldwide priority.
+
+## New adversarial checks (RC105–106)
+Read [RC105 coupling and extremality](rc105/RESEARCH_RC105.md), [nested-label witness](rc105/ENTAILMENT_RC105.md), [unequal exposure](rc105/UNEQUAL_EXPOSURE_RC105.md), then [assumption attack and exact repairs](rc106/ROBUSTNESS_RC106.md). For independent review, specifically test the B→A garbling at matched task utility, the joint-label posterior feasibility condition and its BSC envelope, and the exogeneity/correlated-noise counterexamples. Avoid general priority claims for classical Blackwell, Fourier or Gibbs machinery.

@@ -170,3 +170,6 @@ RC104 evaluates English CommitmentBank projection ratings on 733 complete items,
 ## RC105 two-label sharp fixed-signal extension
 
 See [RC105 §§A–B](rc105/RESEARCH_RC105.md) for a necessary and sufficient common-channel posterior coupling criterion, attainable fixed-BSC score envelope (including unequal strengths) and exact equal-strength all-horizon Bayes risk. This follows from classical posterior splitting and Fréchet inequalities; no foundational priority claim.
+
+## RC106 robustness update
+The strongest task-optimal A/B witness actually has an unknown-meaning Blackwell ordering, with exact prior/noise gaps, not just scalar differences at fair priors. General noisy full-scene acquisition has a binomial-mixture formula; nesting implies TV invariance but not equal Bayes risk under skewed hypothesis priors. See [RC106](rc106/ROBUSTNESS_RC106.md), §§1–2.
