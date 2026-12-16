@@ -1,0 +1,32 @@
+{
+  "fixtures": 150,
+  "lp_checks": 900,
+  "max_lp_error": 0.0,
+  "four_scene_example": {
+    "zero_regret_tv": "1/6",
+    "minimum_regret_for_zero_tv": "1/72",
+    "floor": "0",
+    "frontier": [
+      {
+        "budget": "0",
+        "tv": "1/6"
+      },
+      {
+        "budget": "1/288",
+        "tv": "1/8"
+      },
+      {
+        "budget": "1/144",
+        "tv": "1/12"
+      },
+      {
+        "budget": "1/96",
+        "tv": "1/24"
+      },
+      {
+        "budget": "1/72",
+        "tv": "0"
+      }
+    ]
+  }
+}

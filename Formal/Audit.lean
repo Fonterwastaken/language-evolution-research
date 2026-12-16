@@ -83,6 +83,13 @@ import Formal
 #print axioms RC102.semantic_low_trees_optimal
 #print axioms RC102.semantic_high_tree_optimal
 #print axioms RC102.finite_scene_gap
+#print axioms RC108.action_floor
+#print axioms RC108.action_lipschitz
+#print axioms RC108.contrast_stability
+#print axioms RC108.price_regret_bound
+#print axioms RC108.knapsack_dual
+#print axioms RC108.knapsack_threshold_optimal
+#print axioms RC108.overlap_lower
 #print axioms RC107Horizon.overlap_scale
 #print axioms RC107Horizon.overlap_add
 #print axioms RC107Horizon.overlap_sum

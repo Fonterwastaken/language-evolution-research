@@ -21,3 +21,4 @@ import Formal.Horizon
 import Formal.Stationary
 import Formal.Architecture
 import Formal.Spectral
+import Formal.Frontier
