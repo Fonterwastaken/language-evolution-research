@@ -157,7 +157,13 @@ theorem actual_syndrome_multiplier {G H : Type*} [Fintype G] [Fintype H]
     have hmem (y : H) : coset A y=C ↔ y ∈ C := by
       rw [← hr,eq_comm,coset_eq_iff]
     calc
-      _ = ∑ y ∈ C,F y := by rw [← Finset.sum_filter]; congr 1; ext y; simp [hmem]
+      _ = ∑ y ∈ C,F y := by
+        rw [Finset.sum_filter]
+        apply Finset.sum_congr rfl
+        intro y _
+        by_cases hy : y ∈ C
+        · simp [hy,(hmem y).mpr hy]
+        · simp [hy,fun h => hy ((hmem y).mp h)]
       _ = ∑ y ∈ C,((w y:ℂ)*imageChar A χ (y-representative C))*
           backward A w χ C/(mass w C:ℂ) := by
         apply Finset.sum_congr rfl
@@ -167,7 +173,7 @@ theorem actual_syndrome_multiplier {G H : Type*} [Fintype G] [Fintype H]
           (mass w (coset A y):ℂ)=_
         rw [hcy,coset_moment_factor A w χ hm hk C y hcy]
         ring
-      _ = _ := by rw [forward,Finset.sum_mul,Finset.sum_div]
+      _ = _ := by rw [Finset.sum_div,← Finset.sum_mul,forward]
   · rw [if_neg hc]
     have hn (y : H) : coset A y≠C := fun h => hc ⟨y,h⟩
     simp [hn]

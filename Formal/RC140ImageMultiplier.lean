@@ -36,9 +36,10 @@ theorem fiberWeight_pos {G H : Type*} [Fintype G] [AddCommGroup G]
   have hh : (if A 0=0 then (1:ℝ) else 0)≤
       ∑ x : G,if A x=0 then (1:ℝ) else 0 :=
     Finset.single_le_sum (f := fun j : G => if A j=0 then (1:ℝ) else 0)
-      (fun j _ => by split_ifs <;> norm_num) (Finset.mem_univ (0:G))
-  simp only [map_zero,if_pos rfl] at hh
-  linarith
+      (fun j _ => by change 0 ≤ (if A j=0 then (1:ℝ) else 0); split_ifs <;> norm_num) (Finset.mem_univ (0:G))
+  have h1 : (1:ℝ) ≤ ∑ x : G,if A x=0 then (1:ℝ) else 0 := by
+    simpa using hh
+  linarith only [h1]
 
 theorem fiberWeight_cast {G H : Type*} [Fintype G] [AddCommGroup G]
     [AddCommGroup H] (A : G →+ H) (y : H) :

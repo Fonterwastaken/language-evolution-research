@@ -24,7 +24,7 @@ theorem majority_neg (s : ℤ) : majority (-s)= -majority s := by
   by_cases hp : 0 < s
   · have hn : -s < 0 := by omega
     have hh : ¬0 < -s := by omega
-    norm_num [majority,hp,hn,hh]
+    norm_num [majority,hp,hn,hh,le_of_lt hp]
   · by_cases hn : s < 0
     · have hpos : 0 < -s := by omega
       norm_num [majority,hp,hn,hpos]
@@ -198,7 +198,13 @@ theorem majority_channel {I : Type*} [Fintype I] [DecidableEq I]
   have hw : ∀ y,0 ≤ outputWeight μ y := fun y => div_nonneg (hμ y.1) (by norm_num)
   have hw1 : ∑ y,outputWeight μ y=1 := by
     rw [Fintype.sum_prod_type]
-    simpa [outputWeight,Fintype.sum_bool,show ∀ x : ℝ,x/2+x/2=x by intro x; ring] using hs
+    calc
+      _ = ∑ v, μ v := by
+        apply Finset.sum_congr rfl
+        intro v _
+        rw [Fintype.sum_bool]
+        simp [outputWeight] <;> ring
+      _ = 1 := hs
   have hf (i : I) : ∑ x,prior I x*coord x i=0 := by
     unfold prior
     rw [← Finset.mul_sum,coord_center,mul_zero]

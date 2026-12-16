@@ -87,9 +87,9 @@ theorem normalized_partition (t : QueryTree) :
 theorem remove_length_lt (inv : List ℕ) (b : ℕ) (hb : b ∈ inv) :
     (removeBit inv b).length < inv.length := by
   unfold removeBit
-  have hle := List.length_filter_le (fun a : ℕ => a!=b) inv
+  have hle := List.length_filter_le (fun a : ℕ => a != b) inv
   by_contra hn
-  have he : (inv.filter (fun a : ℕ => a!=b)).length=inv.length := by omega
+  have he : (inv.filter (fun a : ℕ => a != b)).length=inv.length := by omega
   have hh := List.length_filter_eq_length_iff.mp he b hb
   simp at hh
 
