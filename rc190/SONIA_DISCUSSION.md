@@ -14,3 +14,5 @@
 
 
 RC192 update: the full paper's methodology is now accessible; [block-balanced and positive-only experiments, symmetry proof and imbalance sensitivity](../rc192/DESIGN_ROBUSTNESS.md). Both variants preserve the target-pair equal-law obstruction, but must be analyzed under their own eligibility priors. No human data.
+
+RC194: [exact quota-controlled design and misspecified-learner benchmark](../rc194/QUOTA_EXPERIMENT.md). The target contrast survives fixed count exposure. Proposal for methods discussion, not approved.

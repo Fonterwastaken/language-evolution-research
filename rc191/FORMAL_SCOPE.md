@@ -12,3 +12,5 @@ The original RC115 cue numbering puts the first signal in the LOW bit, whereas R
 Scope: masks enumerate the 16 count truth functions by binary representation; the module's finite classification is about these masks, not every function on arbitrary scenes. The probability normalization and statistical interpretation remain as in RC115/RC190. The equal-law lemma assumes the response procedure and test metadata are shared across targets; it is not an empirical behavioral theorem. Bayesian consistency, actual human perception, transfer to unseen counts, and lexical selection remain analytical or empirical. Do not equate finite enumeration with discovery or independent review.
 
 Expanded main audit target 476; confirmed count remains 462 until the full compiler/axiom run returns. No proof escapes, no new trusted axioms. No human data or recruitment.
+
+RC193: all 14 candidates certified in aggregate 476+8. [Final certificate](../rc193/FINAL_CERTIFICATE.md).

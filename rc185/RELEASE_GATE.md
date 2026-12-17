@@ -45,3 +45,5 @@ RC188: 449+8 certified, 13 new candidates. All reported RC186 compiler defects r
 RC189: **462/462 +8 certified**; [certificate and scope](../rc189/FINAL_CERTIFICATE.md). All five RC188 workflows succeeded. External proof review and empirical gates remain open.
 
 RC190: full hypothesis identifiability and exact acquisition benchmark, separate from the frozen 462+8 certificate. [Review packet](../rc190/SONIA_DISCUSSION.md). No participant data, independent review, or announcement.
+
+RC193 certifies the expanded 476+8 scope. RC194 adds the fixed-count quota protocol, exact replay and candidate methods design; no new Lean declarations. External review, priority and empirical gates open. [Details](../rc194/QUOTA_EXPERIMENT.md).

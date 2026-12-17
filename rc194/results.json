@@ -1,0 +1,386 @@
+[
+  {
+    "channel": 0,
+    "r": 1,
+    "N": 4,
+    "prior": [
+      3,
+      6
+    ],
+    "states": 49,
+    "denominator": "524288",
+    "numerator": "262144",
+    "accuracy": 0.5,
+    "byCount": [
+      0.5,
+      0.5
+    ],
+    "targetTV": 0,
+    "targetTVnumerator": "0",
+    "targetTVdenominator": "131072",
+    "iidAll16PredictorAccuracy": 0.5,
+    "iidAll16Numerator": "262144"
+  },
+  {
+    "channel": 0,
+    "r": 1,
+    "N": 4,
+    "prior": [
+      3,
+      5,
+      6,
+      9,
+      10,
+      12
+    ],
+    "states": 82,
+    "denominator": "524288",
+    "numerator": "262144",
+    "accuracy": 0.5,
+    "byCount": [
+      0.5,
+      0.5
+    ],
+    "targetTV": 0,
+    "targetTVnumerator": "0",
+    "targetTVdenominator": "131072",
+    "iidAll16PredictorAccuracy": 0.5,
+    "iidAll16Numerator": "262144"
+  },
+  {
+    "channel": 0,
+    "r": 2,
+    "N": 8,
+    "prior": [
+      3,
+      6
+    ],
+    "states": 484,
+    "denominator": "34359738368",
+    "numerator": "17179869184",
+    "accuracy": 0.5,
+    "byCount": [
+      0.5,
+      0.5
+    ],
+    "targetTV": 0,
+    "targetTVnumerator": "0",
+    "targetTVdenominator": "8589934592",
+    "iidAll16PredictorAccuracy": 0.5,
+    "iidAll16Numerator": "17179869184"
+  },
+  {
+    "channel": 0,
+    "r": 2,
+    "N": 8,
+    "prior": [
+      3,
+      5,
+      6,
+      9,
+      10,
+      12
+    ],
+    "states": 887,
+    "denominator": "34359738368",
+    "numerator": "17179869184",
+    "accuracy": 0.5,
+    "byCount": [
+      0.5,
+      0.5
+    ],
+    "targetTV": 0,
+    "targetTVnumerator": "0",
+    "targetTVdenominator": "8589934592",
+    "iidAll16PredictorAccuracy": 0.5,
+    "iidAll16Numerator": "17179869184"
+  },
+  {
+    "channel": 0,
+    "r": 3,
+    "N": 12,
+    "prior": [
+      3,
+      6
+    ],
+    "states": 2500,
+    "denominator": "2251799813685248",
+    "numerator": "1125899906842624",
+    "accuracy": 0.5,
+    "byCount": [
+      0.5,
+      0.5
+    ],
+    "targetTV": 0,
+    "targetTVnumerator": "0",
+    "targetTVdenominator": "562949953421312",
+    "iidAll16PredictorAccuracy": 0.5,
+    "iidAll16Numerator": "1125899906842624"
+  },
+  {
+    "channel": 0,
+    "r": 3,
+    "N": 12,
+    "prior": [
+      3,
+      5,
+      6,
+      9,
+      10,
+      12
+    ],
+    "states": 4744,
+    "denominator": "2251799813685248",
+    "numerator": "1125899906842624",
+    "accuracy": 0.5,
+    "byCount": [
+      0.5,
+      0.5
+    ],
+    "targetTV": 0,
+    "targetTVnumerator": "0",
+    "targetTVdenominator": "562949953421312",
+    "iidAll16PredictorAccuracy": 0.5,
+    "iidAll16Numerator": "1125899906842624"
+  },
+  {
+    "channel": 0,
+    "r": 4,
+    "N": 16,
+    "prior": [
+      3,
+      6
+    ],
+    "states": 9025,
+    "denominator": "147573952589676412928",
+    "numerator": "73786976294838206464",
+    "accuracy": 0.5,
+    "byCount": [
+      0.5,
+      0.5
+    ],
+    "targetTV": 0,
+    "targetTVnumerator": "0",
+    "targetTVdenominator": "36893488147419103232",
+    "iidAll16PredictorAccuracy": 0.5,
+    "iidAll16Numerator": "73786976294838206464"
+  },
+  {
+    "channel": 0,
+    "r": 4,
+    "N": 16,
+    "prior": [
+      3,
+      5,
+      6,
+      9,
+      10,
+      12
+    ],
+    "states": 17425,
+    "denominator": "147573952589676412928",
+    "numerator": "73786976294838206464",
+    "accuracy": 0.5,
+    "byCount": [
+      0.5,
+      0.5
+    ],
+    "targetTV": 0,
+    "targetTVnumerator": "0",
+    "targetTVdenominator": "36893488147419103232",
+    "iidAll16PredictorAccuracy": 0.5,
+    "iidAll16Numerator": "73786976294838206464"
+  },
+  {
+    "channel": 1,
+    "r": 1,
+    "N": 4,
+    "prior": [
+      3,
+      6
+    ],
+    "states": 100,
+    "denominator": "524288",
+    "numerator": "414144",
+    "accuracy": 0.7899169921875,
+    "byCount": [
+      0.7899169921875,
+      0.7899169921875
+    ],
+    "targetTV": 0.579833984375,
+    "targetTVnumerator": "76000",
+    "targetTVdenominator": "131072",
+    "iidAll16PredictorAccuracy": 0.7811279296875,
+    "iidAll16Numerator": "409536"
+  },
+  {
+    "channel": 1,
+    "r": 1,
+    "N": 4,
+    "prior": [
+      3,
+      5,
+      6,
+      9,
+      10,
+      12
+    ],
+    "states": 100,
+    "denominator": "524288",
+    "numerator": "409536",
+    "accuracy": 0.7811279296875,
+    "byCount": [
+      0.7811279296875,
+      0.7811279296875
+    ],
+    "targetTV": 0.579833984375,
+    "targetTVnumerator": "76000",
+    "targetTVdenominator": "131072",
+    "iidAll16PredictorAccuracy": 0.7811279296875,
+    "iidAll16Numerator": "409536"
+  },
+  {
+    "channel": 1,
+    "r": 2,
+    "N": 8,
+    "prior": [
+      3,
+      6
+    ],
+    "states": 1225,
+    "denominator": "34359738368",
+    "numerator": "29961353088",
+    "accuracy": 0.8719901405274868,
+    "byCount": [
+      0.8719901405274868,
+      0.8719901405274868
+    ],
+    "targetTV": 0.7439802810549736,
+    "targetTVnumerator": "6390741952",
+    "targetTVdenominator": "8589934592",
+    "iidAll16PredictorAccuracy": 0.8456796817481518,
+    "iidAll16Numerator": "29057332608"
+  },
+  {
+    "channel": 1,
+    "r": 2,
+    "N": 8,
+    "prior": [
+      3,
+      5,
+      6,
+      9,
+      10,
+      12
+    ],
+    "states": 1225,
+    "denominator": "34359738368",
+    "numerator": "28854755712",
+    "accuracy": 0.8397839181125164,
+    "byCount": [
+      0.8397839181125164,
+      0.8397839181125164
+    ],
+    "targetTV": 0.7439802810549736,
+    "targetTVnumerator": "6390741952",
+    "targetTVdenominator": "8589934592",
+    "iidAll16PredictorAccuracy": 0.8456796817481518,
+    "iidAll16Numerator": "29057332608"
+  },
+  {
+    "channel": 1,
+    "r": 3,
+    "N": 12,
+    "prior": [
+      3,
+      6
+    ],
+    "states": 7056,
+    "denominator": "2251799813685248",
+    "numerator": "2065900335478272",
+    "accuracy": 0.9174440476115251,
+    "byCount": [
+      0.9174440476115251,
+      0.9174440476115251
+    ],
+    "targetTV": 0.8348880952230502,
+    "targetTVnumerator": "470000214317824",
+    "targetTVdenominator": "562949953421312",
+    "iidAll16PredictorAccuracy": 0.8747588787226164,
+    "iidAll16Numerator": "1969781880127104"
+  },
+  {
+    "channel": 1,
+    "r": 3,
+    "N": 12,
+    "prior": [
+      3,
+      5,
+      6,
+      9,
+      10,
+      12
+    ],
+    "states": 7056,
+    "denominator": "2251799813685248",
+    "numerator": "1990774274826240",
+    "accuracy": 0.8840813746974163,
+    "byCount": [
+      0.8840813746974163,
+      0.8840813746974163
+    ],
+    "targetTV": 0.8348880952230502,
+    "targetTVnumerator": "470000214317824",
+    "targetTVdenominator": "562949953421312",
+    "iidAll16PredictorAccuracy": 0.8747588787226164,
+    "iidAll16Numerator": "1969781880127104"
+  },
+  {
+    "channel": 1,
+    "r": 4,
+    "N": 16,
+    "prior": [
+      3,
+      6
+    ],
+    "states": 27225,
+    "denominator": "147573952589676412928",
+    "numerator": "139504691106824322816",
+    "accuracy": 0.9453205573121135,
+    "byCount": [
+      0.9453205573121135,
+      0.9453205573121135
+    ],
+    "targetTV": 0.890641114624227,
+    "targetTVnumerator": "32858857405993058176",
+    "targetTVdenominator": "36893488147419103232",
+    "iidAll16PredictorAccuracy": 0.9057050017664654,
+    "iidAll16Numerator": "133658466990917163264"
+  },
+  {
+    "channel": 1,
+    "r": 4,
+    "N": 16,
+    "prior": [
+      3,
+      5,
+      6,
+      9,
+      10,
+      12
+    ],
+    "states": 27225,
+    "denominator": "147573952589676412928",
+    "numerator": "134720072053065729792",
+    "accuracy": 0.9128987174833597,
+    "byCount": [
+      0.9128987174833597,
+      0.9128987174833597
+    ],
+    "targetTV": 0.890641114624227,
+    "targetTVnumerator": "32858857405993058176",
+    "targetTVdenominator": "36893488147419103232",
+    "iidAll16PredictorAccuracy": 0.9057050017664654,
+    "iidAll16Numerator": "133658466990917163264"
+  }
+]

@@ -102,3 +102,5 @@ jobs:
           diff -u rc190/results.json rc190_actual.json
           node rc192/check_design.js > rc192_actual.json
           diff -u rc192/results.json rc192_actual.json
+          node rc194/check_quotas.js > rc194_actual.json
+          diff -u rc194/results.json rc194_actual.json

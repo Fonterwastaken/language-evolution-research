@@ -1,0 +1,4 @@
+# RC193 — expanded frozen certificate
+Certified commit: b95fad599d3b80d85c0e6a0e46c16cb5921789f875afc3b88a1fb1a0ee81acf8.
+Lean workflow 50079367546, job 154397422175, success. Compiler log confirms 476 declarations, 57 modules, 476 audited declarations in lean-axioms.log and 8 in rc101-axioms.log. All 476 named compiler axiom reports independently matched; every reported axiom is within propext, Classical.choice, Quot.sound. All five workflows at this commit passed. RC191's fourteen declarations are included.
+Scope: finite mask quotient, minimal separation, garbling impossibility, arbitrary-list equal likelihood and averaged half-accuracy algebra. This does not certify every analytical claim in RC190–192, such as arbitrary dependent schedules, new experimental variants, or the real human model. RC193 is documentation and RC194 is analytical/computational only. No Lean inputs altered. External proof review and priority are open.

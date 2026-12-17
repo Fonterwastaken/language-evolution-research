@@ -103,3 +103,6 @@ Start with [claim-level coverage](rc107/FORMAL_CLOSURE.md), [exact compiler evid
 
 ## RC192 — robustness to actual acquisition design
 [Symmetry theorem, positive-only and balanced blocks, exact count imbalance](rc192/DESIGN_ROBUSTNESS.md). New analytic/finite computation; no additional Lean changes or behavioral evidence.
+
+## RC193–194 — frozen certificate and exact quota design
+[476+8 certificate](rc193/FINAL_CERTIFICATE.md) · [quota-controlled acquisition experiment](rc194/QUOTA_EXPERIMENT.md). No new human data or independent endorsement.
