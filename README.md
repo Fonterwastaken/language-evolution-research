@@ -115,3 +115,6 @@ Start with [claim-level coverage](rc107/FORMAL_CLOSURE.md), [exact compiler evid
 
 ## RC198 — local QA demonstrator and review scope
 [Local-only demo and CI test](rc198/DEMONSTRATOR.md); updated scope in each consolidated manuscript. No participant study or submission.
+
+## RC200 — start here for independent review
+[Polish overview and three standalone mathematical notes](rc200/START_HERE_PL.md) · [one-page discussion with Sonia](rc200/SONIA_ONE_PAGE.md). Exact four-scene frontier table and replay; no new Lean declarations or human data.

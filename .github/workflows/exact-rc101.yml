@@ -109,3 +109,5 @@ jobs:
           node rc196/analysis.js > rc196_actual.json
           diff -u rc196/results.json rc196_actual.json
           node rc198/test_http.js
+          node rc200/check_frontier.js > rc200_actual.json
+          diff -u rc200/frontier_results.json rc200_actual.json

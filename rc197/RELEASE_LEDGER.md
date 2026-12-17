@@ -22,3 +22,5 @@
 Separate (1) a narrow mathematical paper on identifiability under matched individual prediction, (2) transmission results with explicit stationary vs transient scope, (3) lexical architecture and conditional information selection. Do not assert they solve a recognized general conjecture without a proof of equivalence and literature review. A human acquisition study can substantiate only the first mechanistic intervention; free lexical choice and cultural transmission need distinct experiments. Freeze formal count instead of making progress depend on additions. No communications, deployment, registration or publication performed in this checkpoint.
 
 RC198: RC197 all 5 workflows passed. Local-only instrument demonstrator implemented and HTTP tests added to CI, no deployment or data. [Scope](../rc198/DEMONSTRATOR.md). External gates still open.
+
+RC200: RC198 all five workflows passed, including HTTP integration (41 HTTP states, 80 invalid/replayed requests rejected; 8 controller sessions). [Review packet](../rc200/START_HERE_PL.md) has standalone core proofs, examples, and a one-page methods discussion. External review and novelty remain open.
