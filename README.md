@@ -106,3 +106,6 @@ Start with [claim-level coverage](rc107/FORMAL_CLOSURE.md), [exact compiler evid
 
 ## RC193–194 — frozen certificate and exact quota design
 [476+8 certificate](rc193/FINAL_CERTIFICATE.md) · [quota-controlled acquisition experiment](rc194/QUOTA_EXPERIMENT.md). No new human data or independent endorsement.
+
+## RC195 — stimulus protocol QA
+[Generator, exact packet-symmetry proof and pilot gate](rc195/PILOT_QA.md). No participant-facing deployment or recruitment.

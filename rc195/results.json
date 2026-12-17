@@ -1,0 +1,6 @@
+{
+  "packetChecks": 512,
+  "exactCoupledPacketEqualities": 128,
+  "separatedCoupledFixturesDiffer": 122,
+  "warning": "Synthetic QA only; not a deployed participant study."
+}

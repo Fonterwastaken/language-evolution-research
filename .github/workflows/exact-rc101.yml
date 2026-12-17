@@ -104,3 +104,5 @@ jobs:
           diff -u rc192/results.json rc192_actual.json
           node rc194/check_quotas.js > rc194_actual.json
           diff -u rc194/results.json rc194_actual.json
+          node rc195/stimulus_protocol.js > rc195_actual.json
+          diff -u rc195/results.json rc195_actual.json
