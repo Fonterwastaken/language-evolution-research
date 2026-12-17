@@ -108,3 +108,4 @@ jobs:
           diff -u rc195/results.json rc195_actual.json
           node rc196/analysis.js > rc196_actual.json
           diff -u rc196/results.json rc196_actual.json
+          node rc198/test_http.js

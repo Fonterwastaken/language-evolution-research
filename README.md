@@ -112,3 +112,6 @@ Start with [claim-level coverage](rc107/FORMAL_CLOSURE.md), [exact compiler evid
 
 ## RC196–197 — statistical QA and release ledger
 [Analysis candidate and exact synthetic tests](rc196/ANALYSIS_PLAN.md) · [final gate ledger](rc197/RELEASE_LEDGER.md). No new human data or external review; formal scope frozen.
+
+## RC198 — local QA demonstrator and review scope
+[Local-only demo and CI test](rc198/DEMONSTRATOR.md); updated scope in each consolidated manuscript. No participant study or submission.

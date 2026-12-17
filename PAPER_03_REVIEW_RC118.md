@@ -291,3 +291,6 @@ See [response and proofs](rc179/RESPONSE_AND_PROOFS.md), [four-scene example in 
 
 ## RC185 release scope
 [Current release gate and closest literature](rc185/RELEASE_GATE.md). RC179–185 provides conditional analytical extensions, not new Lean certificates or independent empirical verification. No general historical emergence or priority claim.
+
+## Current review scope (RC198)
+The [476+8 frozen certificate](rc193/FINAL_CERTIFICATE.md) includes finite RC186 bridges but does not certify every general analytical selection result. The decision fee and gross-regret-budget frontiers remain distinct. [RC185](rc185/BINOMIAL_CHANNEL.md) and [RC186](rc186/PHASES.md) give conditional count-noise phases and counterexamples; no general monotonicity explanation follows. Paper 01 acquisition tests do not establish free lexical choice or population selection. Independent proof-level review, priority, and separate empirical tests remain open.

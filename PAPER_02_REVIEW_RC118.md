@@ -217,3 +217,6 @@ See [response and proofs](rc179/RESPONSE_AND_PROOFS.md), [four-scene example in 
 
 ## RC185 release scope
 [Current release gate and closest literature](rc185/RELEASE_GATE.md). RC179–185 provides conditional analytical extensions, not new Lean certificates or independent empirical verification. No general historical emergence or priority claim.
+
+## Current review scope (RC198)
+The [476+8 frozen certificate](rc193/FINAL_CERTIFICATE.md) supersedes earlier library counts; the RC191 additions concern Paper 01, not new certification of every analytical transmission claim. [RC189 paradigm pilot](rc189/PARADIGM_PILOT.md) is a proposal separating known-relation reconstruction from unknown shared-class discovery. Neither its benchmarks nor the Paper 01 acquisition demonstrator constitute evidence for population transmission or historical stationarity. Independent proof-level review and priority remain open.

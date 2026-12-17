@@ -171,3 +171,6 @@ See [response and proofs](rc179/RESPONSE_AND_PROOFS.md), [four-scene example in 
 
 ## RC185 release scope
 [Current release gate and closest literature](rc185/RELEASE_GATE.md). RC179–185 provides conditional analytical extensions, not new Lean certificates or independent empirical verification. No general historical emergence or priority claim.
+
+## Current review scope (RC198)
+The frozen [476+8 certificate](rc193/FINAL_CERTIFICATE.md) supersedes earlier counts. RC190–191 add finite full-class identifiability and exact noncomparability in the matched known-rule experiment, with the fourteen RC191 declarations certified. [RC192](rc192/DESIGN_ROBUSTNESS.md) and [RC194](rc194/QUOTA_EXPERIMENT.md) are separate analytical/computational extensions; their predictions are ideal-observer benchmarks. [Local instrument](rc198/DEMONSTRATOR.md) and RC196 analysis are synthetic QA only. No human confirmation, priority determination or independent review.
