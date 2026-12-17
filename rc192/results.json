@@ -1,0 +1,421 @@
+{
+  "variants": [
+    {
+      "channel": 0,
+      "positiveClasses": [
+        [
+          1,
+          4,
+          5,
+          10,
+          11,
+          14,
+          15
+        ],
+        [
+          2
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          7
+        ],
+        [
+          8
+        ],
+        [
+          9,
+          12
+        ],
+        [
+          13
+        ]
+      ],
+      "positiveClassCount": 7,
+      "balancedClassCount": 7,
+      "trials": [
+        {
+          "N": 4,
+          "mode": "positive",
+          "priorName": "two",
+          "accuracy": 0.5,
+          "numerator": "5435817984",
+          "denominator": "10871635968",
+          "likelihoodClasses": 5
+        },
+        {
+          "N": 4,
+          "mode": "positive",
+          "priorName": "balanced",
+          "accuracy": 0.5,
+          "numerator": "5435817984",
+          "denominator": "10871635968",
+          "likelihoodClasses": 5
+        },
+        {
+          "N": 4,
+          "mode": "positive",
+          "priorName": "unrestricted",
+          "accuracy": 0.5,
+          "numerator": "5435817984",
+          "denominator": "10871635968",
+          "likelihoodClasses": 5
+        },
+        {
+          "N": 4,
+          "mode": "balanced",
+          "priorName": "two",
+          "accuracy": 0.5,
+          "numerator": "5435817984",
+          "denominator": "10871635968",
+          "likelihoodClasses": 5
+        },
+        {
+          "N": 4,
+          "mode": "balanced",
+          "priorName": "balanced",
+          "accuracy": 0.5,
+          "numerator": "5435817984",
+          "denominator": "10871635968",
+          "likelihoodClasses": 5
+        },
+        {
+          "N": 4,
+          "mode": "balanced",
+          "priorName": "unrestricted",
+          "accuracy": 0.5,
+          "numerator": "5435817984",
+          "denominator": "10871635968",
+          "likelihoodClasses": 9
+        },
+        {
+          "N": 8,
+          "mode": "positive",
+          "priorName": "two",
+          "accuracy": 0.5,
+          "numerator": "7387029288794456064",
+          "denominator": "14774058577588912128",
+          "likelihoodClasses": 9
+        },
+        {
+          "N": 8,
+          "mode": "positive",
+          "priorName": "balanced",
+          "accuracy": 0.5,
+          "numerator": "7387029288794456064",
+          "denominator": "14774058577588912128",
+          "likelihoodClasses": 9
+        },
+        {
+          "N": 8,
+          "mode": "positive",
+          "priorName": "unrestricted",
+          "accuracy": 0.5,
+          "numerator": "7387029288794456064",
+          "denominator": "14774058577588912128",
+          "likelihoodClasses": 9
+        },
+        {
+          "N": 8,
+          "mode": "balanced",
+          "priorName": "two",
+          "accuracy": 0.5,
+          "numerator": "7387029288794456064",
+          "denominator": "14774058577588912128",
+          "likelihoodClasses": 9
+        },
+        {
+          "N": 8,
+          "mode": "balanced",
+          "priorName": "balanced",
+          "accuracy": 0.5,
+          "numerator": "7387029288794456064",
+          "denominator": "14774058577588912128",
+          "likelihoodClasses": 9
+        },
+        {
+          "N": 8,
+          "mode": "balanced",
+          "priorName": "unrestricted",
+          "accuracy": 0.5,
+          "numerator": "7387029288794456064",
+          "denominator": "14774058577588912128",
+          "likelihoodClasses": 21
+        },
+        {
+          "N": 12,
+          "mode": "positive",
+          "priorName": "two",
+          "accuracy": 0.5,
+          "numerator": "10038636664090908488047263744",
+          "denominator": "20077273328181816976094527488",
+          "likelihoodClasses": 13
+        },
+        {
+          "N": 12,
+          "mode": "positive",
+          "priorName": "balanced",
+          "accuracy": 0.5,
+          "numerator": "10038636664090908488047263744",
+          "denominator": "20077273328181816976094527488",
+          "likelihoodClasses": 13
+        },
+        {
+          "N": 12,
+          "mode": "positive",
+          "priorName": "unrestricted",
+          "accuracy": 0.5,
+          "numerator": "10038636664090908488047263744",
+          "denominator": "20077273328181816976094527488",
+          "likelihoodClasses": 13
+        },
+        {
+          "N": 12,
+          "mode": "balanced",
+          "priorName": "two",
+          "accuracy": 0.5,
+          "numerator": "10038636664090908488047263744",
+          "denominator": "20077273328181816976094527488",
+          "likelihoodClasses": 13
+        },
+        {
+          "N": 12,
+          "mode": "balanced",
+          "priorName": "balanced",
+          "accuracy": 0.5,
+          "numerator": "10038636664090908488047263744",
+          "denominator": "20077273328181816976094527488",
+          "likelihoodClasses": 13
+        },
+        {
+          "N": 12,
+          "mode": "balanced",
+          "priorName": "unrestricted",
+          "accuracy": 0.5,
+          "numerator": "10038636664090908488047263744",
+          "denominator": "20077273328181816976094527488",
+          "likelihoodClasses": 33
+        }
+      ]
+    },
+    {
+      "channel": 1,
+      "positiveClasses": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ],
+        [
+          8
+        ],
+        [
+          9
+        ],
+        [
+          10
+        ],
+        [
+          11
+        ],
+        [
+          12
+        ],
+        [
+          13
+        ],
+        [
+          14
+        ],
+        [
+          15
+        ]
+      ],
+      "positiveClassCount": 15,
+      "balancedClassCount": 14,
+      "trials": [
+        {
+          "N": 4,
+          "mode": "positive",
+          "priorName": "two",
+          "accuracy": 0.763671875,
+          "numerator": "8302362624",
+          "denominator": "10871635968",
+          "likelihoodClasses": 25
+        },
+        {
+          "N": 4,
+          "mode": "positive",
+          "priorName": "balanced",
+          "accuracy": 0.763671875,
+          "numerator": "8302362624",
+          "denominator": "10871635968",
+          "likelihoodClasses": 35
+        },
+        {
+          "N": 4,
+          "mode": "positive",
+          "priorName": "unrestricted",
+          "accuracy": 0.701171875,
+          "numerator": "7622885376",
+          "denominator": "10871635968",
+          "likelihoodClasses": 35
+        },
+        {
+          "N": 4,
+          "mode": "balanced",
+          "priorName": "two",
+          "accuracy": 0.763671875,
+          "numerator": "8302362624",
+          "denominator": "10871635968",
+          "likelihoodClasses": 25
+        },
+        {
+          "N": 4,
+          "mode": "balanced",
+          "priorName": "balanced",
+          "accuracy": 0.763671875,
+          "numerator": "8302362624",
+          "denominator": "10871635968",
+          "likelihoodClasses": 55
+        },
+        {
+          "N": 4,
+          "mode": "balanced",
+          "priorName": "unrestricted",
+          "accuracy": 0.763671875,
+          "numerator": "8302362624",
+          "denominator": "10871635968",
+          "likelihoodClasses": 100
+        },
+        {
+          "N": 8,
+          "mode": "positive",
+          "priorName": "two",
+          "accuracy": 0.8495397567749023,
+          "numerator": "12551150130583044096",
+          "denominator": "14774058577588912128",
+          "likelihoodClasses": 81
+        },
+        {
+          "N": 8,
+          "mode": "positive",
+          "priorName": "balanced",
+          "accuracy": 0.8334379196166992,
+          "numerator": "12313260645200953344",
+          "denominator": "14774058577588912128",
+          "likelihoodClasses": 165
+        },
+        {
+          "N": 8,
+          "mode": "positive",
+          "priorName": "unrestricted",
+          "accuracy": 0.803929328918457,
+          "numerator": "11877298997683027968",
+          "denominator": "14774058577588912128",
+          "likelihoodClasses": 165
+        },
+        {
+          "N": 8,
+          "mode": "balanced",
+          "priorName": "two",
+          "accuracy": 0.8495397567749023,
+          "numerator": "12551150130583044096",
+          "denominator": "14774058577588912128",
+          "likelihoodClasses": 81
+        },
+        {
+          "N": 8,
+          "mode": "balanced",
+          "priorName": "balanced",
+          "accuracy": 0.8333864212036133,
+          "numerator": "12312499804629368832",
+          "denominator": "14774058577588912128",
+          "likelihoodClasses": 309
+        },
+        {
+          "N": 8,
+          "mode": "balanced",
+          "priorName": "unrestricted",
+          "accuracy": 0.7995939254760742,
+          "numerator": "11813247493267783680",
+          "denominator": "14774058577588912128",
+          "likelihoodClasses": 1225
+        },
+        {
+          "N": 12,
+          "mode": "positive",
+          "priorName": "two",
+          "accuracy": 0.898779925191775,
+          "numerator": "18045050219958072224545505280",
+          "denominator": "20077273328181816976094527488",
+          "likelihoodClasses": 169
+        },
+        {
+          "N": 12,
+          "mode": "positive",
+          "priorName": "balanced",
+          "accuracy": 0.8611111525679007,
+          "numerator": "17288763976051416405406384128",
+          "denominator": "20077273328181816976094527488",
+          "likelihoodClasses": 455
+        },
+        {
+          "N": 12,
+          "mode": "positive",
+          "priorName": "unrestricted",
+          "accuracy": 0.8285630872705951,
+          "numerator": "16635287572773902823614054400",
+          "denominator": "20077273328181816976094527488",
+          "likelihoodClasses": 455
+        },
+        {
+          "N": 12,
+          "mode": "balanced",
+          "priorName": "two",
+          "accuracy": 0.898779925191775,
+          "numerator": "18045050219958072224545505280",
+          "denominator": "20077273328181816976094527488",
+          "likelihoodClasses": 169
+        },
+        {
+          "N": 12,
+          "mode": "balanced",
+          "priorName": "balanced",
+          "accuracy": 0.8602553592063487,
+          "numerator": "17271581978819092179742359552",
+          "denominator": "20077273328181816976094527488",
+          "likelihoodClasses": 923
+        },
+        {
+          "N": 12,
+          "mode": "balanced",
+          "priorName": "unrestricted",
+          "accuracy": 0.8429270496126264,
+          "numerator": "16923676770790575870006263808",
+          "denominator": "20077273328181816976094527488",
+          "likelihoodClasses": 7056
+        }
+      ]
+    }
+  ],
+  "matchedMarginalChecks": 861
+}

@@ -100,3 +100,6 @@ Start with [claim-level coverage](rc107/FORMAL_CLOSURE.md), [exact compiler evid
 
 ## RC191 — full-class acquisition formal candidate
 [Scope and replay status](rc191/FORMAL_SCOPE.md). 14 additional candidates, not yet certified.
+
+## RC192 — robustness to actual acquisition design
+[Symmetry theorem, positive-only and balanced blocks, exact count imbalance](rc192/DESIGN_ROBUSTNESS.md). New analytic/finite computation; no additional Lean changes or behavioral evidence.

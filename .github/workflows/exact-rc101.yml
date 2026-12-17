@@ -100,3 +100,5 @@ jobs:
           diff -u rc187/results.json rc187_actual.json
           node rc190/check_acquisition.js > rc190_actual.json
           diff -u rc190/results.json rc190_actual.json
+          node rc192/check_design.js > rc192_actual.json
+          diff -u rc192/results.json rc192_actual.json
