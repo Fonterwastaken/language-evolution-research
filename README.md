@@ -109,3 +109,6 @@ Start with [claim-level coverage](rc107/FORMAL_CLOSURE.md), [exact compiler evid
 
 ## RC195 — stimulus protocol QA
 [Generator, exact packet-symmetry proof and pilot gate](rc195/PILOT_QA.md). No participant-facing deployment or recruitment.
+
+## RC196–197 — statistical QA and release ledger
+[Analysis candidate and exact synthetic tests](rc196/ANALYSIS_PLAN.md) · [final gate ledger](rc197/RELEASE_LEDGER.md). No new human data or external review; formal scope frozen.

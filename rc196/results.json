@@ -1,0 +1,120 @@
+{
+  "syntheticOnly": true,
+  "bruteDistributionChecks": 625,
+  "separated": {
+    "nPerCell": 2,
+    "stats": [
+      [
+        {
+          "assigned": 2,
+          "missing": 0,
+          "observedSum": 0
+        },
+        {
+          "assigned": 2,
+          "missing": 0,
+          "observedSum": 16
+        }
+      ],
+      [
+        {
+          "assigned": 2,
+          "missing": 0,
+          "observedSum": 0
+        },
+        {
+          "assigned": 2,
+          "missing": 0,
+          "observedSum": 16
+        }
+      ]
+    ],
+    "ittBounds": [
+      1,
+      1
+    ],
+    "estimate": 1,
+    "exactRandomizationP": {
+      "numerator": "1",
+      "denominator": "18",
+      "decimal": 0.055555555555555
+    },
+    "hoeffding95HalfWidth": 0.9603227913199207
+  },
+  "zero": {
+    "nPerCell": 2,
+    "stats": [
+      [
+        {
+          "assigned": 2,
+          "missing": 0,
+          "observedSum": 8
+        },
+        {
+          "assigned": 2,
+          "missing": 0,
+          "observedSum": 8
+        }
+      ],
+      [
+        {
+          "assigned": 2,
+          "missing": 0,
+          "observedSum": 8
+        },
+        {
+          "assigned": 2,
+          "missing": 0,
+          "observedSum": 8
+        }
+      ]
+    ],
+    "ittBounds": [
+      0,
+      0
+    ],
+    "estimate": 0,
+    "exactRandomizationP": {
+      "numerator": "1",
+      "denominator": "1",
+      "decimal": 1
+    },
+    "hoeffding95HalfWidth": 0.9603227913199207
+  },
+  "missing": {
+    "nPerCell": 2,
+    "stats": [
+      [
+        {
+          "assigned": 2,
+          "missing": 1,
+          "observedSum": 0
+        },
+        {
+          "assigned": 2,
+          "missing": 0,
+          "observedSum": 16
+        }
+      ],
+      [
+        {
+          "assigned": 2,
+          "missing": 0,
+          "observedSum": 0
+        },
+        {
+          "assigned": 2,
+          "missing": 1,
+          "observedSum": 8
+        }
+      ]
+    ],
+    "ittBounds": [
+      0.5,
+      1
+    ],
+    "estimate": null,
+    "exactRandomizationP": null,
+    "reason": "missing outcomes; complete-case permutation is not an ITT test"
+  }
+}
