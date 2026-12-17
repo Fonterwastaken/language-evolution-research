@@ -43,3 +43,5 @@ The primary prediction is the direction and the same-block information obstructi
 
 ## Publication boundary
 A conditional mathematical candidate contribution can be reviewed now. Full mechanization of this new identifiability extension not performed; the frozen 462+8 certificate covers its earlier listed declarations only. General semantic universals, actual perceptual channels, lexical selection and historical emergence remain open. No claims of peer review, priority, or breakthrough.
+
+RC191: [candidate formalization](../rc191/FORMAL_SCOPE.md) of full-mask quotient, minimum TV, incomparability and equal-law consequences. Await aggregate compiler result.

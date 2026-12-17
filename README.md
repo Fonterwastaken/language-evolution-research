@@ -97,3 +97,6 @@ Start with [claim-level coverage](rc107/FORMAL_CLOSURE.md), [exact compiler evid
 
 ## RC190 — acquisition without nominated rules
 [Full hypothesis identifiability, exact predictions and scope](rc190/ACQUISITION.md) · [one-page discussion with Sonia](rc190/SONIA_DISCUSSION.md). New analytic results and exact computational replay, not human data or additional Lean certification.
+
+## RC191 — full-class acquisition formal candidate
+[Scope and replay status](rc191/FORMAL_SCOPE.md). 14 additional candidates, not yet certified.
