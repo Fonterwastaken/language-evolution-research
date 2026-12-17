@@ -43,3 +43,5 @@ RC187: all five RC185 workflows passed. Direct physical polynomial check RC187 p
 RC188: 449+8 certified, 13 new candidates. All reported RC186 compiler defects repaired without changing the intended claims; a new aggregate build is necessary. See [repair ledger](../rc188/COMPILER_REPAIR.md).
 
 RC189: **462/462 +8 certified**; [certificate and scope](../rc189/FINAL_CERTIFICATE.md). All five RC188 workflows succeeded. External proof review and empirical gates remain open.
+
+RC190: full hypothesis identifiability and exact acquisition benchmark, separate from the frozen 462+8 certificate. [Review packet](../rc190/SONIA_DISCUSSION.md). No participant data, independent review, or announcement.

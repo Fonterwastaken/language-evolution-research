@@ -94,3 +94,6 @@ Start with [claim-level coverage](rc107/FORMAL_CLOSURE.md), [exact compiler evid
 
 ## RC189 — expanded frozen certificate and concrete pilot
 [462+8 formal certificate](rc189/FINAL_CERTIFICATE.md) · [matched-exposure paradigm pilot](rc189/PARADIGM_PILOT.md). No external review or participant data.
+
+## RC190 — acquisition without nominated rules
+[Full hypothesis identifiability, exact predictions and scope](rc190/ACQUISITION.md) · [one-page discussion with Sonia](rc190/SONIA_DISCUSSION.md). New analytic results and exact computational replay, not human data or additional Lean certification.
