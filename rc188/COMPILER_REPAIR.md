@@ -9,3 +9,5 @@ All four source fixes are applied. No proof hypothesis is weakened, no intended 
 A new compiler run is required. Do not mark the 13 candidate declarations complete until the full aggregate build and axiom audit succeed. No change to the trusted axiom set or audit script. RC187 adds only reproducible numerical diagnostics and review documentation.
 
 Remaining review gates: exact compiler result; external proof critique and priority; general intermediate-noise classification beyond d=4 is not claimed; new human data to test perceptual and selection hypotheses. No publication or email is sent in RC188.
+
+Final result: the repaired RC188 commit passed aggregate Lean and axiom audit. See [RC189](../rc189/FINAL_CERTIFICATE.md).

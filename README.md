@@ -91,3 +91,6 @@ Start with [claim-level coverage](rc107/FORMAL_CLOSURE.md), [exact compiler evid
 
 ## RC187 — direct probability verification
 [Physical polynomial audit, endpoints and independent review checklist](rc187/PHYSICAL_AUDIT.md). 15,352 coefficient equalities, no discrepancies. The 462 main-declaration target is unchanged; the last confirmed full certificate remains 449+8.
+
+## RC189 — expanded frozen certificate and concrete pilot
+[462+8 formal certificate](rc189/FINAL_CERTIFICATE.md) · [matched-exposure paradigm pilot](rc189/PARADIGM_PILOT.md). No external review or participant data.

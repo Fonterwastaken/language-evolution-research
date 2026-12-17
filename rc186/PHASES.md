@@ -31,3 +31,5 @@ The elementary Fourier formula and majority's first-level extremality are establ
 
 
 [RC187 independent physical derivation and endpoint classification](../rc187/PHYSICAL_AUDIT.md) checks the direct posterior and Fourier polynomials coefficient-by-coefficient. At rho=0 all predicates tie; at rho=1 precisely the count-only predicates of binomial prevalence 1/2 maximize. Formal scope unchanged.
+
+RC189 update: all 13 RC186 declarations are certified in the aggregate 462+8 audit; see [certificate and precise scope](../rc189/FINAL_CERTIFICATE.md). The analytical equality cases and general reduction remain distinct from that certificate.
