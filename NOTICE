@@ -1,0 +1,9 @@
+language-evolution-research
+Copyright 2026 Konrad Spyrka and project contributors.
+
+Original software and verification code are licensed under Apache-2.0, to the extent the project controls the applicable rights. Original project-authored research text, diagrams, and documentation are separately available under CC BY 4.0 as described in CONTENT-LICENSE.md.
+
+Third-party notices and scope:
+External corpora, source datasets, upstream model outputs and archival third-party material remain subject to source-specific terms and attribution. The repository does not grant rights to the external corpora retrieved for pinned replays. No prospective human participant data is licensed by this grant.
+
+Do not remove applicable upstream notices. No license to material not controlled by the project is asserted. Existing research, validation and release limitations remain unchanged.

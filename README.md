@@ -16,7 +16,7 @@ Konrad Spyrka. AI-assisted research drafts, not peer-reviewed. The three manuscr
 - [Lean verification](https://github.com/Fonterwastaken/language-evolution-research/actions/runs/49665246311): **54/54 declarations compiled and passed axiom audit** at commit `669321c00b0839718e2534bd16f3b5bc2f84d445c20c187629a3602f1f1dde67`. See [verification record](VERIFICATION_RC101.md). Lean/mathlib v4.19.0 and nine dependency revisions are pinned. [Coverage ledger](RC98_COVERAGE.md) lists the manuscript-level gaps. A green build of candidate lemmas would not constitute full manuscript formalization.
 - [Proof supplements](MATHEMATICS_RC96.md), [RC97](MATHEMATICS_RC97.md), [RC99 audit](RC99_PROOF_AUDIT.md), [priority ledger](PRIORITY_RC99.md), [publication gate](PUBLICATION_GATE.md), [handoff](HANDOFF.md).
 
-The original RC100 source and RC101 overlay are preserved in this merged working package, with old workflow/README/handoff/hash files stored under `historical/rc100/`. Active workflows use an exact SHA-1/SHA-256 checkout, run raw replay, exact regression checks and Lean separately. Historical nested checkpoint ZIPs are **not** redistributed publicly; see [archive provenance](HISTORICAL_ARCHIVES.tsv). No third-party raw corpus is included. No license for original materials is assigned without author approval.
+The original RC100 source and RC101 overlay are preserved in this merged working package, with old workflow/README/handoff/hash files stored under `historical/rc100/`. Active workflows use an exact SHA-1/SHA-256 checkout, run raw replay, exact regression checks and Lean separately. Historical nested checkpoint ZIPs are **not** redistributed publicly; see [archive provenance](HISTORICAL_ARCHIVES.tsv). No third-party raw corpus is included. Original project materials are now licensed as described in the Licensing section below; third-party sources remain separately governed.
 
 ## RC102
 
@@ -58,3 +58,7 @@ Start with [claim-level coverage](rc107/FORMAL_CLOSURE.md), [exact compiler evid
 - [Claim-level formal scope and residual obligations](rc108/FORMAL_SCOPE_RC108.md)
 - Exact rational tests: `python3 rc108/exact_frontier.py`; independent numerical LP: `python3 rc108/frontier.py` (requires NumPy/SciPy); independent-copy likelihood calculation: `python3 rc108/amplification.py`.
 - RC108 compiler status must be tied to the exact GitHub Actions run. No claim of independent specialist review, human validation, or world priority.
+
+## Licensing
+
+Original project software and verification code: [Apache-2.0](LICENSE). Original project-authored research text, diagrams, and documentation for which the project controls rights: [CC BY 4.0](CONTENT-LICENSE.md). Third-party works and imported material retain their own licenses and attribution; see [NOTICE](NOTICE). Licensing is not independent validation or a publication-status change.
